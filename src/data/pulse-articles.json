@@ -1462,5 +1462,277 @@
         ]
       }
     }
+  },
+  {
+    "slug": "week-of-2026-11-30",
+    "kind": "pulse",
+    "date": "2026-11-30",
+    "published_at": "2026-11-30T10:50:32",
+    "keyword": "AI layoffs and Saudi workforce — week of 2026-11-30",
+    "author": "Samy Aloulou",
+    "author_title": "analyste de l'observatoire",
+    "author_url": "https://www.ksashiftobservatory.online/en",
+    "primary_lang": "en",
+    "hero_prompt": "Editorial hero image for an analytical article. SUBJECT: 10,610 layoffs, AI cited in 3: Saudi view, Nov 30. STYLE: editorial data-journalism illustration for a Saudi labour-market observatory, restrained dark palette (deep navy #0A0E17, slate, a single teal/green accent), abstract data motifs (subtle charts, grids, workforce silhouettes), modern and sober, NO text, NO logos, NO flags. Composition: wide 16:9, uncluttered, suitable as a website hero banner. STRICT: no text, no letters, no numbers, no logos, no watermark, no human faces in close-up. Tasteful, factual, non-sensational.",
+    "hero_image": null,
+    "og": {
+      "en": "https://www.ksashiftobservatory.online/api/og?lang=en&title=10%2C610%20layoffs%2C%20AI%20cited%20in%203%3A%20Saudi%20view%2C%20Nov%2030&subtitle=10%2C610%20job%20cuts%20were%20reported%20for%2026%20to%2029%20November%202026%2C%20with%20AI%20cited%20at%203%20of%20",
+      "fr": "https://www.ksashiftobservatory.online/api/og?lang=fr&title=10%2C610%20licenciements%2C%20l%27IA%20cit%C3%A9e%203%20fois%20%3A%20vue%20saoudienne%2C%2030%20nov.&subtitle=10%2C610%20suppressions%20de%20postes%20ont%20%C3%A9t%C3%A9%20annonc%C3%A9es%20du%2026%20au%2029%20novembre%202026%2C%20l%27IA%20",
+      "ar": "https://www.ksashiftobservatory.online/api/og?lang=ar&title=10%2C610%20%D8%AA%D8%B3%D8%B1%D9%8A%D8%AD%D9%8B%D8%A7%20%D9%88%D8%A7%D9%84%D8%B0%D9%83%D8%A7%D8%A1%20%D8%A7%D9%84%D8%A7%D8%B5%D8%B7%D9%86%D8%A7%D8%B9%D9%8A%20%D9%81%D9%8A%203%3A%20%D9%82%D8%B1%D8%A7%D8%A1%D8%A9%20%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9%D8%8C%2030%20%D9%86%D9%88%D9%81%D9%85%D8%A8%D8%B1&subtitle=%D8%A3%D9%8F%D8%A8%D9%84%D8%BA%20%D8%B9%D9%86%2010%2C610%20%D9%88%D8%B8%D9%8A%D9%81%D8%A9%20%D9%85%D9%84%D8%BA%D8%A7%D8%A9%20%D8%A8%D9%8A%D9%86%2026%20%D9%8829%20%D9%86%D9%88%D9%81%D9%85%D8%A8%D8%B1%202026%D8%8C%20%D9%85%D8%B9%20%D8%B0%D9%83%D8%B1%20%D8%A7%D9%84%D8%B0%D9%83%D8%A7%D8%A1%20%D8%A7%D9%84%D8%A7%D8%B5%D8%B7%D9%86%D8%A7%D8%B9%D9%8A%20%D9%84%D8%AF%D9%89%20"
+    },
+    "langs": {
+      "en": {
+        "title": "10,610 layoffs, AI cited in 3: Saudi view, Nov 30",
+        "description": "10,610 job cuts reported this week, 10,000 of them SAP's unconfirmed plan; AI cited at 3 of 4 firms. Plus HRSD's 50% Saudization quota for 17 finance roles.",
+        "lede": "10,610 layoffs were logged this week, AI cited in 3 of the 4 companies involved, and 10,000 of them are SAP cuts still under consideration. The events date from 26 to 29 November 2026, and the weekly total is up on the previous week in our Weekly Pulse.\n\nThat headline figure rests almost entirely on a hypothesis. SAP's potential cuts represent about 94 % of the total; set them aside and the week's count falls to 610, at Swiggy Instamart in India and Gainsight in the United States. No event this week was attributed directly to AI by the company concerned.\n\nIn Saudi Arabia, 4,491,136 of 12,508,036 GOSI-registered jobs, including 1,154,168 held by Saudis, carry significant risk-weighted exposure to AI. This is an exposure measure, not a forecast of job losses. Earlier weeks are in [all Pulse editions](/pulse).",
+        "h2_sections": [
+          {
+            "q": "What is SAP planning, and what else was recorded this week?",
+            "body": "On 26 November 2026, Bloomberg (via Yahoo Finance) reported that SAP was weighing at least 10,000 job cuts, roughly 9 % of its workforce, as it reorganises around AI. At the time of reporting the company had not announced a final decision. We classify the event as \"contributing\": AI is cited alongside other factors. This week's dominant event is European, from a German group. The other recorded cuts come from India and the United States.\n\n| Company | Country | Jobs cut | AI role | Date | Source |\n|---|---|---|---|---|---|\n| SAP | Germany | 10,000 (potential) | contributing | 26 Nov 2026 | Bloomberg via Yahoo Finance |\n| Swiggy Instamart | India | 340 | contributing | 26 Nov 2026 | AI Layoffs / Storyboard18 |\n| Gainsight | United States | 270 | contributing | 29 Nov 2026 | AI Layoffs |\n| Enphase Energy | United States | No figure recorded | suspected | 29 Nov 2026 | AI Layoffs |\n\nAnother tracker, AI Lately, counts 10,830 affected workers for the week beginning 23 November, most of them at SAP. Our total is the sum of the four events above. Our data does not explain the gap between the two counts."
+          },
+          {
+            "q": "Is AI cutting jobs or slowing hiring?",
+            "body": "Slowing hiring is the more common effect, according to company interviews Anthropic published on 23 November 2026. Companies more often reported hiring less because of AI than laying staff off because of it. The same interviews found substantial automation in software engineering, customer service and back-office roles.\n\nReporting from Brief.news on 21 November ties cuts at technology companies to rising AI investment, including spending on chips and data centres. In that reporting, cuts combine automation, cost reduction and a shift of capital, so they cannot all be attributed directly to AI. A practical consequence: positions that are never opened do not appear in any layoff count. A weekly tracker like ours therefore captures only the visible part of the shift."
+          },
+          {
+            "q": "How large is the AI-cited share of US layoffs in 2026?",
+            "body": "About one-fifth. US employers cited AI in 121,401 announced job cuts during the first ten months of 2026, according to Challenger, Gray & Christmas data reported by Invezz on 12 November. The AI Layoffs tracker also lists 318 companies whose workforce reductions have been linked to AI since 2023, either by the employer or by credible reporting. 245 of those companies were recorded in 2026, across technology, banking, retail, pharmaceuticals and other sectors."
+          },
+          {
+            "q": "What does the new Saudization quota for finance jobs require?",
+            "body": "Half of the positions in 17 specialized financial professions must now be held by Saudis. HRSD announced the 50% requirement on 22 November 2026, as reported by Argaam. It applies to private-sector establishments employing two or more workers in the targeted professions. Our weekly record does not list the 17 professions or give an effective date.\n\nThe quota lands in a sector already scored as exposed. Financial & Insurance Activities carries an AI risk score of 62/100 and has 107,430 employees. At 82.4 %, it has the highest share of Saudis among the five most AI-exposed sectors we track, and its Nitaqat pressure is very high. In our reading, the Anthropic findings point to hiring volumes as the first indicator to watch in this sector, ahead of layoffs. Saudi finance staff can check a specific role, such as [accountants](/job/accountants). The rule sits alongside the general framework, Nitaqat Mutawar (Ministerial Decision No. 182495, 23 May 2021), which uses the bands Red, Low Green, Medium Green, High Green and Platinum."
+          },
+          {
+            "q": "Which other Saudi sectors are exposed to the automation described this week?",
+            "body": "Administrative & Support Services scores 72/100 on our AI risk scale, with 1,454,646 employees, 17.6 % of them Saudi, and moderate Nitaqat pressure. Back-office and customer-service roles are likely to sit largely in this sector. Software engineering is closer to Information & Communication. This mapping is our own inference, not a measured share.\n\n| Sector | AI risk /100 | Employees | Saudi share | Nitaqat pressure |\n|---|---|---|---|---|\n| Wholesale & Retail Trade | 55 | 1,823,181 | 22.3 % | high |\n| Professional, Scientific & Technical | 52 | 294,579 | 47.1 % | moderate |\n| Information & Communication (ICT) | 45 | 178,594 | 57.2 % | high |\n\nAmong these five sectors, Wholesale & Retail Trade has the largest workforce and the largest number of Saudi employees, around 406,569. No Gulf or MENA automation event was recorded this week. These figures are therefore standing context from our dataset (updated 21 March 2026), not news. Scores for 237 individual occupations are on the [AI Job Risk Dashboard](/career)."
+          }
+        ],
+        "faq": [
+          {
+            "q": "Why is Enphase Energy listed without a job figure?",
+            "a": "The Pulse has no job figure for this event. It is classed as \"suspected\": automation is the evident driver, but the company has not stated it officially. It counts as one of the week's four events but adds nothing to the total."
+          },
+          {
+            "q": "What do the labels direct, contributing and suspected mean?",
+            "a": "\"Direct\" means the company explicitly said AI caused the cuts. \"Contributing\" means AI is cited among other factors, such as revenue, a change of strategy or an integration. \"Suspected\" means automation is the evident driver but has not been officially stated, typically in back-office, IT support or core operations."
+          },
+          {
+            "q": "Were the Oracle, Microsoft and Canva cuts counted this week?",
+            "a": "No. Canva (1,271, 1 November), Nice (500, 1 November), Oracle (21,000, 23 June) and Microsoft (4,800, 1 May) were recorded before this week, so they sit outside this week's total."
+          },
+          {
+            "q": "How does AI exposure relate to current Saudi unemployment?",
+            "a": "They measure different things. Saudi unemployment stands at 6.5 %, and 14.8 % among young Saudis (GASTAT Labour Force Survey, Q2 2026). Unemployment counts people without work today. Exposure describes jobs at risk of change, not losses. To see where your own role stands, use the [Personal AI Risk Profile](/profile)."
+          }
+        ],
+        "key_takeaway": "10,610 job cuts were reported for 26 to 29 November 2026, with AI cited at 3 of the 4 companies, and 10,000 of them rest on a plan SAP had not yet decided. In Saudi Arabia, 4.49 million GOSI jobs, 1.15 million of them held by Saudis, are significantly exposed to AI. Finance is the most Saudized of the five most exposed sectors (82.4 %) and now faces a 50% quota on 17 roles, so the first signal to watch there is hiring, not layoffs.",
+        "sources": [
+          {
+            "label": "Bloomberg via Yahoo Finance: SAP weighs AI-centred restructuring (26 Nov 2026)",
+            "url": "https://finance.yahoo.com"
+          },
+          {
+            "label": "Anthropic: company interviews on AI automation and hiring (23 Nov 2026)",
+            "url": "https://www.anthropic.com"
+          },
+          {
+            "label": "Argaam: HRSD 50% Saudization of 17 specialized financial professions (22 Nov 2026)",
+            "url": "https://www.argaam.com"
+          },
+          {
+            "label": "Invezz: Challenger, Gray & Christmas data on AI-cited US job cuts (12 Nov 2026)",
+            "url": "https://invezz.com"
+          },
+          {
+            "label": "Brief.news: AI spending and technology workforce reductions (21 Nov 2026)",
+            "url": "https://brief.news"
+          },
+          {
+            "label": "Storyboard18: Swiggy Instamart workforce reduction (26 Nov 2026)",
+            "url": "https://www.storyboard18.com"
+          },
+          {
+            "label": "AI Layoffs and AI Lately trackers, compiled in the SHIFT Observatory Weekly Pulse",
+            "url": "/pulse"
+          },
+          {
+            "label": "GASTAT Labour Force Survey, Q2 2026",
+            "url": "https://www.stats.gov.sa"
+          },
+          {
+            "label": "SHIFT Observatory AI Job Risk Dashboard (dataset updated 21 March 2026)",
+            "url": "/career"
+          }
+        ]
+      },
+      "fr": {
+        "title": "10,610 licenciements, l'IA citée 3 fois : vue saoudienne, 30 nov.",
+        "description": "10,610 licenciements cette semaine, dont 10,000 au plan non confirmé de SAP ; IA citée par 3 sociétés sur 4. Quota HRSD de 50% sur 17 métiers financiers.",
+        "lede": "10,610 licenciements ont été recensés cette semaine, l'IA est citée dans 3 des 4 entreprises concernées, et 10,000 d'entre eux correspondent à des suppressions que SAP envisage encore. Les événements datent du 26 au 29 novembre 2026, et le total hebdomadaire est en hausse par rapport à la semaine précédente dans notre Weekly Pulse.\n\nCe chiffre phare repose presque entièrement sur une hypothèse. Les suppressions potentielles de SAP représentent environ 94 % du total ; sans elles, le décompte de la semaine tombe à 610, chez Swiggy Instamart en Inde et Gainsight aux États-Unis. Aucun événement de la semaine n'a été attribué directement à l'IA par l'entreprise concernée.\n\nEn Arabie saoudite, 4,491,136 des 12,508,036 emplois enregistrés à la GOSI, dont 1,154,168 occupés par des Saoudiens, présentent une exposition significative à l'IA, pondérée par le risque. Il s'agit d'une mesure d'exposition, pas d'une prévision de pertes d'emplois. Les semaines précédentes sont à retrouver dans [toutes les éditions du Pulse](/pulse).",
+        "h2_sections": [
+          {
+            "q": "Que prévoit SAP, et qu'a-t-on recensé d'autre cette semaine ?",
+            "body": "Le 26 novembre 2026, Bloomberg (via Yahoo Finance) a rapporté que SAP envisageait au moins 10,000 suppressions de postes, soit environ 9 % de ses effectifs, dans le cadre d'une réorganisation centrée sur l'IA. Au moment de la publication, l'entreprise n'avait annoncé aucune décision définitive. Nous classons cet événement comme « contributif » : l'IA est citée parmi d'autres facteurs. L'événement dominant de la semaine est européen et concerne un groupe allemand. Les autres suppressions recensées viennent d'Inde et des États-Unis.\n\n| Entreprise | Pays | Postes supprimés | Rôle de l'IA | Date | Source |\n|---|---|---|---|---|---|\n| SAP | Allemagne | 10,000 (potentiel) | contributif | 26 nov. 2026 | Bloomberg via Yahoo Finance |\n| Swiggy Instamart | Inde | 340 | contributif | 26 nov. 2026 | AI Layoffs / Storyboard18 |\n| Gainsight | États-Unis | 270 | contributif | 29 nov. 2026 | AI Layoffs |\n| Enphase Energy | États-Unis | Aucun chiffre recensé | suspecté | 29 nov. 2026 | AI Layoffs |\n\nUn autre outil de suivi, AI Lately, compte 10,830 salariés touchés pour la semaine commençant le 23 novembre, pour la plupart chez SAP. Notre total correspond à la somme des quatre événements ci-dessus. Nos données n'expliquent pas l'écart entre les deux décomptes."
+          },
+          {
+            "q": "L'IA supprime-t-elle des emplois ou freine-t-elle les embauches ?",
+            "body": "Le ralentissement des embauches est l'effet le plus fréquent, selon des entretiens avec des entreprises publiés par Anthropic le 23 novembre 2026. Les entreprises déclaraient plus souvent embaucher moins à cause de l'IA que licencier à cause d'elle. Ces mêmes entretiens font état d'une automatisation importante dans le développement logiciel, le service client et les fonctions de back-office.\n\nUn article de Brief.news du 21 novembre relie les suppressions de postes dans les entreprises technologiques à la hausse des investissements dans l'IA, notamment dans les puces et les centres de données. Selon cet article, les suppressions combinent automatisation, réduction des coûts et réaffectation des capitaux : elles ne peuvent donc pas toutes être attribuées directement à l'IA. Conséquence concrète : les postes qui ne sont jamais ouverts n'apparaissent dans aucun décompte de licenciements. Un suivi hebdomadaire comme le nôtre ne saisit donc que la partie visible de cette mutation."
+          },
+          {
+            "q": "Quelle part des licenciements américains de 2026 est attribuée à l'IA ?",
+            "body": "Environ un cinquième. Les employeurs américains ont cité l'IA pour 121,401 suppressions de postes annoncées au cours des dix premiers mois de 2026, selon les données de Challenger, Gray & Christmas rapportées par Invezz le 12 novembre. L'outil de suivi AI Layoffs recense par ailleurs 318 entreprises dont les réductions d'effectifs ont été liées à l'IA depuis 2023, soit par l'employeur lui-même, soit par des sources journalistiques crédibles. 245 de ces entreprises ont été recensées en 2026, dans la technologie, la banque, la distribution, l'industrie pharmaceutique et d'autres secteurs."
+          },
+          {
+            "q": "Qu'exige le nouveau quota de Saoudisation pour les métiers de la finance ?",
+            "body": "La moitié des postes de 17 métiers financiers spécialisés doit désormais être occupée par des Saoudiens. Le HRSD a annoncé cette exigence de 50% le 22 novembre 2026, selon Argaam. Elle s'applique aux établissements du secteur privé employant au moins deux salariés dans les métiers visés. Notre relevé hebdomadaire ne donne ni la liste des 17 métiers ni la date d'entrée en vigueur.\n\nLe quota touche un secteur déjà classé comme exposé. Les Activités financières et d'assurance affichent un score de risque IA de 62/100 et comptent 107,430 salariés. Avec 82.4 %, c'est le secteur où la part de Saoudiens est la plus élevée parmi les cinq secteurs les plus exposés à l'IA que nous suivons, et sa pression Nitaqat est très forte. Selon notre lecture, les constats d'Anthropic désignent le volume des embauches comme premier indicateur à surveiller dans ce secteur, avant les licenciements. Les professionnels saoudiens de la finance peuvent vérifier un métier précis, par exemple celui des [comptables](/job/accountants). Cette règle s'ajoute au cadre général, le Nitaqat Mutawar (décision ministérielle n° 182495 du 23 mai 2021), qui utilise les catégories Rouge, Vert faible, Vert moyen, Vert élevé et Platine."
+          },
+          {
+            "q": "Quels autres secteurs saoudiens sont exposés à l'automatisation décrite cette semaine ?",
+            "body": "Les Services administratifs et de soutien obtiennent 72/100 sur notre échelle de risque IA, avec 1,454,646 salariés, dont 17.6 % de Saoudiens, et une pression Nitaqat modérée. Les fonctions de back-office et de service client relèvent probablement en grande partie de ce secteur. Le développement logiciel se rapproche davantage de l'Information et communication. Cette correspondance est notre propre déduction, pas une part mesurée.\n\n| Secteur | Risque IA /100 | Salariés | Part de Saoudiens | Pression Nitaqat |\n|---|---|---|---|---|\n| Commerce de gros et de détail | 55 | 1,823,181 | 22.3 % | forte |\n| Activités professionnelles, scientifiques et techniques | 52 | 294,579 | 47.1 % | modérée |\n| Information et communication (TIC) | 45 | 178,594 | 57.2 % | forte |\n\nParmi ces cinq secteurs, le Commerce de gros et de détail a les effectifs les plus importants et le plus grand nombre de salariés saoudiens, environ 406,569. Aucun événement d'automatisation dans le Golfe ou la région MENA n'a été recensé cette semaine. Ces chiffres constituent donc un contexte permanent issu de notre jeu de données (mis à jour le 21 mars 2026), et non une actualité. Les scores de 237 métiers sont disponibles sur le [tableau de bord du risque IA par métier](/career)."
+          }
+        ],
+        "faq": [
+          {
+            "q": "Pourquoi Enphase Energy figure-t-elle sans chiffre de postes ?",
+            "a": "Le Pulse ne dispose d'aucun chiffre de postes pour cet événement. Il est classé « suspecté » : l'automatisation en est manifestement le moteur, mais l'entreprise ne l'a pas déclaré officiellement. Il compte parmi les quatre événements de la semaine mais n'ajoute rien au total."
+          },
+          {
+            "q": "Que signifient les catégories direct, contributif et suspecté ?",
+            "a": "« Direct » signifie que l'entreprise a explicitement déclaré que l'IA était à l'origine des suppressions. « Contributif » signifie que l'IA est citée parmi d'autres facteurs, comme le chiffre d'affaires, un changement de stratégie ou une intégration. « Suspecté » signifie que l'automatisation est manifestement le moteur sans avoir été déclarée officiellement, en général dans le back-office, le support informatique ou les opérations centrales."
+          },
+          {
+            "q": "Les suppressions chez Oracle, Microsoft et Canva ont-elles été comptées cette semaine ?",
+            "a": "Non. Canva (1,271, 1er novembre), Nice (500, 1er novembre), Oracle (21,000, 23 juin) et Microsoft (4,800, 1er mai) ont été recensées avant cette semaine : elles n'entrent donc pas dans le total de la semaine."
+          },
+          {
+            "q": "Quel lien entre l'exposition à l'IA et le chômage actuel en Arabie saoudite ?",
+            "a": "Ces deux indicateurs mesurent des choses différentes. Le chômage des Saoudiens s'établit à 6.5 %, et à 14.8 % chez les jeunes Saoudiens (enquête sur la population active de la GASTAT, T2 2026). Le chômage compte les personnes sans emploi aujourd'hui. L'exposition décrit les emplois susceptibles d'évoluer, pas des pertes. Pour situer votre propre métier, utilisez le [Profil personnel de risque IA](/profile)."
+          }
+        ],
+        "key_takeaway": "10,610 suppressions de postes ont été annoncées du 26 au 29 novembre 2026, l'IA étant citée dans 3 des 4 entreprises, et 10,000 d'entre elles reposent sur un plan que SAP n'avait pas encore arrêté. En Arabie saoudite, 4.49 millions d'emplois GOSI, dont 1.15 million occupés par des Saoudiens, sont fortement exposés à l'IA. La finance est le plus saoudisé des cinq secteurs les plus exposés (82.4 %) et doit désormais appliquer un quota de 50% sur 17 métiers : le premier signal à y surveiller est donc l'embauche, pas les licenciements.",
+        "sources": [
+          {
+            "label": "Bloomberg via Yahoo Finance : SAP envisage une restructuration centrée sur l'IA (26 nov. 2026)",
+            "url": "https://finance.yahoo.com"
+          },
+          {
+            "label": "Anthropic : entretiens avec des entreprises sur l'automatisation par l'IA et l'embauche (23 nov. 2026)",
+            "url": "https://www.anthropic.com"
+          },
+          {
+            "label": "Argaam : le HRSD impose 50% de Saoudisation dans 17 métiers financiers spécialisés (22 nov. 2026)",
+            "url": "https://www.argaam.com"
+          },
+          {
+            "label": "Invezz : données de Challenger, Gray & Christmas sur les suppressions de postes américaines attribuées à l'IA (12 nov. 2026)",
+            "url": "https://invezz.com"
+          },
+          {
+            "label": "Brief.news : dépenses dans l'IA et réductions d'effectifs dans la tech (21 nov. 2026)",
+            "url": "https://brief.news"
+          },
+          {
+            "label": "Storyboard18 : réduction des effectifs chez Swiggy Instamart (26 nov. 2026)",
+            "url": "https://www.storyboard18.com"
+          },
+          {
+            "label": "Outils de suivi AI Layoffs et AI Lately, compilés dans le Weekly Pulse du SHIFT Observatory",
+            "url": "/pulse"
+          },
+          {
+            "label": "GASTAT, enquête sur la population active, T2 2026",
+            "url": "https://www.stats.gov.sa"
+          },
+          {
+            "label": "SHIFT Observatory, tableau de bord du risque IA par métier (données mises à jour le 21 mars 2026)",
+            "url": "/career"
+          }
+        ]
+      },
+      "ar": {
+        "title": "10,610 تسريحًا والذكاء الاصطناعي في 3: قراءة سعودية، 30 نوفمبر",
+        "description": "10,610 وظيفة أُلغيت هذا الأسبوع، منها 10,000 خطة غير مؤكدة لدى SAP، والذكاء الاصطناعي مذكور في 3 من 4 شركات. ونسبة سعودة 50% لـ17 مهنة مالية.",
+        "lede": "سُجّل هذا الأسبوع 10,610 تسريحًا، ذُكر الذكاء الاصطناعي في 3 من الشركات الأربع المعنية، و10,000 منها تخفيضات لا تزال SAP تدرسها. تعود الأحداث إلى الفترة من 26 إلى 29 نوفمبر 2026، والمجموع الأسبوعي مرتفع مقارنة بالأسبوع السابق في نشرتنا الأسبوعية Weekly Pulse.\n\nغير أن هذا الرقم الرئيسي يقوم كليًا تقريبًا على فرضية. فالتخفيضات المحتملة في SAP وحدها تمثل نحو 94 % من المجموع؛ وإذا استُبعدت ينخفض عدد الأسبوع إلى 610، في Swiggy Instamart بالهند وGainsight في الولايات المتحدة. ولم تنسب أي شركة معنية أي حدث هذا الأسبوع إلى الذكاء الاصطناعي بشكل مباشر.\n\nوفي السعودية، تحمل 4,491,136 وظيفة من أصل 12,508,036 وظيفة مسجلة لدى المؤسسة العامة للتأمينات الاجتماعية (GOSI)، منها 1,154,168 وظيفة يشغلها سعوديون، تعرضًا كبيرًا للذكاء الاصطناعي وفق مقياس مرجّح بالمخاطر. وهذا مؤشر يقيس التعرض، وليس توقعًا لفقدان الوظائف. وتتوفر الأسابيع السابقة في [جميع أعداد Pulse](/pulse).",
+        "h2_sections": [
+          {
+            "q": "ما الذي تخطط له SAP، وما الذي سُجّل أيضًا هذا الأسبوع؟",
+            "body": "في 26 نوفمبر 2026، أفادت Bloomberg (عبر Yahoo Finance) بأن SAP تدرس إلغاء 10,000 وظيفة على الأقل، أي نحو 9 % من قوتها العاملة، في إطار إعادة تنظيم أنشطتها حول الذكاء الاصطناعي. وحتى تاريخ النشر لم تكن الشركة قد أعلنت قرارًا نهائيًا. نصنّف هذا الحدث على أنه «مساهم»: يُذكر الذكاء الاصطناعي إلى جانب عوامل أخرى. الحدث الأبرز هذا الأسبوع أوروبي، صادر عن مجموعة ألمانية. أما التخفيضات الأخرى المسجلة فمصدرها الهند والولايات المتحدة.\n\n| الشركة | البلد | الوظائف الملغاة | دور الذكاء الاصطناعي | التاريخ | المصدر |\n|---|---|---|---|---|---|\n| SAP | ألمانيا | 10,000 (محتملة) | مساهم | 26 نوفمبر 2026 | Bloomberg عبر Yahoo Finance |\n| Swiggy Instamart | الهند | 340 | مساهم | 26 نوفمبر 2026 | AI Layoffs / Storyboard18 |\n| Gainsight | الولايات المتحدة | 270 | مساهم | 29 نوفمبر 2026 | AI Layoffs |\n| Enphase Energy | الولايات المتحدة | لا يوجد رقم مسجل | مشتبه به | 29 نوفمبر 2026 | AI Layoffs |\n\nيحصي متتبع آخر، AI Lately، ‏10,830 عاملًا متأثرًا في الأسبوع الذي يبدأ في 23 نوفمبر، معظمهم في SAP. أما مجموعنا فهو حاصل جمع الأحداث الأربعة أعلاه. ولا تفسر بياناتنا الفرق بين الرقمين."
+          },
+          {
+            "q": "هل يلغي الذكاء الاصطناعي الوظائف أم يبطئ التوظيف؟",
+            "body": "إبطاء التوظيف هو الأثر الأكثر شيوعًا، وفق مقابلات مع شركات نشرتها Anthropic في 23 نوفمبر 2026. فقد أفادت الشركات بأنها توظف أقل بسبب الذكاء الاصطناعي أكثر مما تسرّح موظفين بسببه. ورصدت المقابلات نفسها أتمتة واسعة في هندسة البرمجيات وخدمة العملاء ووظائف المكاتب الخلفية.\n\nويربط تقرير لـBrief.news بتاريخ 21 نوفمبر التخفيضات في شركات التكنولوجيا بتزايد الاستثمار في الذكاء الاصطناعي، بما في ذلك الإنفاق على الرقائق ومراكز البيانات. وفي هذا التقرير، تجمع التخفيضات بين الأتمتة وخفض التكاليف وإعادة توجيه رأس المال، لذا لا يمكن نسبتها كلها مباشرة إلى الذكاء الاصطناعي. والنتيجة العملية: الوظائف التي لا تُفتح أصلًا لا تظهر في أي إحصاء للتسريحات. ولذلك لا يرصد متتبع أسبوعي مثل متتبعنا إلا الجزء الظاهر من هذا التحول."
+          },
+          {
+            "q": "ما حجم حصة تسريحات الولايات المتحدة المنسوبة إلى الذكاء الاصطناعي في 2026؟",
+            "body": "نحو الخُمس. فقد ذكر أصحاب العمل الأمريكيون الذكاء الاصطناعي سببًا في 121,401 وظيفة أُعلن عن إلغائها خلال الأشهر العشرة الأولى من 2026، وفق بيانات Challenger, Gray & Christmas التي نقلتها Invezz في 12 نوفمبر. كما يدرج متتبع AI Layoffs ‏318 شركة رُبطت تخفيضات قوتها العاملة بالذكاء الاصطناعي منذ 2023، سواء من صاحب العمل نفسه أو من تقارير موثوقة. وسُجّلت 245 شركة منها في 2026، في قطاعات التكنولوجيا والبنوك والتجزئة والأدوية وغيرها."
+          },
+          {
+            "q": "ماذا تشترط نسبة السعودة الجديدة لوظائف القطاع المالي؟",
+            "body": "يجب أن يشغل سعوديون الآن نصف الوظائف في 17 مهنة مالية متخصصة. أعلنت وزارة الموارد البشرية والتنمية الاجتماعية (HRSD) اشتراط نسبة 50% في 22 نوفمبر 2026، بحسب ما نقلته أرقام (Argaam). ويسري القرار على منشآت القطاع الخاص التي توظف عاملين اثنين أو أكثر في المهن المستهدفة. ولا يتضمن سجلنا الأسبوعي قائمة المهن الـ17 ولا تاريخ سريان القرار.\n\nتأتي هذه النسبة في قطاع مصنّف أصلًا ضمن القطاعات المعرّضة. إذ يحمل قطاع الأنشطة المالية وأنشطة التأمين درجة مخاطر ذكاء اصطناعي تبلغ 62/100، ويضم 107,430 موظفًا. وبنسبة 82.4 %، يسجل أعلى حصة للسعوديين بين القطاعات الخمسة الأكثر تعرضًا للذكاء الاصطناعي التي نتابعها، وضغط نطاقات عليه مرتفع جدًا. وفي قراءتنا، تشير نتائج Anthropic إلى أن أحجام التوظيف هي المؤشر الأول الواجب متابعته في هذا القطاع، قبل التسريحات. ويمكن للعاملين السعوديين في القطاع المالي الاطلاع على وظيفة محددة، مثل [المحاسبين](/job/accountants). وتندرج هذه القاعدة ضمن الإطار العام، نطاقات المطوّر (القرار الوزاري رقم 182495، بتاريخ 23 مايو 2021)، الذي يعتمد النطاقات: الأحمر، والأخضر المنخفض، والأخضر المتوسط، والأخضر المرتفع، والبلاتيني."
+          },
+          {
+            "q": "ما القطاعات السعودية الأخرى المعرّضة للأتمتة الموصوفة هذا الأسبوع؟",
+            "body": "يسجل قطاع الخدمات الإدارية وخدمات الدعم 72/100 على مقياسنا لمخاطر الذكاء الاصطناعي، ويضم 1,454,646 موظفًا، 17.6 % منهم سعوديون، مع ضغط نطاقات متوسط. ومن المرجح أن تتركز وظائف المكاتب الخلفية وخدمة العملاء إلى حد كبير في هذا القطاع، بينما تقترب هندسة البرمجيات أكثر من قطاع المعلومات والاتصالات. هذا الربط استنتاج خاص بنا، وليس حصة مقيسة.\n\n| القطاع | مخاطر الذكاء الاصطناعي /100 | الموظفون | حصة السعوديين | ضغط نطاقات |\n|---|---|---|---|---|\n| تجارة الجملة والتجزئة | 55 | 1,823,181 | 22.3 % | مرتفع |\n| الأنشطة المهنية والعلمية والتقنية | 52 | 294,579 | 47.1 % | متوسط |\n| المعلومات والاتصالات (ICT) | 45 | 178,594 | 57.2 % | مرتفع |\n\nومن بين هذه القطاعات الخمسة، يضم قطاع تجارة الجملة والتجزئة أكبر قوة عاملة وأكبر عدد من الموظفين السعوديين، نحو 406,569. ولم يُسجَّل هذا الأسبوع أي حدث أتمتة في الخليج أو منطقة الشرق الأوسط وشمال أفريقيا. لذا فهذه الأرقام سياق ثابت من مجموعة بياناتنا (المحدّثة في 21 مارس 2026)، وليست أخبارًا. وتتوفر درجات 237 مهنة منفردة على [لوحة مخاطر الوظائف من الذكاء الاصطناعي](/career)."
+          }
+        ],
+        "faq": [
+          {
+            "q": "لماذا تظهر Enphase Energy دون رقم للوظائف؟",
+            "a": "لا يتضمن Pulse رقمًا للوظائف في هذا الحدث. وهو مصنّف «مشتبه به»: الأتمتة هي المحرك الواضح، لكن الشركة لم تصرّح بذلك رسميًا. ويُحتسب ضمن الأحداث الأربعة لهذا الأسبوع لكنه لا يضيف شيئًا إلى المجموع."
+          },
+          {
+            "q": "ماذا تعني التصنيفات مباشر ومساهم ومشتبه به؟",
+            "a": "«مباشر» يعني أن الشركة قالت صراحة إن الذكاء الاصطناعي سبب التخفيضات. و«مساهم» يعني أن الذكاء الاصطناعي مذكور بين عوامل أخرى، مثل الإيرادات أو تغيير الاستراتيجية أو عملية دمج. و«مشتبه به» يعني أن الأتمتة هي المحرك الواضح لكن لم يُصرَّح بذلك رسميًا، وغالبًا في المكاتب الخلفية أو الدعم التقني أو العمليات الأساسية."
+          },
+          {
+            "q": "هل احتُسبت تخفيضات Oracle وMicrosoft وCanva هذا الأسبوع؟",
+            "a": "لا. فقد سُجّلت Canva ‏(1,271، في 1 نوفمبر) وNice ‏(500، في 1 نوفمبر) وOracle ‏(21,000، في 23 يونيو) وMicrosoft ‏(4,800، في 1 مايو) قبل هذا الأسبوع، لذا فهي خارج مجموع هذا الأسبوع."
+          },
+          {
+            "q": "ما علاقة التعرض للذكاء الاصطناعي بمعدل البطالة الحالي في السعودية؟",
+            "a": "إنهما يقيسان أمرين مختلفين. يبلغ معدل البطالة بين السعوديين 6.5 %، و14.8 % بين الشباب السعوديين (مسح القوى العاملة، الهيئة العامة للإحصاء GASTAT، الربع الثاني 2026). تحصي البطالة الأشخاص الذين لا يعملون اليوم، أما التعرض فيصف وظائف معرّضة للتغيير، لا خسائر. ولمعرفة موقع وظيفتك، استخدم [الملف الشخصي لمخاطر الذكاء الاصطناعي](/profile)."
+          }
+        ],
+        "key_takeaway": "أُبلغ عن 10,610 وظيفة ملغاة بين 26 و29 نوفمبر 2026، مع ذكر الذكاء الاصطناعي لدى 3 من الشركات الأربع، و10,000 منها تستند إلى خطة لم تحسم SAP قرارها بشأنها بعد. وفي السعودية، تتعرض 4.49 مليون وظيفة مسجلة في GOSI، منها 1.15 مليون يشغلها سعوديون، بشكل كبير للذكاء الاصطناعي. والقطاع المالي هو الأعلى سعودةً بين القطاعات الخمسة الأكثر تعرضًا (82.4 %)، ويواجه الآن نسبة 50% في 17 وظيفة، لذا فالإشارة الأولى الواجب رصدها فيه هي التوظيف، لا التسريحات.",
+        "sources": [
+          {
+            "label": "Bloomberg عبر Yahoo Finance: SAP تدرس إعادة هيكلة محورها الذكاء الاصطناعي (26 نوفمبر 2026)",
+            "url": "https://finance.yahoo.com"
+          },
+          {
+            "label": "Anthropic: مقابلات مع شركات حول الأتمتة بالذكاء الاصطناعي والتوظيف (23 نوفمبر 2026)",
+            "url": "https://www.anthropic.com"
+          },
+          {
+            "label": "أرقام (Argaam): وزارة الموارد البشرية تفرض سعودة 50% في 17 مهنة مالية متخصصة (22 نوفمبر 2026)",
+            "url": "https://www.argaam.com"
+          },
+          {
+            "label": "Invezz: بيانات Challenger, Gray & Christmas عن تخفيضات الوظائف الأمريكية المنسوبة إلى الذكاء الاصطناعي (12 نوفمبر 2026)",
+            "url": "https://invezz.com"
+          },
+          {
+            "label": "Brief.news: الإنفاق على الذكاء الاصطناعي وتقليص القوى العاملة في شركات التكنولوجيا (21 نوفمبر 2026)",
+            "url": "https://brief.news"
+          },
+          {
+            "label": "Storyboard18: تقليص القوى العاملة في Swiggy Instamart (26 نوفمبر 2026)",
+            "url": "https://www.storyboard18.com"
+          },
+          {
+            "label": "متتبعا AI Layoffs وAI Lately، مجمّعان في نشرة Weekly Pulse من SHIFT Observatory",
+            "url": "/pulse"
+          },
+          {
+            "label": "مسح القوى العاملة، الهيئة العامة للإحصاء (GASTAT)، الربع الثاني 2026",
+            "url": "https://www.stats.gov.sa"
+          },
+          {
+            "label": "لوحة مخاطر الوظائف من الذكاء الاصطناعي من SHIFT Observatory (بيانات محدّثة في 21 مارس 2026)",
+            "url": "/career"
+          }
+        ]
+      }
+    }
   }
 ]
