@@ -30,7 +30,7 @@ import {
   COST_DATABASE,
   CITY_EXCHANGE_RATES,
   COST_CATEGORIES,
-  getPriceTrends,
+  PRICE_PULSE_INDICATORS,
   getCostsByCategory,
 } from "@/data/relocation-costs";
 import type { CityId, CostCategory, CostItem } from "@/data/relocation-costs";
@@ -351,11 +351,6 @@ export default function RelocateClient({
         cheaper: d.diffPct < 0,
       }));
   }, [radarData]);
-
-  /* ---- Price Pulse (city-specific) ---- */
-  const priceTrends = useMemo(() => {
-    return getPriceTrends().filter((item) => item.prices[saudiCostId] !== undefined);
-  }, [saudiCostId]);
 
   /* ---- Derived values for verdict/negotiation ---- */
   const minSalary = result ? result.saudi_total_sar : 0;
@@ -725,35 +720,28 @@ export default function RelocateClient({
             </div>
           )}
 
-          {/* ---- PRICE PULSE TICKER ---- */}
-          {priceTrends.length > 0 && (
-            <div className="bg-gray-900/50 border border-gray-800/50 rounded-md p-3 mb-6">
-              <div className="text-xs uppercase tracking-widest text-cyan-400 mb-0.5 font-bold flex items-center gap-2 flex-wrap">
-                <span>{r.pricePulse} — {r.pricePulseDate}</span>
-                <span className="inline-block px-1.5 py-0.5 rounded text-[9px] font-medium bg-amber-500/10 border border-amber-500/30 text-amber-300 normal-case tracking-normal">{r.pricePulseEstimated}</span>
-              </div>
-              <div className="text-[10px] text-text-muted mb-2">{r.pricePulseSubtitle.replace("{city}", saudiName)}</div>
-              <div className="overflow-x-auto tabs-scroll">
-                <div className="inline-flex items-center gap-0 text-xs font-mono">
-                  {priceTrends.map((item, i) => {
-                    const price = item.prices[saudiCostId];
-                    return (
-                      <span key={item.id} className="inline-flex items-center">
-                        {i > 0 && <span className="text-gray-700 mx-2">|</span>}
-                        <span className={item.trend === "up" ? "text-red-400" : "text-green-400"}>{item.trend === "up" ? "▲" : "▼"}</span>
-                        <span className="text-text-secondary ml-1">{ln(lang, item)}</span>
-                        {price !== undefined && <span className="text-text-muted ml-1">{fmtN(price)} SAR</span>}
-                        <span className={`ml-1 ${item.trend === "up" ? "text-red-400" : "text-green-400"}`}>
-                          {item.trendPct! > 0 ? "+" : ""}{item.trendPct}%
-                        </span>
-                        <span className="text-gray-600 ml-1">{r.pricePulseVs}</span>
-                      </span>
-                    );
-                  })}
-                </div>
+          {/* ---- PRICE PULSE TICKER: GASTAT national CPI, October vs September ---- */}
+          <div className="bg-gray-900/50 border border-gray-800/50 rounded-md p-3 mb-6">
+            <div className="text-xs uppercase tracking-widest text-cyan-400 mb-0.5 font-bold flex items-center gap-2 flex-wrap">
+              <span>{r.pricePulse} — {r.pricePulseDate}</span>
+              <span className="inline-block px-1.5 py-0.5 rounded text-[9px] font-medium bg-amber-500/10 border border-amber-500/30 text-amber-300 normal-case tracking-normal">{r.pricePulseEstimated}</span>
+            </div>
+            <div className="text-[10px] text-text-muted mb-2">{r.pricePulseSubtitle}</div>
+            <div className="overflow-x-auto tabs-scroll">
+              <div className="inline-flex items-center gap-0 text-xs font-mono">
+                {PRICE_PULSE_INDICATORS.map((item, i) => (
+                  <span key={item.id} className="inline-flex items-center">
+                    {i > 0 && <span className="text-gray-700 mx-2">|</span>}
+                    <span className="text-text-secondary">{ln(lang, item)}</span>
+                    <span className={`ml-1 ${item.changePct > 0 ? "text-red-400" : "text-text-muted"}`}>
+                      {item.changePct > 0 ? "+" : ""}{item.changePct}%
+                    </span>
+                    <span className="text-gray-600 ml-1">{r.pricePulseVs}</span>
+                  </span>
+                ))}
               </div>
             </div>
-          )}
+          </div>
 
           {/* ---- TAB NAVIGATION with item counts ---- */}
           <div className="relative mb-6">
@@ -1026,61 +1014,34 @@ export default function RelocateClient({
                 </div>
               </div>
 
-              {/* Price Pulse GRID */}
-              {priceTrends.length > 0 && (
-                <div className="bg-bg-card/60 border border-white/10 rounded-xl p-5 md:p-6">
-                  <div className="flex items-center gap-2 flex-wrap mb-1">
-                    <h3 className="text-xs font-bold text-cyan-400 uppercase tracking-[0.2em]">{r.pricePulse} — {r.pricePulseDate}</h3>
-                    <span className="inline-block px-1.5 py-0.5 rounded text-[10px] font-medium bg-amber-500/10 border border-amber-500/30 text-amber-300">{r.pricePulseEstimated}</span>
-                  </div>
-                  <p className="text-[10px] text-text-muted mb-4">{r.pricePulseSubtitle.replace("{city}", saudiName)}</p>
-                  <div className="overflow-x-auto">
-                    <table className="w-full text-sm">
-                      <thead>
-                        <tr className="border-b border-white/10">
-                          <th className="text-left py-2 px-3 text-xs text-text-muted uppercase tracking-wider font-medium">{r.ppItem}</th>
-                          <th className="text-right py-2 px-3 text-xs text-text-muted uppercase tracking-wider font-medium">{r.ppCity}</th>
-                          <th className="text-right py-2 px-3 text-xs text-text-muted uppercase tracking-wider font-medium">{r.ppPrice} (SAR)</th>
-                          {originCostId && (
-                            <th className="text-right py-2 px-3 text-xs text-text-muted uppercase tracking-wider font-medium">
-                              {r.ppOriginPrice.replace("{currency}", origin.currency)}
-                            </th>
-                          )}
-                          <th className="text-center py-2 px-3 text-xs text-text-muted uppercase tracking-wider font-medium">{r.ppTrend}</th>
-                          <th className="text-right py-2 px-3 text-xs text-text-muted uppercase tracking-wider font-medium">{r.ppChange}</th>
-                          <th className="text-right py-2 px-3 text-xs text-text-muted uppercase tracking-wider font-medium">{r.pricePulseVs}</th>
-                        </tr>
-                      </thead>
-                      <tbody>
-                        {priceTrends.map((item, i) => {
-                          const price = item.prices[saudiCostId];
-                          return (
-                            <tr key={item.id} className={`border-b border-white/5 ${i % 2 === 0 ? "bg-white/[0.02]" : ""}`}>
-                              <td className="py-2 px-3 text-text-secondary">{ln(lang, item)}</td>
-                              <td className="py-2 px-3 text-right text-text-muted text-xs">{saudiName}</td>
-                              <td className="py-2 px-3 text-right font-mono text-text-primary">{price !== undefined ? fmtN(price) + " SAR" : "—"}</td>
-                              {originCostId && (
-                                <td className="py-2 px-3 text-right font-mono text-text-muted">
-                                  {price !== undefined ? sarToLocal(price, originRate, origin.currencySymbol) : "—"}
-                                </td>
-                              )}
-                              <td className="py-2 px-3 text-center">
-                                <span className={item.trend === "up" ? "text-red-400" : "text-green-400"}>
-                                  {item.trend === "up" ? "▲" : "▼"}
-                                </span>
-                              </td>
-                              <td className={`py-2 px-3 text-right font-mono ${item.trend === "up" ? "text-red-400" : "text-green-400"}`}>
-                                {item.trendPct! > 0 ? "+" : ""}{item.trendPct}%
-                              </td>
-                              <td className="py-2 px-3 text-right text-gray-600 text-xs">{r.pricePulseVs}</td>
-                            </tr>
-                          );
-                        })}
-                      </tbody>
-                    </table>
-                  </div>
+              {/* Price Pulse GRID: national CPI categories, not city item prices */}
+              <div className="bg-bg-card/60 border border-white/10 rounded-xl p-5 md:p-6">
+                <div className="flex items-center gap-2 flex-wrap mb-1">
+                  <h3 className="text-xs font-bold text-cyan-400 uppercase tracking-[0.2em]">{r.pricePulse} — {r.pricePulseDate}</h3>
+                  <span className="inline-block px-1.5 py-0.5 rounded text-[10px] font-medium bg-amber-500/10 border border-amber-500/30 text-amber-300">{r.pricePulseEstimated}</span>
                 </div>
-              )}
+                <p className="text-[10px] text-text-muted mb-4">{r.pricePulseSubtitle}</p>
+                <div className="overflow-x-auto">
+                  <table className="w-full text-sm">
+                    <thead>
+                      <tr className="border-b border-white/10">
+                        <th className="text-left py-2 px-3 text-xs text-text-muted uppercase tracking-wider font-medium">{r.ppItem}</th>
+                        <th className="text-right py-2 px-3 text-xs text-text-muted uppercase tracking-wider font-medium">{r.ppChange} {r.pricePulseVs}</th>
+                      </tr>
+                    </thead>
+                    <tbody>
+                      {PRICE_PULSE_INDICATORS.map((item, i) => (
+                        <tr key={item.id} className={`border-b border-white/5 ${i % 2 === 0 ? "bg-white/[0.02]" : ""}`}>
+                          <td className="py-2 px-3 text-text-secondary">{ln(lang, item)}</td>
+                          <td className={`py-2 px-3 text-right font-mono ${item.changePct > 0 ? "text-red-400" : "text-text-muted"}`}>
+                            {item.changePct > 0 ? "+" : ""}{item.changePct}%
+                          </td>
+                        </tr>
+                      ))}
+                    </tbody>
+                  </table>
+                </div>
+              </div>
             </div>
           )}
 

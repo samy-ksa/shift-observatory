@@ -147,7 +147,9 @@ export const COST_CATEGORIES: Record<
 
 /* ------------------------------------------------------------------ */
 /* Exchange rates: 1 local currency unit → SAR                         */
-/* Last updated: 2026-04-01 — sources: Yahoo Finance, exchange-rates.org */
+/* Last updated: 2026-12-01 (latest ECB fixing: 2026-11-30). */
+/* ECB: https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml */
+/* SAMA USD peg: https://www.sama.gov.sa/en-US/MediaCenter/News/Pages/news-557.aspx */
 /* ------------------------------------------------------------------ */
 
 export const CITY_EXCHANGE_RATES: Record<CityId, number> = {
@@ -156,10 +158,10 @@ export const CITY_EXCHANGE_RATES: Record<CityId, number> = {
   dammam: 1, // SAR
   makkah: 1, // SAR
   madinah: 1, // SAR
-  paris: 4.40, // EUR → SAR (+4.8% YTD 2026, EUR strong vs SAR)
-  london: 5.04, // GBP → SAR (avg 2026 = 5.05, stable)
+  paris: 4.0852, // EUR → SAR: 1.0894 USD/EUR × 3.75 SAR/USD (ECB 2026-11-30; SAMA peg)
+  london: 4.8931, // GBP → SAR: 4.08525 / 0.83490 GBP/EUR (ECB 2026-11-30)
   new_york: 3.75, // USD → SAR (pegged, unchanged)
-  sydney: 2.42, // AUD → SAR (no reliable Apr 2026 source — unchanged)
+  sydney: 2.4791, // AUD → SAR: 4.08525 / 1.6479 AUD/EUR (ECB 2026-11-30)
   dubai: 1.02, // AED → SAR
   cairo: 0.075, // EGP → SAR
   mumbai: 0.045, // INR → SAR
@@ -169,6 +171,18 @@ export const CITY_EXCHANGE_RATES: Record<CityId, number> = {
   tunis: 1.2, // TND → SAR
   beirut: 3.75, // USD → SAR (Beirut uses USD)
 };
+
+/* Latest published national monthly CPI movements, October vs September 2026.
+ * These are Saudi-wide category indices, not changes in any city's listed prices.
+ * Source: GASTAT CPI October 2026, published November 2026:
+ * https://www.stats.gov.sa/documents/20117/2435267/CPI-Oct+2026-EN.pdf/c2c30be0-d6cf-76df-a421-e9628787ca0b
+ */
+export const PRICE_PULSE_INDICATORS = [
+  { id: "rent", name_en: "Actual housing rents", name_ar: "إيجارات المساكن الفعلية", name_fr: "Loyers résidentiels réels", changePct: 0.4 }, // GASTAT Oct 2026 vs Sep 2026: +0.4%
+  { id: "food", name_en: "Food and beverages", name_ar: "الأغذية والمشروبات", name_fr: "Alimentation et boissons", changePct: 0.2 }, // GASTAT Oct 2026 vs Sep 2026: +0.2%
+  { id: "education", name_en: "Education services", name_ar: "خدمات التعليم", name_fr: "Services d'éducation", changePct: 0 }, // GASTAT Oct 2026 vs Sep 2026: 0.0%
+  { id: "transport", name_en: "Transport", name_ar: "النقل", name_fr: "Transports", changePct: 0 }, // GASTAT Oct 2026 vs Sep 2026: 0.0%
+] as const;
 
 /* ------------------------------------------------------------------ */
 /* ALL prices in LOCAL CURRENCY for each city                           */
@@ -189,7 +203,7 @@ export const COST_DATABASE: CostItem[] = [
     category: "groceries_staples",
     subcategory: "dairy",
     prices: {
-      riyadh: 6.5,
+      riyadh: 6.63, // Numbeo Riyadh, last update 2026-11-26: https://www.numbeo.com/cost-of-living/in/Riyadh
       jeddah: 6.3,
       dammam: 6.0,
       makkah: 5.7,
@@ -219,7 +233,7 @@ export const COST_DATABASE: CostItem[] = [
     category: "groceries_staples",
     subcategory: "bakery",
     prices: {
-      riyadh: 4.5,
+      riyadh: 4.16, // Numbeo Riyadh, 1 lb white loaf, 2026-11-26: https://www.numbeo.com/cost-of-living/in/Riyadh
       jeddah: 4.5,
       dammam: 4.0,
       makkah: 3.8,
@@ -297,8 +311,6 @@ export const COST_DATABASE: CostItem[] = [
       tunis: 4.63,
       beirut: 3.7,
     },
-    trend: "up",
-    trendPct: 0.8,
   },
   {
     id: "chicken_1kg",
@@ -357,8 +369,6 @@ export const COST_DATABASE: CostItem[] = [
       tunis: 45.29,
       beirut: 11.51,
     },
-    trend: "up",
-    trendPct: 1.5,
   },
   {
     id: "lamb_1kg",
@@ -387,8 +397,6 @@ export const COST_DATABASE: CostItem[] = [
       tunis: 50.0,
       beirut: 14.0,
     },
-    trend: "up",
-    trendPct: 4.5,
   },
   {
     id: "tomatoes_1kg",
@@ -417,8 +425,6 @@ export const COST_DATABASE: CostItem[] = [
       tunis: 2.23,
       beirut: 1.19,
     },
-    trend: "up",
-    trendPct: 3.0,
   },
   {
     id: "potatoes_1kg",
@@ -841,8 +847,6 @@ export const COST_DATABASE: CostItem[] = [
       tunis: 12.5,
       beirut: 7.0,
     },
-    trend: "up",
-    trendPct: 0.5,
   },
   {
     id: "starbucks",
@@ -943,7 +947,7 @@ export const COST_DATABASE: CostItem[] = [
     category: "dining",
     subcategory: "restaurant",
     prices: {
-      riyadh: 220.0,
+      riyadh: 250.0, // Numbeo Riyadh, meal for two, mid-range, three courses, 2026-11-26: https://www.numbeo.com/cost-of-living/in/Riyadh
       jeddah: 200.0,
       dammam: 180.0,
       makkah: 171,
@@ -961,8 +965,6 @@ export const COST_DATABASE: CostItem[] = [
       tunis: 60.0,
       beirut: 40.0,
     },
-    trend: "up",
-    trendPct: 0.8,
   },
 
   // ============ DIGITAL SUBSCRIPTIONS ============
@@ -1219,8 +1221,6 @@ export const COST_DATABASE: CostItem[] = [
       tunis: 3500,
       beirut: 1100,
     },
-    trend: "down",
-    trendPct: -1.5,
   },
   {
     id: "macbook_air_m3",
@@ -1343,8 +1343,9 @@ export const COST_DATABASE: CostItem[] = [
     },
     trend: "stable",
     trendPct: 0,
-    note_en: "Aramco official price — unchanged since Jan 2026. 95-octane: 2.33 SAR/L. 91-octane: 2.18 SAR/L.",
-    note_ar: "سعر أرامكو الرسمي — ثابت منذ يناير 2026. بنزين 95: 2.33 ريال/لتر. بنزين 91: 2.18 ريال/لتر.",
+    // Source: https://www.aramco.com/en/what-we-do/energy-products/retail-fuels (November 2026)
+    note_en: "Aramco November 2026: 95-octane 2.33 SAR/L; 91-octane 2.18 SAR/L. December price not yet published on 1 December.",
+    note_ar: "أسعار أرامكو في نوفمبر 2026: بنزين 95 بسعر 2.33 ريال/لتر وبنزين 91 بسعر 2.18 ريال/لتر. لم تُنشر أسعار ديسمبر بعد في 1 ديسمبر.",
   },
   {
     id: "diesel_1l",
@@ -1375,8 +1376,9 @@ export const COST_DATABASE: CostItem[] = [
     },
     trend: "stable",
     trendPct: 0,
-    note_en: "Aramco official — 1.79 SAR/L since Jan 2026 (up from 1.66 SAR in 2025).",
-    note_ar: "سعر أرامكو الرسمي — 1.79 ريال/لتر منذ يناير 2026 (ارتفع من 1.66 ريال في 2025).",
+    // Source: https://www.aramco.com/en/what-we-do/energy-products/retail-fuels (November 2026)
+    note_en: "Aramco November 2026: diesel 1.79 SAR/L. December price not yet published on 1 December.",
+    note_ar: "سعر أرامكو في نوفمبر 2026: الديزل 1.79 ريال/لتر. لم يُنشر سعر ديسمبر بعد في 1 ديسمبر.",
   },
   {
     id: "uber_10km",
@@ -1417,7 +1419,7 @@ export const COST_DATABASE: CostItem[] = [
     category: "transport",
     subcategory: "public",
     prices: {
-      riyadh: 200,
+      riyadh: 140, // Numbeo Riyadh, monthly public transport pass, 2026-11-26: https://www.numbeo.com/cost-of-living/in/Riyadh
       jeddah: 150,
       dammam: 140,
       makkah: 133,
@@ -1587,8 +1589,6 @@ export const COST_DATABASE: CostItem[] = [
       tunis: 175,
       beirut: 100,
     },
-    trend: "up",
-    trendPct: 6.0,
     note_en: "Summer AC costs can triple this in KSA",
     note_ar: "تكاليف التكييف صيفاً قد تتضاعف 3 مرات",
   },
@@ -1695,7 +1695,7 @@ export const COST_DATABASE: CostItem[] = [
     category: "fitness",
     subcategory: "entertainment",
     prices: {
-      riyadh: 65,
+      riyadh: 50, // Numbeo Riyadh, international-release cinema ticket, 2026-11-26: https://www.numbeo.com/cost-of-living/in/Riyadh
       jeddah: 60,
       dammam: 55,
       makkah: 52,
@@ -1727,7 +1727,7 @@ export const COST_DATABASE: CostItem[] = [
     category: "clothing",
     subcategory: "shoes",
     prices: {
-      riyadh: 450,
+      riyadh: 415.18, // Numbeo Riyadh, mid-range Nike running shoes, 2026-11-26: https://www.numbeo.com/cost-of-living/in/Riyadh
       jeddah: 430,
       dammam: 420,
       makkah: 399,
@@ -1757,7 +1757,7 @@ export const COST_DATABASE: CostItem[] = [
     category: "clothing",
     subcategory: "pants",
     prices: {
-      riyadh: 350,
+      riyadh: 240.50, // Numbeo Riyadh, Levi's 501 or similar jeans, 2026-11-26: https://www.numbeo.com/cost-of-living/in/Riyadh
       jeddah: 340,
       dammam: 330,
       makkah: 313.5,
@@ -1819,7 +1819,7 @@ export const COST_DATABASE: CostItem[] = [
     category: "housing",
     subcategory: "rent",
     prices: {
-      riyadh: 4400,   // freeze in effect — unchanged Q1 2026
+      riyadh: 4365.65, // Numbeo Riyadh, city-centre 1BR, 2026-11-26: https://www.numbeo.com/cost-of-living/in/Riyadh
       jeddah: 2200,   // +4.8% YoY (no regulatory cap)
       dammam: 1550,   // +3.3% YoY
       makkah: 2500,
@@ -1837,10 +1837,10 @@ export const COST_DATABASE: CostItem[] = [
       tunis: 912,
       beirut: 772,
     },
-    trend: "up",
-    trendPct: 0.3,
-    note_en: "Riyadh: 5-year rent freeze active (Real Estate Authority, Dec 2025). Landlords must give 365-day notice for non-renewal. Jeddah: +3-6% YoY, no cap. Dammam: +2-4% YoY. GASTAT Apr 2026: actual rentals +4.8% YoY.",
-    note_fr: "Riyad : gel des loyers 5 ans en vigueur (Autorité Immobilière, déc. 2025). Djeddah : +3-6% par an, pas de plafond réglementaire.",
+    // REGA 2025-09-25: https://rega.gov.sa/en/media-center/news-announcements/in-line-with-hrh-crown-prince-s-directive-to-take-several-measures-to-achieve-balance-in-the-real-estate-sector-in-riyadh-approval-has-been-issued-for-regulatory-provisions-aimed-at-regulating-the-relationship-between-landlords-and-tenants/
+    // GASTAT October 2026 CPI: national actual rents +0.4% month on month (source above).
+    note_en: "Riyadh rents are subject to a five-year freeze from 25 September 2025. The national rental CPI rose 0.4% in October 2026; this is not a Riyadh rent change.",
+    note_fr: "À Riyad, les loyers sont gelés pour cinq ans depuis le 25 septembre 2025. L’indice national des loyers a augmenté de 0,4 % en octobre 2026 ; ce n’est pas une variation propre à Riyad.",
   },
   {
     id: "rent_3br_center",
@@ -1851,7 +1851,7 @@ export const COST_DATABASE: CostItem[] = [
     category: "housing",
     subcategory: "rent",
     prices: {
-      riyadh: 7950,   // +1.9% (freeze allows max 2% YoY)
+      riyadh: 7993.33, // Numbeo Riyadh, city-centre 3BR, 2026-11-26: https://www.numbeo.com/cost-of-living/in/Riyadh
       jeddah: 3980,   // +4.7% YoY
       dammam: 2890,   // +3.2% YoY
       makkah: 4500,
@@ -1869,8 +1869,6 @@ export const COST_DATABASE: CostItem[] = [
       tunis: 1424,
       beirut: 2026,
     },
-    trend: "up",
-    trendPct: 0.6,
   },
   {
     id: "rent_compound",
@@ -1881,10 +1879,6 @@ export const COST_DATABASE: CostItem[] = [
     category: "housing",
     subcategory: "compound",
     prices: { riyadh: 18500, jeddah: 12550, dammam: 9280, makkah: 10000, madinah: 8500 },
-    trend: "up",
-    trendPct: 1.2,
-    note_en: "High demand from RHQ relocations continues. Compounds largely exempt from residential rent freeze — market rate applies.",
-    note_ar: "طلب مرتفع مستمر من انتقال المقرات الإقليمية. الكمباوندات مستثناة إلى حد كبير من تجميد الإيجارات السكنية.",
   },
 
   // ============ EDUCATION ============
@@ -1909,8 +1903,6 @@ export const COST_DATABASE: CostItem[] = [
     category: "education",
     subcategory: "british",
     prices: { riyadh: 95000 },
-    trend: "up",
-    trendPct: 6.0,
   },
   {
     id: "school_french_riyadh",
@@ -1921,8 +1913,6 @@ export const COST_DATABASE: CostItem[] = [
     category: "education",
     subcategory: "french",
     prices: { riyadh: 43500 },
-    trend: "up",
-    trendPct: 4.0,
   },
   {
     id: "school_dps_riyadh",
@@ -1945,8 +1935,6 @@ export const COST_DATABASE: CostItem[] = [
     category: "education",
     subcategory: "british",
     prices: { jeddah: 101430 },
-    trend: "up",
-    trendPct: 5.0,
   },
   {
     id: "school_aisj",
@@ -1957,8 +1945,6 @@ export const COST_DATABASE: CostItem[] = [
     category: "education",
     subcategory: "american",
     prices: { jeddah: 95000 },
-    trend: "up",
-    trendPct: 7.0,
   },
 
   // ============ DOMESTIC HELP (KSA only) ============
@@ -1971,8 +1957,6 @@ export const COST_DATABASE: CostItem[] = [
     category: "domestic_help",
     subcategory: "housekeeper",
     prices: { riyadh: 2200, jeddah: 2200, dammam: 2000, makkah: 2000, madinah: 2000 },
-    trend: "up",
-    trendPct: 10.0,
   },
   {
     id: "maid_indonesian",
@@ -1983,8 +1967,6 @@ export const COST_DATABASE: CostItem[] = [
     category: "domestic_help",
     subcategory: "housekeeper",
     prices: { riyadh: 1500, jeddah: 1500, dammam: 1400, makkah: 1400, madinah: 1400 },
-    trend: "up",
-    trendPct: 5.0,
   },
   {
     id: "driver_private",
@@ -2125,8 +2107,6 @@ export const COST_DATABASE: CostItem[] = [
     category: "healthcare",
     subcategory: "insurance",
     prices: { riyadh: 18637, jeddah: 18637, dammam: 18637, makkah: 18637, madinah: 18637 },
-    trend: "up",
-    trendPct: 5.0,
     note_en: "Employer-paid by law",
     note_ar: "يدفعه صاحب العمل بموجب القانون",
   },
@@ -2148,11 +2128,6 @@ export function getCostForCity(
   return item?.prices[cityId];
 }
 
-export function getPriceTrends(): CostItem[] {
-  return COST_DATABASE.filter(
-    (item) => item.trend && item.trend !== "stable" && item.trendPct !== 0
-  );
-}
 
 export function compareCities(
   cityA: CityId,

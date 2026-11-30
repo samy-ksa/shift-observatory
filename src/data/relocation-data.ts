@@ -123,6 +123,8 @@ export const SCHOOL_TIERS: SchoolTier[] = [
 
 /* ------------------------------------------------------------------ */
 /* Origin Cities (26)                                                   */
+/* EUR/GBP/AUD: ECB fixing 2026-11-30, https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml */
+/* USD/SAR peg: SAMA, https://www.sama.gov.sa/en-US/MediaCenter/News/Pages/news-557.aspx */
 /* ------------------------------------------------------------------ */
 
 export const ORIGIN_CITIES: OriginCity[] = [
@@ -130,7 +132,7 @@ export const ORIGIN_CITIES: OriginCity[] = [
     id: "paris",
     name_en: "Paris", name_ar: "باريس", name_fr: "Paris",
     country_en: "France", country_ar: "فرنسا", country_fr: "France",
-    currency: "EUR", currencySymbol: "€", rateToSar: 4.10,
+    currency: "EUR", currencySymbol: "€", rateToSar: 4.0852, // ECB 2026-11-30: 1.0894 USD/EUR × SAMA peg 3.75 SAR/USD
     taxRate: 35,
     rent_1br: 1400, rent_2br: 2200, rent_3br: 3200,
     food: 550, transport: 80, utilities: 180, dining: 200,
@@ -160,7 +162,7 @@ export const ORIGIN_CITIES: OriginCity[] = [
     id: "london",
     name_en: "London", name_ar: "لندن", name_fr: "Londres",
     country_en: "UK", country_ar: "بريطانيا", country_fr: "Royaume-Uni",
-    currency: "GBP", currencySymbol: "£", rateToSar: 4.80,
+    currency: "GBP", currencySymbol: "£", rateToSar: 4.8931, // ECB 2026-11-30: 4.08525 / 0.83490 GBP/EUR
     taxRate: 33,
     rent_1br: 2000, rent_2br: 2800, rent_3br: 3800,
     food: 400, transport: 160, utilities: 200, dining: 180,
@@ -290,7 +292,7 @@ export const ORIGIN_CITIES: OriginCity[] = [
     id: "sydney",
     name_en: "Sydney", name_ar: "سيدني", name_fr: "Sydney",
     country_en: "Australia", country_ar: "أستراليا", country_fr: "Australie",
-    currency: "AUD", currencySymbol: "A$", rateToSar: 2.42,
+    currency: "AUD", currencySymbol: "A$", rateToSar: 2.4791, // ECB 2026-11-30: 4.08525 / 1.6479 AUD/EUR
     taxRate: 32.5,
     rent_1br: 2800, rent_2br: 3800, rent_3br: 5200,
     food: 500, transport: 217, utilities: 294, dining: 250,
