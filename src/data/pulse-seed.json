@@ -1,172 +1,165 @@
 {
-  "report_date": "2026-11-23",
+  "report_date": "2026-11-30",
   "period": "last 7 days",
   "global_layoffs": [
     {
-      "company": "Barclays",
-      "country": "GB",
-      "sector": "Banking",
-      "jobs_cut": 5000,
-      "jobs_cut_estimated": false,
-      "ai_role": "direct",
-      "description": "Barclays announced that approximately 5,000 roles would be replaced by AI as part of workforce and operating-model changes.",
-      "source": "Yahoo Finance",
-      "date": "2026-10-23"
-    },
-    {
-      "company": "Virgin Media O2",
-      "country": "GB",
-      "sector": "Telecom",
-      "jobs_cut": 3000,
-      "jobs_cut_estimated": true,
-      "ai_role": "contributing",
-      "description": "Virgin Media O2 confirmed plans to cut thousands of jobs while pursuing substantial cost savings and technology-driven efficiency.",
-      "source": "Yahoo Finance",
-      "date": "2026-11-02"
-    },
-    {
-      "company": "Qantas",
-      "country": "AU",
-      "sector": "Transport",
-      "jobs_cut": 850,
-      "jobs_cut_estimated": false,
-      "ai_role": "contributing",
-      "description": "Qantas announced 850 job cuts under an Accenture agreement that moves work offshore and incorporates technology-enabled process changes.",
-      "source": "Phys.org",
-      "date": "2026-11-13"
-    },
-    {
-      "company": "Microsoft",
-      "country": "US",
-      "sector": "Tech",
-      "jobs_cut": 60000,
-      "jobs_cut_estimated": false,
-      "ai_role": "contributing",
-      "description": "Microsoft offered voluntary buyouts to approximately 60,000 eligible employees while controlling costs and funding increased artificial-intelligence investment.",
-      "source": "CBS Austin",
-      "date": "2026-10-01"
-    },
-    {
-      "company": "Salesforce",
-      "country": "US",
-      "sector": "Tech",
-      "jobs_cut": 4000,
-      "jobs_cut_estimated": true,
-      "ai_role": "direct",
-      "description": "Salesforce reduced its customer-support workforce from about 9,000 to about 5,000 as its chief executive cited reduced headcount needs from AI.",
-      "source": "Digital Policy Alert",
-      "date": "2026-11-16"
-    },
-    {
-      "company": "SUSE",
+      "company": "SAP",
       "country": "DE",
       "sector": "Tech",
-      "jobs_cut": 0,
+      "jobs_cut": 10000,
       "jobs_cut_estimated": true,
-      "ai_role": "direct",
-      "description": "SUSE was identified in a November layoff compilation as an employer explicitly attributing a workforce reduction to AI, but the available report did not provide a reliable job count.",
-      "source": "KSA Shift Observatory",
-      "date": "2026-11-10"
+      "ai_role": "contributing",
+      "description": "SAP was reported to be considering at least 10,000 job cuts, representing about 9% of its global workforce, as it restructures around AI and efficiency priorities; no final decision had been announced.",
+      "source": "Bloomberg via Yahoo Finance",
+      "date": "2026-11-26"
     },
     {
-      "company": "Bunnings",
-      "country": "AU",
+      "company": "Swiggy Instamart",
+      "country": "IN",
       "sector": "Retail",
+      "jobs_cut": 340,
+      "jobs_cut_estimated": false,
+      "ai_role": "contributing",
+      "description": "Swiggy Instamart reportedly cut 340 positions amid restructuring and AI adoption.",
+      "source": "AI Layoffs / Storyboard18",
+      "date": "2026-11-26"
+    },
+    {
+      "company": "Gainsight",
+      "country": "US",
+      "sector": "Tech",
+      "jobs_cut": 270,
+      "jobs_cut_estimated": false,
+      "ai_role": "contributing",
+      "description": "Gainsight announced cuts affecting 270 employees and cited AI among the factors behind the reduction.",
+      "source": "AI Layoffs",
+      "date": "2026-11-29"
+    },
+    {
+      "company": "Enphase Energy",
+      "country": "US",
+      "sector": "Energy",
       "jobs_cut": 0,
-      "jobs_cut_estimated": true,
+      "jobs_cut_estimated": false,
       "ai_role": "suspected",
-      "description": "Recent workforce reductions at Bunnings were linked in reporting to AI disruption and technological change, without a verified job count in the available source.",
-      "source": "Phys.org",
-      "date": "2026-11-20"
+      "description": "Enphase Energy was identified as a November 2026 US company with an AI-linked layoff event, but the available reporting did not specify the number of affected jobs.",
+      "source": "AI Layoffs",
+      "date": "2026-11-29"
     },
     {
       "company": "Canva",
       "country": "AU",
       "sector": "Tech",
-      "jobs_cut": 0,
-      "jobs_cut_estimated": true,
-      "ai_role": "suspected",
-      "description": "Canva was among Australian companies whose recent job cuts were associated in reporting with AI disruption and technological change, without a verified job count.",
-      "source": "Phys.org",
-      "date": "2026-11-20"
+      "jobs_cut": 1271,
+      "jobs_cut_estimated": false,
+      "ai_role": "contributing",
+      "description": "Canva planned to eliminate just over 1,200 positions, about 22% of staff, during an organizational reorganization involving team consolidation and AI-driven efficiency pressures.",
+      "source": "Brief.news",
+      "date": "2026-11-01"
+    },
+    {
+      "company": "Nice",
+      "country": "IL",
+      "sector": "Tech",
+      "jobs_cut": 500,
+      "jobs_cut_estimated": false,
+      "ai_role": "contributing",
+      "description": "Nice was reported among the largest AI-linked workforce reductions in the trailing 30-day period, with approximately 500 jobs affected.",
+      "source": "AI Lately",
+      "date": "2026-11-01"
+    },
+    {
+      "company": "Oracle",
+      "country": "US",
+      "sector": "Tech",
+      "jobs_cut": 21000,
+      "jobs_cut_estimated": false,
+      "ai_role": "contributing",
+      "description": "Oracle's annual filing showed headcount down by about 21,000 over the year to May, with AI adoption and spending on AI infrastructure cited as factors in subsequent reporting.",
+      "source": "Brief.news / Invezz",
+      "date": "2026-06-23"
+    },
+    {
+      "company": "Microsoft",
+      "country": "US",
+      "sector": "Tech",
+      "jobs_cut": 4800,
+      "jobs_cut_estimated": false,
+      "ai_role": "contributing",
+      "description": "Microsoft reduced approximately 4,800 jobs, with AI-related spending and workforce reshaping reported as part of the broader context.",
+      "source": "Brief.news",
+      "date": "2026-05-01"
     }
   ],
   "gulf_mena_automation": [],
   "saudi_policy_updates": [
     {
-      "type": "nitaqat",
-      "title": "Higher Saudi worker counting thresholds under Nitaqat",
-      "description": "The minimum monthly salary for a Saudi employee to count as one full worker is scheduled to rise from SAR 4,000 to SAR 5,000 and later SAR 6,000.",
-      "effective_date": "2027-04-25",
-      "source": "KSA Shift Observatory",
-      "date_announced": "2026-11-19"
+      "type": "tawteen",
+      "title": "50% Saudization of 17 specialized financial professions",
+      "description": "HRSD announced a 50% Saudization requirement for 17 specialized financial professions in private-sector establishments employing two or more workers in the targeted professions.",
+      "effective_date": "2027-05-23",
+      "source": "Argaam",
+      "date_announced": "2026-11-22"
     }
   ],
   "ai_workforce_signals": [
     {
-      "headline": "Integrated AI adoption linked to planned headcount reductions",
-      "description": "A CIPD survey of more than 2,000 British employers found that 32% of firms with integrated AI planned workforce reductions, compared with 5% among firms that did not use AI. Nearly half of strategically adopting firms expected to cut staff.",
-      "relevance_to_ksa": "indirect",
-      "source": "Yahoo Finance",
-      "date": "2026-11-16"
-    },
-    {
-      "headline": "AI increasingly associated with lower headcount",
-      "description": "BSI research found that 54% of business leaders said AI was helping reduce headcount, up from 41% the previous year. The research also indicated that entry-level opportunities were being reduced.",
-      "relevance_to_ksa": "indirect",
-      "source": "ITPro",
-      "date": "2026-11-19"
-    },
-    {
-      "headline": "AI displacement is appearing through weaker hiring",
-      "description": "Research summarized in an AI-and-work review found unemployment rising more among workers in occupations highly exposed to generative AI, with younger workers showing a larger differential. The evidence indicates reduced job-finding rates may precede large-scale layoffs.",
-      "relevance_to_ksa": "contextual",
-      "source": "AI Trading 67",
-      "date": "2026-11-13"
-    },
-    {
-      "headline": "Anthropic reports extensive AI-written code",
-      "description": "A policy report cited Anthropic as claiming that more than 90% of changes merged into its core codebase were written by Claude with human guidance. The development signals accelerating automation of software-production tasks.",
-      "relevance_to_ksa": "contextual",
-      "source": "Digital Policy Alert",
-      "date": "2026-11-16"
-    },
-    {
-      "headline": "China considers transition protections for AI deployment",
-      "description": "China’s State Council was reported to have called on firms to explore an unemployment-buffer period when deploying AI at scale. Proposed measures include advance notice and retraining programs.",
-      "relevance_to_ksa": "indirect",
-      "source": "Digital Policy Alert",
-      "date": "2026-11-16"
-    },
-    {
-      "headline": "AI adoption is reducing entry-level opportunity",
-      "description": "BSI-related reporting said nearly half of surveyed business leaders believed AI had already reduced entry-level opportunities. This raises workforce-pipeline risks for employers implementing AI-led productivity programs.",
+      "headline": "Anthropic finds AI automating software, service and back-office work",
+      "description": "Anthropic reported that interviews with companies found substantial automation in software engineering, customer service and back-office roles. The study also found that companies more commonly reported hiring less because of AI than direct AI-driven layoffs.",
       "relevance_to_ksa": "direct",
-      "source": "TechRadar Pro",
-      "date": "2026-11-17"
+      "source": "Anthropic",
+      "date": "2026-11-23"
     },
     {
-      "headline": "US payroll growth affected by AI exposure",
-      "description": "A reported estimate attributed approximately 16,000 fewer monthly US payroll additions over the prior year to artificial intelligence and linked the effect to a 0.1-percentage-point increase in unemployment. The estimate indicates labor-market effects may be visible in hiring before formal layoffs.",
+      "headline": "AI-linked layoffs reached 10,830 in the week of November 23",
+      "description": "An AI-layoff tracker recorded 10,830 affected workers across four companies during the week beginning November 23. SAP's reported potential 10,000-position reduction accounted for most of the total.",
+      "relevance_to_ksa": "indirect",
+      "source": "AI Lately",
+      "date": "2026-11-29"
+    },
+    {
+      "headline": "SAP considers major AI-centered restructuring",
+      "description": "SAP was reported to be weighing at least 10,000 job cuts, or roughly 9% of its workforce, while reorganizing around AI. The company had not announced a final decision at the time of reporting.",
+      "relevance_to_ksa": "indirect",
+      "source": "Bloomberg via Yahoo Finance",
+      "date": "2026-11-26"
+    },
+    {
+      "headline": "AI cited in 121,401 US job cuts through October",
+      "description": "Challenger, Gray & Christmas data reported that US employers cited AI in 121,401 announced job cuts during the first ten months of 2026. The figure represented about one-fifth of all announced US cuts during that period.",
       "relevance_to_ksa": "contextual",
-      "source": "CBS Austin",
-      "date": "2026-11-13"
+      "source": "Invezz",
+      "date": "2026-11-12"
+    },
+    {
+      "headline": "AI spending continues to reshape technology workforces",
+      "description": "Reporting linked workforce reductions at technology companies to increased AI investment, including spending on chips and data centers. The pattern combines automation, cost reduction and capital reallocation rather than uniformly attributing cuts directly to AI.",
+      "relevance_to_ksa": "contextual",
+      "source": "Brief.news",
+      "date": "2026-11-21"
+    },
+    {
+      "headline": "AI-linked company database reaches 318 employers",
+      "description": "A tracker identified 318 companies with workforce reductions linked by employers or credible reporting to AI since 2023, including 245 companies recorded in 2026. The database includes technology, banking, retail, pharmaceuticals and other sectors.",
+      "relevance_to_ksa": "contextual",
+      "source": "AI Layoffs",
+      "date": "2026-11-29"
     }
   ],
   "weekly_stats": {
-    "total_global_layoffs_this_week": 4000,
-    "total_ai_cited_this_week": 1,
+    "total_global_layoffs_this_week": 10610,
+    "total_ai_cited_this_week": 3,
     "total_gulf_events_this_week": 0,
     "ytd_global_tech_layoffs": 0,
-    "ytd_ai_cited_us": 0,
+    "ytd_ai_cited_us": 121401,
     "trend_vs_last_week": "up",
-    "notable_trend": "AI-related workforce pressure is broadening from explicit technology-sector cuts into customer support, software production, and entry-level hiring, while Gulf-specific automation and Saudi policy activity remained limited in the available reporting.",
+    "notable_trend": "AI-linked workforce reductions accelerated this week, dominated by SAP's potential 10,000-position restructuring, while company interviews indicate that reduced hiring and task automation are spreading across software, customer service and back-office work.",
     "model_reported": {
-      "total_global_layoffs_this_week": 64850,
-      "total_ai_cited_this_week": 6
+      "total_global_layoffs_this_week": 16880,
+      "total_ai_cited_this_week": 10610
     },
-    "events_this_week": 3,
-    "backfill_events_older_than_week": 5,
+    "events_this_week": 4,
+    "backfill_events_older_than_week": 4,
     "totals_computed_from_list": true
   }
 }
