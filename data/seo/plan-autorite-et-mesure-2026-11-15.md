@@ -36,3 +36,11 @@ Bonjour [prénom], suite à votre article sur [sujet], voici un calendrier sourc
 - Technique OK : HTTP 200, `index, follow`, canonical correct, présentes au sitemap (864 URL, 0 erreur, relu par Google le 23/11 05:18). Pages indexées explorées les 17-21/11 : Google avance, lentement. Liens internes : 5 depuis chaque hub /job, 2 depuis l'accueil, 0 lien externe.
 - Impressions des nouvelles pages depuis le 15/11 : 4 (tracker EN 3, classement FR 1), 1 clic. Total site 28 j : 17 clics, 22 445 impressions (rafale robots toujours là : Inde, Royaume-Uni, Brésil).
 - Diagnostic : cause = autorité et budget d'exploration (aucun lien externe), pas un défaut technique. Priorité AR (0/4 classements, tracker inconnu) car c'est la langue cible du site.
+
+## Mesure du 30/11/2026 (J+15)
+- Script : `scripts/gsc-index-newpages.mjs` (URL Inspection des 15 URL du sitemap). Résultat : **6/15 indexées** (critère 8/15 NON atteint ; 23/11 : 4/15).
+- Indexées : EN tracker, EN most-at-risk, EN highest-paid, FR most-at-risk, AR safest (exploré 24/11), AR highest-paid (exploré 25/11). Progrès : 2 pages AR sont entrées (0/4 → 2/4).
+- Non indexées : EN safest et reserved, FR tracker, FR safest/reserved/highest-paid, AR tracker, AR most-at-risk, AR reserved (« inconnue de Google » ou « découverte, non indexée »).
+- Conclusion : autorité insuffisante, Google avance lentement mais dans le bon sens. Proposé à Samy : envoi des brouillons de liens (cibles A et B) + renfort de liens internes depuis l'accueil (2 liens seulement).
+
+- Correction 30/11 : le « 2 liens depuis l'accueil » était périmé. L'accueil (HTML en ligne, vérifié AR et FR) lie déjà le tracker + les 4 classements dans chaque langue (bloc après Nitaqat + bas de page), et le footer lie le tracker. Aucun lien interne manquant : le levier restant est l'autorité externe.
