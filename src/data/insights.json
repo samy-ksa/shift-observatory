@@ -1765,8 +1765,8 @@
     "author_title": "analyste de l'observatoire",
     "author_url": "https://www.ksashiftobservatory.online/en",
     "primary_lang": "en",
-    "hero_prompt": "",
-    "hero_image": null,
+    "hero_prompt": "Editorial hero image: a CV document connected by thin glowing lines to small data panels and an AI chip, Riyadh skyline in the background, dark navy palette with a teal-green accent, no text.",
+    "hero_image": "/data/article-images/ai-job-applications-saudi-hero.jpg",
     "og": {},
     "langs": {
       "en": {
@@ -1780,11 +1780,11 @@
           },
           {
             "q": "What can AI do for your CV?",
-            "body": "Use it to adapt one CV to one specific offer. Paste the text of the offer and your own CV, then ask it to point out which requirements of the offer are not clearly visible in your CV and to suggest clearer wording.\n\nA prompt you can copy: \"Here is a job offer and my CV. List the requirements of the offer that my CV does not show clearly. Suggest clearer wording using only facts that are already in my CV. Do not invent anything.\"\n\nFirst rule: never add experience, a degree or a skill you do not have, because employers verify. Some employers may filter applicants with tools or keywords (we have no reliable data on how common this is), so reuse the true words of the offer in your CV and keep the layout simple and readable."
+            "body": "Use it to adapt one CV to one specific offer. Paste the text of the offer and your own CV, then ask it to point out which requirements of the offer are not clearly visible in your CV and to suggest clearer wording.\n\nA prompt you can copy:\n\n> Here is a job offer and my CV. List the requirements of the offer that my CV does not show clearly. Suggest clearer wording using only facts that are already in my CV. Do not invent anything.\n\nFirst rule: never add experience, a degree or a skill you do not have, because employers verify. Some employers may filter applicants with tools or keywords (we have no reliable data on how common this is), so reuse the true words of the offer in your CV and keep the layout simple and readable."
           },
           {
             "q": "How can AI help you prepare for an interview?",
-            "body": "You can practise a mock interview. A prompt you can copy: \"Act as an interviewer hiring for [job title] at a company in the [sector] sector in Saudi Arabia. Ask me one question at a time and wait for my answer, then tell me what was unclear and how to improve it. Ask eight questions.\"\n\nDo three sessions of twenty minutes before the real interview and write down the questions where you hesitated. Prepare a one-minute introduction of yourself. AI does not know what a particular employer actually needs, so read the company's website and the offer before the interview."
+            "body": "You can practise a mock interview.\n\nA prompt you can copy:\n\n> Act as an interviewer hiring for [job title] at a company in the [sector] sector in Saudi Arabia. Ask me one question at a time and wait for my answer, then tell me what was unclear and how to improve it. Ask eight questions.\n\nDo three sessions of twenty minutes before the real interview and write down the questions where you hesitated. Prepare a one-minute introduction of yourself. AI does not know what a particular employer actually needs, so read the company's website and the offer before the interview."
           },
           {
             "q": "What should you avoid doing with AI in a job search?",
@@ -1827,6 +1827,90 @@
             "label": "HRSD, Regulation of Recruitment Operations (employment channels, Articles 22 to 27)",
             "url": "https://www.hrsd.gov.sa/en/%D8%AA%D9%86%D8%B8%D9%8A%D9%85-%D8%B9%D9%85%D9%84%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D8%AA%D9%88%D8%B8%D9%8A%D9%81"
           }
+        ],
+        "figures": [
+          {
+            "type": "bars",
+            "after": -1,
+            "title": "What Saudis write under job videos on TikTok",
+            "caption": "Number of comments, out of about 500 Saudi comments per listening round (TikTok, 45 videos on Dec 6). Keyword count: one comment can fall in several themes. Only 10 videos are common to both rounds, so part of each gap reflects which videos TikTok surfaced, not a change in the public. Source: SHIFT Observatory listening, data collected through treg.",
+            "series": [
+              "Nov 28, 2026",
+              "Dec 6, 2026"
+            ],
+            "rows": [
+              {
+                "label": "Graduates, degrees, no job",
+                "values": [
+                  28,
+                  30
+                ]
+              },
+              {
+                "label": "Salaries",
+                "values": [
+                  38,
+                  25
+                ]
+              },
+              {
+                "label": "Saudization quota",
+                "values": [
+                  25,
+                  20
+                ]
+              },
+              {
+                "label": "Sanad (unemployment support)",
+                "values": [
+                  32,
+                  15
+                ]
+              },
+              {
+                "label": "Dismissal, job security",
+                "values": [
+                  24,
+                  12
+                ]
+              },
+              {
+                "label": "Applications, CVs, interviews",
+                "values": [
+                  7,
+                  20
+                ]
+              },
+              {
+                "label": "AI and jobs in the same comment",
+                "values": [
+                  5,
+                  6
+                ],
+                "highlight": true
+              }
+            ]
+          },
+          {
+            "type": "steps",
+            "after": 0,
+            "title": "How an application works on the official channel",
+            "caption": "Source: Ministry of Human Resources and Social Development (HRSD), Jobs page and Regulation of Recruitment Operations.",
+            "steps": [
+              {
+                "title": "Register",
+                "text": "Create your profile on Jadarat: personal data, qualifications, experience and documents."
+              },
+              {
+                "title": "Apply",
+                "text": "View public and private vacancies and apply within the dates shown on each posting."
+              },
+              {
+                "title": "Matching",
+                "text": "The ministry's employment channels match applications with vacancies according to qualifications."
+              }
+            ]
+          }
         ]
       },
       "fr": {
@@ -1840,11 +1924,11 @@
           },
           {
             "q": "Que peut faire l'IA pour votre CV ?",
-            "body": "Utilisez-la pour adapter un CV à une offre précise. Collez le texte de l'offre et votre propre CV, puis demandez-lui de signaler les exigences de l'offre qui n'apparaissent pas clairement dans votre CV et de proposer une formulation plus claire.\n\nUne consigne à copier : « Voici une offre d'emploi et mon CV. Liste les exigences de l'offre que mon CV ne montre pas clairement. Propose une formulation plus claire en n'utilisant que des faits déjà présents dans mon CV. N'invente rien. »\n\nPremière règle : n'ajoutez jamais une expérience, un diplôme ou une compétence que vous n'avez pas, car les employeurs vérifient. Certains employeurs peuvent filtrer les candidats avec des outils ou des mots-clés (nous n'avons pas de données fiables sur la fréquence de cette pratique) : reprenez donc les mots exacts de l'offre quand ils sont vrais, et gardez une mise en page simple et lisible."
+            "body": "Utilisez-la pour adapter un CV à une offre précise. Collez le texte de l'offre et votre propre CV, puis demandez-lui de signaler les exigences de l'offre qui n'apparaissent pas clairement dans votre CV et de proposer une formulation plus claire.\n\nUne consigne à copier :\n\n> Voici une offre d'emploi et mon CV. Liste les exigences de l'offre que mon CV ne montre pas clairement. Propose une formulation plus claire en n'utilisant que des faits déjà présents dans mon CV. N'invente rien.\n\nPremière règle : n'ajoutez jamais une expérience, un diplôme ou une compétence que vous n'avez pas, car les employeurs vérifient. Certains employeurs peuvent filtrer les candidats avec des outils ou des mots-clés (nous n'avons pas de données fiables sur la fréquence de cette pratique) : reprenez donc les mots exacts de l'offre quand ils sont vrais, et gardez une mise en page simple et lisible."
           },
           {
             "q": "Comment l'IA aide-t-elle à préparer un entretien ?",
-            "body": "Vous pouvez vous entraîner avec un entretien fictif. Une consigne à copier : « Agis comme un recruteur pour le poste de [intitulé] dans une entreprise du secteur [secteur] en Arabie saoudite. Pose-moi une seule question à la fois, attends ma réponse, puis dis-moi ce qui n'était pas clair et comment l'améliorer. Pose huit questions. »\n\nFaites trois séances de vingt minutes avant l'entretien réel et notez les questions où vous avez hésité. Préparez une présentation de vous en une minute. L'IA ne sait pas ce dont un employeur a réellement besoin : lisez le site de l'entreprise et l'offre avant l'entretien."
+            "body": "Vous pouvez vous entraîner avec un entretien fictif.\n\nUne consigne à copier :\n\n> Agis comme un recruteur pour le poste de [intitulé] dans une entreprise du secteur [secteur] en Arabie saoudite. Pose-moi une seule question à la fois, attends ma réponse, puis dis-moi ce qui n'était pas clair et comment l'améliorer. Pose huit questions.\n\nFaites trois séances de vingt minutes avant l'entretien réel et notez les questions où vous avez hésité. Préparez une présentation de vous en une minute. L'IA ne sait pas ce dont un employeur a réellement besoin : lisez le site de l'entreprise et l'offre avant l'entretien."
           },
           {
             "q": "Que faut-il éviter de faire avec l'IA dans une recherche d'emploi ?",
@@ -1887,6 +1971,90 @@
             "label": "HRSD, Regulation of Recruitment Operations (employment channels, Articles 22 to 27)",
             "url": "https://www.hrsd.gov.sa/en/%D8%AA%D9%86%D8%B8%D9%8A%D9%85-%D8%B9%D9%85%D9%84%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D8%AA%D9%88%D8%B8%D9%8A%D9%81"
           }
+        ],
+        "figures": [
+          {
+            "type": "bars",
+            "after": -1,
+            "title": "Ce que les Saoudiens écrivent sous les vidéos d'emploi sur TikTok",
+            "caption": "Nombre de commentaires, sur environ 500 commentaires saoudiens par tour d'écoute (TikTok, 45 vidéos le 6 décembre). Comptage par mots-clés : un commentaire peut compter dans plusieurs thèmes. Seules 10 vidéos sont communes aux deux tours : une partie de chaque écart vient des vidéos remontées par TikTok, pas d'un changement du public. Source : écoute SHIFT Observatory, données collectées via treg.",
+            "series": [
+              "28 nov. 2026",
+              "6 déc. 2026"
+            ],
+            "rows": [
+              {
+                "label": "Diplômés, diplômes, pas de poste",
+                "values": [
+                  28,
+                  30
+                ]
+              },
+              {
+                "label": "Salaires",
+                "values": [
+                  38,
+                  25
+                ]
+              },
+              {
+                "label": "Quota de Saoudisation",
+                "values": [
+                  25,
+                  20
+                ]
+              },
+              {
+                "label": "Sanad (aide au chômage)",
+                "values": [
+                  32,
+                  15
+                ]
+              },
+              {
+                "label": "Licenciement, sécurité de l'emploi",
+                "values": [
+                  24,
+                  12
+                ]
+              },
+              {
+                "label": "Candidatures, CV, entretiens",
+                "values": [
+                  7,
+                  20
+                ]
+              },
+              {
+                "label": "IA et emploi dans le même commentaire",
+                "values": [
+                  5,
+                  6
+                ],
+                "highlight": true
+              }
+            ]
+          },
+          {
+            "type": "steps",
+            "after": 0,
+            "title": "Comment fonctionne une candidature sur le canal officiel",
+            "caption": "Source : ministère des Ressources humaines et du Développement social (HRSD), page Emplois et règlement sur les opérations de recrutement.",
+            "steps": [
+              {
+                "title": "S'inscrire",
+                "text": "Créez votre profil sur Jadarat : données personnelles, qualifications, expérience et pièces justificatives."
+              },
+              {
+                "title": "Postuler",
+                "text": "Consultez les offres publiques et privées et postulez aux dates indiquées sur chaque offre."
+              },
+              {
+                "title": "Mise en correspondance",
+                "text": "Les canaux d'emploi du ministère rapprochent les candidatures des postes selon les qualifications."
+              }
+            ]
+          }
         ]
       },
       "ar": {
@@ -1900,11 +2068,11 @@
           },
           {
             "q": "ماذا يستطيع الذكاء الاصطناعي أن يفعل لسيرتك الذاتية؟",
-            "body": "استخدمه لتكييف سيرة ذاتية واحدة مع وظيفة واحدة محددة. الصق نص إعلان الوظيفة وسيرتك الذاتية، واطلب منه أن يبيّن متطلبات الإعلان التي لا تظهر بوضوح في سيرتك، وأن يقترح صياغة أوضح.\n\nمثال على طلب يمكنك نسخه: «هذا إعلان وظيفة وهذه سيرتي الذاتية. اذكر متطلبات الإعلان التي لا تظهر بوضوح في سيرتي. اقترح صياغة أوضح بالاعتماد فقط على الوقائع الموجودة أصلًا في سيرتي. لا تخترع أي شيء.»\n\nالقاعدة الأولى: لا تضف خبرة أو شهادة أو مهارة ليست لديك، فجهات التوظيف تتحقق منها. وقد يستخدم بعض أصحاب العمل أدوات أو كلمات مفتاحية لفرز المتقدمين (لا توجد لدينا بيانات موثوقة عن مدى شيوع ذلك)، لذلك استخدم في سيرتك كلمات الإعلان نفسها متى كانت صحيحة، وحافظ على تنسيق بسيط وواضح."
+            "body": "استخدمه لتكييف سيرة ذاتية واحدة مع وظيفة واحدة محددة. الصق نص إعلان الوظيفة وسيرتك الذاتية، واطلب منه أن يبيّن متطلبات الإعلان التي لا تظهر بوضوح في سيرتك، وأن يقترح صياغة أوضح.\n\nمثال على طلب يمكنك نسخه:\n\n> هذا إعلان وظيفة وهذه سيرتي الذاتية. اذكر متطلبات الإعلان التي لا تظهر بوضوح في سيرتي. اقترح صياغة أوضح بالاعتماد فقط على الوقائع الموجودة أصلًا في سيرتي. لا تخترع أي شيء.\n\nالقاعدة الأولى: لا تضف خبرة أو شهادة أو مهارة ليست لديك، فجهات التوظيف تتحقق منها. وقد يستخدم بعض أصحاب العمل أدوات أو كلمات مفتاحية لفرز المتقدمين (لا توجد لدينا بيانات موثوقة عن مدى شيوع ذلك)، لذلك استخدم في سيرتك كلمات الإعلان نفسها متى كانت صحيحة، وحافظ على تنسيق بسيط وواضح."
           },
           {
             "q": "كيف يساعدك الذكاء الاصطناعي على الاستعداد للمقابلة؟",
-            "body": "يمكنك أن تتدرب على مقابلة تجريبية. مثال على طلب يمكنك نسخه: «تصرّف كمحاور يوظّف لوظيفة [المسمى الوظيفي] في شركة تعمل في قطاع [القطاع] في السعودية. اطرح عليّ سؤالًا واحدًا في كل مرة، وانتظر جوابي، ثم قل لي ما الذي لم يكن واضحًا وكيف أحسّنه. اطرح ثمانية أسئلة.»\n\nأجرِ ثلاث جلسات مدة كل منها عشرون دقيقة قبل المقابلة الحقيقية، ودوّن الأسئلة التي ترددت فيها. وجهّز تعريفًا بنفسك في دقيقة واحدة. لا يعرف الذكاء الاصطناعي ما تحتاجه شركة بعينها فعلًا، لذلك اقرأ موقعها وإعلان الوظيفة قبل المقابلة."
+            "body": "يمكنك أن تتدرب على مقابلة تجريبية.\n\nمثال على طلب يمكنك نسخه:\n\n> تصرّف كمحاور يوظّف لوظيفة [المسمى الوظيفي] في شركة تعمل في قطاع [القطاع] في السعودية. اطرح عليّ سؤالًا واحدًا في كل مرة، وانتظر جوابي، ثم قل لي ما الذي لم يكن واضحًا وكيف أحسّنه. اطرح ثمانية أسئلة.\n\nأجرِ ثلاث جلسات مدة كل منها عشرون دقيقة قبل المقابلة الحقيقية، ودوّن الأسئلة التي ترددت فيها. وجهّز تعريفًا بنفسك في دقيقة واحدة. لا يعرف الذكاء الاصطناعي ما تحتاجه شركة بعينها فعلًا، لذلك اقرأ موقعها وإعلان الوظيفة قبل المقابلة."
           },
           {
             "q": "ما الذي ينبغي تجنّبه عند استخدام الذكاء الاصطناعي في البحث عن عمل؟",
@@ -1946,6 +2114,90 @@
           {
             "label": "HRSD, Regulation of Recruitment Operations (employment channels, Articles 22 to 27)",
             "url": "https://www.hrsd.gov.sa/en/%D8%AA%D9%86%D8%B8%D9%8A%D9%85-%D8%B9%D9%85%D9%84%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D8%AA%D9%88%D8%B8%D9%8A%D9%81"
+          }
+        ],
+        "figures": [
+          {
+            "type": "bars",
+            "after": -1,
+            "title": "ما يكتبه السعوديون تحت فيديوهات الوظائف على تيك توك",
+            "caption": "عدد التعليقات من نحو 500 تعليق سعودي في كل جولة استماع (تيك توك، 45 فيديو في 6 ديسمبر). العدّ بالكلمات المفتاحية: قد يُحسب التعليق الواحد في أكثر من محور. هناك 10 فيديوهات فقط مشتركة بين الجولتين، لذلك يعكس جزء من كل فارق اختلاف الفيديوهات التي أظهرها تيك توك لا تغيّرًا في الجمهور. المصدر: استماع مرصد SHIFT، والبيانات جُمعت عبر treg.",
+            "series": [
+              "28 نوفمبر 2026",
+              "6 ديسمبر 2026"
+            ],
+            "rows": [
+              {
+                "label": "الخريجون والشهادات وغياب الوظيفة",
+                "values": [
+                  28,
+                  30
+                ]
+              },
+              {
+                "label": "الرواتب",
+                "values": [
+                  38,
+                  25
+                ]
+              },
+              {
+                "label": "نسب السعودة",
+                "values": [
+                  25,
+                  20
+                ]
+              },
+              {
+                "label": "ساند (دعم البطالة)",
+                "values": [
+                  32,
+                  15
+                ]
+              },
+              {
+                "label": "الفصل والأمان الوظيفي",
+                "values": [
+                  24,
+                  12
+                ]
+              },
+              {
+                "label": "التقديم والسيرة الذاتية والمقابلات",
+                "values": [
+                  7,
+                  20
+                ]
+              },
+              {
+                "label": "الذكاء الاصطناعي والوظائف في التعليق نفسه",
+                "values": [
+                  5,
+                  6
+                ],
+                "highlight": true
+              }
+            ]
+          },
+          {
+            "type": "steps",
+            "after": 0,
+            "title": "كيف يعمل التقديم عبر القناة الرسمية",
+            "caption": "المصدر: وزارة الموارد البشرية والتنمية الاجتماعية، صفحة الوظائف ولائحة عمليات التوظيف.",
+            "steps": [
+              {
+                "title": "سجّل",
+                "text": "أنشئ ملفك في «جدارات»: البيانات الشخصية والمؤهلات والخبرات والمستندات."
+              },
+              {
+                "title": "قدّم",
+                "text": "اطّلع على الوظائف العامة والخاصة وقدّم في المواعيد المعروضة على كل إعلان."
+              },
+              {
+                "title": "المطابقة",
+                "text": "تطابق قنوات التوظيف التابعة للوزارة طلبات التقديم مع الوظائف الشاغرة بحسب المؤهلات."
+              }
+            ]
           }
         ]
       }

@@ -9,6 +9,7 @@
 import type { ReactNode } from "react";
 import type { Lang } from "@/lib/i18n/context";
 import type { ArticleLangContent, ArticleRecord } from "@/lib/insights";
+import ArticleFigureView from "./ArticleFigureView";
 
 const UI: Record<Lang, { faq: string; sources: string; by: string; takeaway: string; published: string }> = {
   en: { faq: "Frequently asked questions", sources: "Sources", by: "By", takeaway: "Key takeaway", published: "Published" },
@@ -60,6 +61,14 @@ function Prose({ body, idPrefix, lang }: { body: string; idPrefix: string; lang:
     <>
       {blocks.map((block, bi) => {
         const lines = block.split("\n");
+        const isQuote = lines.every((l) => /^>\s?/.test(l.trim()));
+        if (isQuote) {
+          return (
+            <blockquote key={`${idPrefix}-q${bi}`} className="my-4 rounded-lg border border-accent-primary/30 bg-bg-card px-4 py-3 text-sm leading-relaxed">
+              {inline(lines.map((l) => l.trim().replace(/^>\s?/, "")).join(" "), `${idPrefix}-q${bi}`, lang)}
+            </blockquote>
+          );
+        }
         const isList = lines.every((l) => /^[-*]\s+/.test(l.trim()));
         if (isList) {
           return (
@@ -127,10 +136,13 @@ export default function ArticleView({
         <p className="text-base md:text-lg leading-relaxed text-text-secondary">{content.lede}</p>
       </section>
 
+      {content.figures?.filter((f) => f.after === -1).map((f, i) => <ArticleFigureView key={`fig-top-${i}`} fig={f} />)}
+
       {content.h2_sections.map((sec, i) => (
         <section key={`sec-${i}`} className="mb-6">
           <h2 className="text-2xl font-semibold mt-8 mb-2">{sec.q}</h2>
           <Prose body={sec.body} idPrefix={`sec${i}`} lang={lang} />
+          {content.figures?.filter((f) => f.after === i).map((f, k) => <ArticleFigureView key={`fig-${i}-${k}`} fig={f} />)}
         </section>
       ))}
 

@@ -16,6 +16,24 @@ export type Source = { label: string; url: string };
 export type H2Section = { q: string; body: string };
 export type FaqItem = { q: string; a: string };
 
+/** Optional visuals rendered between sections. after: section index (-1 = right after the lede). */
+export type ArticleFigure =
+  | {
+      type: "bars";
+      after: number;
+      title: string;
+      caption: string;
+      series: string[];
+      rows: { label: string; values: number[]; highlight?: boolean }[];
+    }
+  | {
+      type: "steps";
+      after: number;
+      title: string;
+      caption?: string;
+      steps: { title: string; text: string }[];
+    };
+
 export type ArticleLangContent = {
   title: string;
   description: string;
@@ -24,6 +42,7 @@ export type ArticleLangContent = {
   faq: FaqItem[];
   key_takeaway: string;
   sources: Source[];
+  figures?: ArticleFigure[];
 };
 
 export type ArticleRecord = {
