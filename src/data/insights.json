@@ -1754,5 +1754,201 @@
         ]
       }
     }
+  },
+  {
+    "slug": "how-to-use-ai-for-job-applications-in-saudi-arabia",
+    "kind": "insights",
+    "date": "2026-12-06",
+    "published_at": "2026-12-06T09:00:00",
+    "keyword": "how to use AI for job applications in Saudi Arabia",
+    "author": "Samy Aloulou",
+    "author_title": "analyste de l'observatoire",
+    "author_url": "https://www.ksashiftobservatory.online/en",
+    "primary_lang": "en",
+    "hero_prompt": "",
+    "hero_image": null,
+    "og": {},
+    "langs": {
+      "en": {
+        "title": "Applying for Jobs in Saudi Arabia: What AI Can Do for Your CV and Interview",
+        "description": "Many job seekers feel hiring is decided in advance. What official sources say about applying, and four steps where AI can help your CV and interview.",
+        "lede": "Many job seekers in Saudi Arabia feel that hiring is decided before a vacancy is announced. We cannot verify that feeling either way, and this page does not claim it is true. What we can do is separate what the official sources say about how applications work from what you can control: your profile, your CV for each offer, and how well you prepare for the interview.\n\nAI tools can help with all three, as long as you stay truthful and protect your personal data. This page gives four concrete steps you can take this month.",
+        "h2_sections": [
+          {
+            "q": "How do job applications officially work in Saudi Arabia?",
+            "body": "The Ministry of Human Resources and Social Development (HRSD) describes Jadarat as the Unified National Employment Platform. A Saudi job seeker can register personal data, qualifications and practical experience there, attach the necessary documents, then view and apply for vacancies in the public and private sectors within the dates specified for each posting.\n\nThe ministry's employment channels register job seekers, obtain vacancy data from employers and match applications with vacancies according to qualifications. The recruitment regulation published on the ministry website also states that every employer must send the ministry a statement of vacant and newly created jobs within fifteen days (Article 25), and that the Minister may require employers in certain activities, professions and regions to hire only people registered in the employment channels (Article 27).\n\nWhat we could not confirm from official sources: that every private employer must publish every vacancy on Jadarat, and how common automated CV screening is among Saudi employers. Treat both as unknown."
+          },
+          {
+            "q": "What can AI do for your CV?",
+            "body": "Use it to adapt one CV to one specific offer. Paste the text of the offer and your own CV, then ask it to point out which requirements of the offer are not clearly visible in your CV and to suggest clearer wording.\n\nA prompt you can copy: \"Here is a job offer and my CV. List the requirements of the offer that my CV does not show clearly. Suggest clearer wording using only facts that are already in my CV. Do not invent anything.\"\n\nFirst rule: never add experience, a degree or a skill you do not have, because employers verify. Some employers may filter applicants with tools or keywords (we have no reliable data on how common this is), so reuse the true words of the offer in your CV and keep the layout simple and readable."
+          },
+          {
+            "q": "How can AI help you prepare for an interview?",
+            "body": "You can practise a mock interview. A prompt you can copy: \"Act as an interviewer hiring for [job title] at a company in the [sector] sector in Saudi Arabia. Ask me one question at a time and wait for my answer, then tell me what was unclear and how to improve it. Ask eight questions.\"\n\nDo three sessions of twenty minutes before the real interview and write down the questions where you hesitated. Prepare a one-minute introduction of yourself. AI does not know what a particular employer actually needs, so read the company's website and the offer before the interview."
+          },
+          {
+            "q": "What should you avoid doing with AI in a job search?",
+            "body": "Do not paste your national ID or iqama number, phone number or home address into a public tool: replace them with placeholders such as [ID] and add them back yourself in the final document. Do not let AI invent experience. Do not send the same generic letter to everyone.\n\nAI cannot give you a job, introduce you to someone, or know what an employer really needs; your network and a well-chosen application still matter. Be careful with anyone who charges money to promise you a job."
+          },
+          {
+            "q": "What are four things you can do this month?",
+            "body": "- **1.** Complete your Jadarat profile: personal data, qualifications, experience and documents.\n- **2.** Choose three offers that fit your profile instead of thirty, and write one adapted CV per offer with the prompt above, checking that every line is true.\n- **3.** Apply before the dates shown on each posting: the platform lists specific dates per offer.\n- **4.** Do three twenty-minute mock interviews with AI before your next real interview and write down the questions you found hard."
+          }
+        ],
+        "faq": [
+          {
+            "q": "Does AI improve my chances of getting a job in Saudi Arabia?",
+            "a": "We have no reliable data to cite that measures this. AI can help you present your real experience more clearly and prepare better, which are things you control. It does not create vacancies or replace knowing someone in the field."
+          },
+          {
+            "q": "Do I have to apply through Jadarat?",
+            "a": "Jadarat is the official national platform where Saudi job seekers register and apply for public and private vacancies. We could not confirm from official sources that every private employer must use it for every vacancy, so also check the employer's own channels."
+          },
+          {
+            "q": "Is it safe to put my CV into an AI tool?",
+            "a": "Remove identifying details (ID and iqama numbers, phone, address) before pasting, check the tool's data settings, then add your contact details back yourself in the final version."
+          },
+          {
+            "q": "Should I let AI write my CV for me?",
+            "a": "Let it suggest wording, not facts. You must be able to explain every line in an interview."
+          },
+          {
+            "q": "Is the job I am applying for at risk from AI?",
+            "a": "It depends on the occupation. SHIFT scores 237 occupations; you can test your own situation with the [Personal AI Risk Profile](/profile)."
+          }
+        ],
+        "key_takeaway": "You cannot control whether hiring feels fair, but you can control your profile, your CV for each offer and your interview preparation, and AI can help with all three if you stay truthful.",
+        "sources": [
+          {
+            "label": "Ministry of Human Resources and Social Development (HRSD), Jobs page: the Unified National Employment Platform (Jadarat)",
+            "url": "https://www.hrsd.gov.sa/en/ministry/about-ministry/jobs"
+          },
+          {
+            "label": "HRSD, Regulation of Recruitment Operations (employment channels, Articles 22 to 27)",
+            "url": "https://www.hrsd.gov.sa/en/%D8%AA%D9%86%D8%B8%D9%8A%D9%85-%D8%B9%D9%85%D9%84%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D8%AA%D9%88%D8%B8%D9%8A%D9%81"
+          }
+        ]
+      },
+      "fr": {
+        "title": "Postuler en Arabie saoudite : ce que l'IA peut faire pour votre CV et votre entretien",
+        "description": "Beaucoup de candidats ont le sentiment que tout est joué d'avance. Ce que disent les sources officielles, et quatre étapes où l'IA peut aider CV et entretien.",
+        "lede": "Beaucoup de candidats en Arabie saoudite ont le sentiment que le recrutement se décide avant l'annonce du poste. Nous ne pouvons pas vérifier ce sentiment, dans un sens ou dans l'autre, et cette page ne prétend pas qu'il soit vrai. Nous pouvons en revanche séparer ce que disent les sources officielles sur le fonctionnement des candidatures de ce que vous pouvez maîtriser : votre profil, votre CV pour chaque offre et la qualité de votre préparation à l'entretien.\n\nLes outils d'IA peuvent aider sur ces trois points, à condition de rester sincère et de protéger vos données personnelles. Cette page propose quatre étapes concrètes à franchir ce mois-ci.",
+        "h2_sections": [
+          {
+            "q": "Comment fonctionnent officiellement les candidatures en Arabie saoudite ?",
+            "body": "Le ministère des Ressources humaines et du Développement social (HRSD) décrit Jadarat comme la plateforme nationale unifiée de l'emploi. Un demandeur d'emploi saoudien peut y enregistrer ses données personnelles, ses qualifications et son expérience, joindre les pièces nécessaires, puis consulter les offres du secteur public et du secteur privé et y postuler aux dates précisées pour chaque offre.\n\nLes canaux d'emploi du ministère enregistrent les demandeurs d'emploi, recueillent auprès des employeurs les données sur les postes vacants et rapprochent les candidatures des postes selon les qualifications. Le règlement sur les opérations de recrutement publié sur le site du ministère indique aussi que tout employeur doit adresser au ministère un état des postes vacants et nouvellement créés dans un délai de quinze jours (article 25), et que le ministre peut imposer aux employeurs de certaines activités, professions et régions de n'embaucher que des personnes inscrites dans les canaux d'emploi (article 27).\n\nCe que nous n'avons pas pu confirmer dans des sources officielles : que tout employeur privé doive publier chaque poste sur Jadarat, et le degré de diffusion du tri automatique des CV chez les employeurs saoudiens. Considérez ces deux points comme inconnus."
+          },
+          {
+            "q": "Que peut faire l'IA pour votre CV ?",
+            "body": "Utilisez-la pour adapter un CV à une offre précise. Collez le texte de l'offre et votre propre CV, puis demandez-lui de signaler les exigences de l'offre qui n'apparaissent pas clairement dans votre CV et de proposer une formulation plus claire.\n\nUne consigne à copier : « Voici une offre d'emploi et mon CV. Liste les exigences de l'offre que mon CV ne montre pas clairement. Propose une formulation plus claire en n'utilisant que des faits déjà présents dans mon CV. N'invente rien. »\n\nPremière règle : n'ajoutez jamais une expérience, un diplôme ou une compétence que vous n'avez pas, car les employeurs vérifient. Certains employeurs peuvent filtrer les candidats avec des outils ou des mots-clés (nous n'avons pas de données fiables sur la fréquence de cette pratique) : reprenez donc les mots exacts de l'offre quand ils sont vrais, et gardez une mise en page simple et lisible."
+          },
+          {
+            "q": "Comment l'IA aide-t-elle à préparer un entretien ?",
+            "body": "Vous pouvez vous entraîner avec un entretien fictif. Une consigne à copier : « Agis comme un recruteur pour le poste de [intitulé] dans une entreprise du secteur [secteur] en Arabie saoudite. Pose-moi une seule question à la fois, attends ma réponse, puis dis-moi ce qui n'était pas clair et comment l'améliorer. Pose huit questions. »\n\nFaites trois séances de vingt minutes avant l'entretien réel et notez les questions où vous avez hésité. Préparez une présentation de vous en une minute. L'IA ne sait pas ce dont un employeur a réellement besoin : lisez le site de l'entreprise et l'offre avant l'entretien."
+          },
+          {
+            "q": "Que faut-il éviter de faire avec l'IA dans une recherche d'emploi ?",
+            "body": "Ne collez pas votre numéro d'identité ou d'iqama, votre téléphone ou votre adresse dans un outil public : remplacez-les par des repères comme [ID] et remettez-les vous-même dans le document final. Ne laissez pas l'IA inventer une expérience. N'envoyez pas la même lettre générique à tout le monde.\n\nL'IA ne peut pas vous donner un poste, vous présenter quelqu'un ni savoir ce dont un employeur a vraiment besoin ; votre réseau et une candidature bien choisie comptent toujours. Méfiez-vous de quiconque demande de l'argent pour vous promettre un emploi."
+          },
+          {
+            "q": "Quelles sont les quatre choses à faire ce mois-ci ?",
+            "body": "- **1.** Complétez votre profil Jadarat : données personnelles, qualifications, expérience et pièces justificatives.\n- **2.** Choisissez trois offres adaptées à votre profil plutôt que trente, et rédigez un CV adapté à chacune avec la consigne ci-dessus, en vérifiant que chaque ligne est vraie.\n- **3.** Postulez avant les dates indiquées sur chaque offre : la plateforme affiche des dates précises par offre.\n- **4.** Faites trois entretiens fictifs de vingt minutes avec l'IA avant votre prochain entretien réel et notez les questions qui vous ont semblé difficiles."
+          }
+        ],
+        "faq": [
+          {
+            "q": "L'IA améliore-t-elle mes chances de trouver un emploi en Arabie saoudite ?",
+            "a": "Nous n'avons pas de données fiables à citer qui mesurent cela. L'IA peut vous aider à présenter plus clairement votre expérience réelle et à mieux vous préparer, deux choses que vous maîtrisez. Elle ne crée pas de postes et ne remplace pas une connaissance dans le métier."
+          },
+          {
+            "q": "Dois-je obligatoirement postuler via Jadarat ?",
+            "a": "Jadarat est la plateforme nationale officielle où les demandeurs d'emploi saoudiens s'inscrivent et postulent aux offres publiques et privées. Nous n'avons pas pu confirmer dans des sources officielles que tout employeur privé doive l'utiliser pour chaque poste ; consultez aussi les canaux de l'employeur."
+          },
+          {
+            "q": "Est-il sûr de mettre mon CV dans un outil d'IA ?",
+            "a": "Retirez les données d'identification (numéros d'identité et d'iqama, téléphone, adresse) avant de coller, vérifiez les paramètres de données de l'outil, puis remettez vos coordonnées vous-même dans la version finale."
+          },
+          {
+            "q": "Puis-je laisser l'IA écrire mon CV à ma place ?",
+            "a": "Laissez-la proposer des formulations, pas des faits. Vous devez pouvoir expliquer chaque ligne en entretien."
+          },
+          {
+            "q": "Le poste auquel je postule est-il menacé par l'IA ?",
+            "a": "Cela dépend du métier. SHIFT note 237 métiers ; vous pouvez tester votre situation avec le [Profil personnel de risque IA](/profile)."
+          }
+        ],
+        "key_takeaway": "Vous ne maîtrisez pas l'impression d'équité du recrutement, mais vous maîtrisez votre profil, votre CV pour chaque offre et votre préparation à l'entretien, et l'IA peut aider sur les trois si vous restez sincère.",
+        "sources": [
+          {
+            "label": "Ministry of Human Resources and Social Development (HRSD), Jobs page: the Unified National Employment Platform (Jadarat)",
+            "url": "https://www.hrsd.gov.sa/en/ministry/about-ministry/jobs"
+          },
+          {
+            "label": "HRSD, Regulation of Recruitment Operations (employment channels, Articles 22 to 27)",
+            "url": "https://www.hrsd.gov.sa/en/%D8%AA%D9%86%D8%B8%D9%8A%D9%85-%D8%B9%D9%85%D9%84%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D8%AA%D9%88%D8%B8%D9%8A%D9%81"
+          }
+        ]
+      },
+      "ar": {
+        "title": "التقديم على الوظائف في السعودية: ماذا يمكن للذكاء الاصطناعي أن يفعل لسيرتك الذاتية ومقابلتك؟",
+        "description": "يشعر كثير من الباحثين عن عمل أن التوظيف يُحسم مسبقًا. ما تقوله المصادر الرسمية عن آلية التقديم، وأربع خطوات يساعدك فيها الذكاء الاصطناعي.",
+        "lede": "يشعر كثير من الباحثين عن عمل في السعودية بأن التوظيف يُحسم قبل الإعلان عن الوظيفة. لا نستطيع التحقق من هذا الشعور في أي اتجاه، وهذه الصفحة لا تزعم أنه صحيح. ما نستطيعه هو الفصل بين ما تقوله المصادر الرسمية عن آلية التقديم وبين ما يمكنك التحكم فيه: ملفك الشخصي، وسيرتك الذاتية لكل وظيفة، ومدى استعدادك للمقابلة.\n\nيمكن لأدوات الذكاء الاصطناعي أن تساعد في الأمور الثلاثة، بشرط أن تبقى صادقًا وأن تحمي بياناتك الشخصية. تقدّم هذه الصفحة أربع خطوات عملية يمكنك تنفيذها هذا الشهر.",
+        "h2_sections": [
+          {
+            "q": "كيف يعمل التقديم على الوظائف رسميًا في السعودية؟",
+            "body": "تصف وزارة الموارد البشرية والتنمية الاجتماعية منصة «جدارات» بأنها المنصة الوطنية الموحدة للتوظيف. يستطيع الباحث السعودي عن عمل أن يسجّل فيها بياناته الشخصية ومؤهلاته وخبراته العملية ويرفق المستندات اللازمة، ثم يطّلع على الوظائف المتاحة في القطاعين العام والخاص ويتقدم إليها في المواعيد المحددة لكل وظيفة.\n\nوتقوم قنوات التوظيف التابعة للوزارة بتسجيل الباحثين عن عمل، وجمع بيانات الوظائف الشاغرة من أصحاب العمل، ومطابقة طلبات الباحثين مع الوظائف الشاغرة بحسب مؤهلاتهم. كما تنص اللائحة المنشورة على موقع الوزارة بشأن عمليات التوظيف على أن على كل صاحب عمل أن يرسل إلى الوزارة بيانًا بالوظائف الشاغرة والمستحدثة خلال مدة لا تتجاوز خمسة عشر يومًا (المادة 25)، وعلى أن للوزير أن يُلزم أصحاب العمل في أنشطة ومهن ومناطق معينة بألا يوظفوا إلا المسجلين في قنوات التوظيف (المادة 27).\n\nما لم نستطع تأكيده من مصادر رسمية: أن كل صاحب عمل في القطاع الخاص ملزم بنشر كل وظيفة على «جدارات»، ومدى شيوع الفرز الآلي للسير الذاتية لدى أصحاب العمل في السعودية. يُعامَل الأمران على أنهما غير معروفين."
+          },
+          {
+            "q": "ماذا يستطيع الذكاء الاصطناعي أن يفعل لسيرتك الذاتية؟",
+            "body": "استخدمه لتكييف سيرة ذاتية واحدة مع وظيفة واحدة محددة. الصق نص إعلان الوظيفة وسيرتك الذاتية، واطلب منه أن يبيّن متطلبات الإعلان التي لا تظهر بوضوح في سيرتك، وأن يقترح صياغة أوضح.\n\nمثال على طلب يمكنك نسخه: «هذا إعلان وظيفة وهذه سيرتي الذاتية. اذكر متطلبات الإعلان التي لا تظهر بوضوح في سيرتي. اقترح صياغة أوضح بالاعتماد فقط على الوقائع الموجودة أصلًا في سيرتي. لا تخترع أي شيء.»\n\nالقاعدة الأولى: لا تضف خبرة أو شهادة أو مهارة ليست لديك، فجهات التوظيف تتحقق منها. وقد يستخدم بعض أصحاب العمل أدوات أو كلمات مفتاحية لفرز المتقدمين (لا توجد لدينا بيانات موثوقة عن مدى شيوع ذلك)، لذلك استخدم في سيرتك كلمات الإعلان نفسها متى كانت صحيحة، وحافظ على تنسيق بسيط وواضح."
+          },
+          {
+            "q": "كيف يساعدك الذكاء الاصطناعي على الاستعداد للمقابلة؟",
+            "body": "يمكنك أن تتدرب على مقابلة تجريبية. مثال على طلب يمكنك نسخه: «تصرّف كمحاور يوظّف لوظيفة [المسمى الوظيفي] في شركة تعمل في قطاع [القطاع] في السعودية. اطرح عليّ سؤالًا واحدًا في كل مرة، وانتظر جوابي، ثم قل لي ما الذي لم يكن واضحًا وكيف أحسّنه. اطرح ثمانية أسئلة.»\n\nأجرِ ثلاث جلسات مدة كل منها عشرون دقيقة قبل المقابلة الحقيقية، ودوّن الأسئلة التي ترددت فيها. وجهّز تعريفًا بنفسك في دقيقة واحدة. لا يعرف الذكاء الاصطناعي ما تحتاجه شركة بعينها فعلًا، لذلك اقرأ موقعها وإعلان الوظيفة قبل المقابلة."
+          },
+          {
+            "q": "ما الذي ينبغي تجنّبه عند استخدام الذكاء الاصطناعي في البحث عن عمل؟",
+            "body": "لا تلصق رقم الهوية أو رقم الإقامة أو الهاتف أو العنوان في أداة عامة؛ استبدلها برموز مثل [الهوية] وأعد كتابتها بنفسك في الوثيقة النهائية. لا تدعه يخترع خبرات. ولا ترسل الخطاب العام نفسه إلى الجميع.\n\nلا يستطيع الذكاء الاصطناعي أن يمنحك وظيفة، ولا أن يعرّفك بأحد، ولا أن يعرف ما يحتاجه صاحب العمل فعلًا؛ وتبقى شبكة معارفك والتقديم المدروس عاملين مهمين. واحذر ممن يطلب مالًا مقابل وعد بوظيفة."
+          },
+          {
+            "q": "ما أربعة أشياء يمكنك فعلها هذا الشهر؟",
+            "body": "- **1.** أكمل ملفك في «جدارات»: البيانات الشخصية والمؤهلات والخبرات والمستندات.\n- **2.** اختر ثلاث وظائف تناسب ملفك بدل ثلاثين، واكتب سيرة ذاتية مكيّفة لكل وظيفة بالطلب أعلاه، وتأكد أن كل سطر صحيح.\n- **3.** قدّم قبل انتهاء المواعيد المعروضة على كل إعلان؛ فالمنصة تعرض مواعيد محددة لكل وظيفة.\n- **4.** أجرِ ثلاث مقابلات تجريبية مدة كل منها عشرون دقيقة بالذكاء الاصطناعي قبل مقابلتك الحقيقية القادمة، ودوّن الأسئلة التي وجدتها صعبة."
+          }
+        ],
+        "faq": [
+          {
+            "q": "هل يحسّن الذكاء الاصطناعي فرصي في الحصول على وظيفة في السعودية؟",
+            "a": "لا توجد لدينا بيانات موثوقة يمكن الاستشهاد بها تقيس ذلك. يستطيع الذكاء الاصطناعي أن يساعدك على عرض خبرتك الحقيقية بوضوح وأن تستعد بشكل أفضل، وهما أمران تتحكم فيهما. لكنه لا يخلق وظائف ولا يعوّض معرفة شخص في المجال."
+          },
+          {
+            "q": "هل يجب أن أتقدم عبر «جدارات»؟",
+            "a": "«جدارات» هي المنصة الوطنية الرسمية التي يسجّل فيها الباحثون السعوديون عن عمل ويتقدمون إلى الوظائف العامة والخاصة. لم نتمكن من التأكد من مصادر رسمية من أن كل صاحب عمل خاص ملزم باستخدامها لكل وظيفة، لذلك تحقق أيضًا من قنوات صاحب العمل نفسه."
+          },
+          {
+            "q": "هل من الآمن وضع سيرتي الذاتية في أداة ذكاء اصطناعي؟",
+            "a": "احذف بيانات التعريف (الهوية والإقامة والهاتف والعنوان) قبل اللصق، وراجع إعدادات البيانات في الأداة، ثم أعد إضافة بيانات التواصل بنفسك في النسخة النهائية."
+          },
+          {
+            "q": "هل أترك الذكاء الاصطناعي يكتب سيرتي الذاتية بدلًا مني؟",
+            "a": "اتركه يقترح الصياغة لا الوقائع. يجب أن تكون قادرًا على شرح كل سطر في المقابلة."
+          },
+          {
+            "q": "هل الوظيفة التي أتقدم إليها مهدّدة بالذكاء الاصطناعي؟",
+            "a": "يختلف ذلك بحسب المهنة. يقيّم SHIFT 237 مهنة؛ ويمكنك اختبار وضعك عبر [الملف الشخصي لخطر الذكاء الاصطناعي](/profile)."
+          }
+        ],
+        "key_takeaway": "لا تستطيع التحكم في شعورك بأن التوظيف محسوم مسبقًا، لكنك تستطيع التحكم في ملفك وسيرتك لكل وظيفة واستعدادك للمقابلة، ويمكن للذكاء الاصطناعي أن يساعدك في الثلاثة إذا بقيت صادقًا.",
+        "sources": [
+          {
+            "label": "Ministry of Human Resources and Social Development (HRSD), Jobs page: the Unified National Employment Platform (Jadarat)",
+            "url": "https://www.hrsd.gov.sa/en/ministry/about-ministry/jobs"
+          },
+          {
+            "label": "HRSD, Regulation of Recruitment Operations (employment channels, Articles 22 to 27)",
+            "url": "https://www.hrsd.gov.sa/en/%D8%AA%D9%86%D8%B8%D9%8A%D9%85-%D8%B9%D9%85%D9%84%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D8%AA%D9%88%D8%B8%D9%8A%D9%81"
+          }
+        ]
+      }
+    }
   }
 ]
