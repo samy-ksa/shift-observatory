@@ -1,165 +1,129 @@
 {
-  "report_date": "2026-11-30",
+  "report_date": "2026-12-07",
   "period": "last 7 days",
   "global_layoffs": [
     {
+      "company": "Playtika",
+      "country": "US",
+      "sector": "Tech",
+      "jobs_cut": 0,
+      "jobs_cut_estimated": true,
+      "ai_role": "contributing",
+      "description": "Playtika disclosed plans to reduce approximately 15% of its workforce, with reporting linking the restructuring to efficiency and technology priorities, including AI-related industry pressure.",
+      "source": "Playtika Form 8-K via Tech Layoffs Tracker",
+      "date": "2026-12-02"
+    },
+    {
       "company": "SAP",
       "country": "DE",
-      "sector": "Tech",
+      "sector": "Enterprise software",
       "jobs_cut": 10000,
       "jobs_cut_estimated": true,
       "ai_role": "contributing",
-      "description": "SAP was reported to be considering at least 10,000 job cuts, representing about 9% of its global workforce, as it restructures around AI and efficiency priorities; no final decision had been announced.",
-      "source": "Bloomberg via Yahoo Finance",
+      "description": "Bloomberg reported that SAP was considering a restructuring affecting at least 10,000 positions as the company adapts product, engineering, and sales operations for the AI era.",
+      "source": "Bloomberg via Tech Layoffs Tracker",
       "date": "2026-11-26"
     },
     {
-      "company": "Swiggy Instamart",
-      "country": "IN",
-      "sector": "Retail",
-      "jobs_cut": 340,
-      "jobs_cut_estimated": false,
-      "ai_role": "contributing",
-      "description": "Swiggy Instamart reportedly cut 340 positions amid restructuring and AI adoption.",
-      "source": "AI Layoffs / Storyboard18",
-      "date": "2026-11-26"
-    },
-    {
-      "company": "Gainsight",
+      "company": "Amazon",
       "country": "US",
       "sector": "Tech",
-      "jobs_cut": 270,
-      "jobs_cut_estimated": false,
+      "jobs_cut": 1000,
+      "jobs_cut_estimated": true,
       "ai_role": "contributing",
-      "description": "Gainsight announced cuts affecting 270 employees and cited AI among the factors behind the reduction.",
-      "source": "AI Layoffs",
-      "date": "2026-11-29"
+      "description": "Reuters reported that Amazon eliminated fewer than 1,000 roles across teams including Books, Kindle, and Amazon Business amid broader efficiency and AI-related restructuring.",
+      "source": "Reuters via Tech Layoffs Tracker",
+      "date": "2026-11-30"
     },
     {
-      "company": "Enphase Energy",
-      "country": "US",
-      "sector": "Energy",
-      "jobs_cut": 0,
-      "jobs_cut_estimated": false,
-      "ai_role": "suspected",
-      "description": "Enphase Energy was identified as a November 2026 US company with an AI-linked layoff event, but the available reporting did not specify the number of affected jobs.",
-      "source": "AI Layoffs",
-      "date": "2026-11-29"
-    },
-    {
-      "company": "Canva",
-      "country": "AU",
-      "sector": "Tech",
-      "jobs_cut": 1271,
-      "jobs_cut_estimated": false,
-      "ai_role": "contributing",
-      "description": "Canva planned to eliminate just over 1,200 positions, about 22% of staff, during an organizational reorganization involving team consolidation and AI-driven efficiency pressures.",
-      "source": "Brief.news",
-      "date": "2026-11-01"
-    },
-    {
-      "company": "Nice",
-      "country": "IL",
-      "sector": "Tech",
-      "jobs_cut": 500,
-      "jobs_cut_estimated": false,
-      "ai_role": "contributing",
-      "description": "Nice was reported among the largest AI-linked workforce reductions in the trailing 30-day period, with approximately 500 jobs affected.",
-      "source": "AI Lately",
-      "date": "2026-11-01"
-    },
-    {
-      "company": "Oracle",
+      "company": "Undisclosed US employers",
       "country": "US",
       "sector": "Tech",
-      "jobs_cut": 21000,
+      "jobs_cut": 178450,
       "jobs_cut_estimated": false,
       "ai_role": "contributing",
-      "description": "Oracle's annual filing showed headcount down by about 21,000 over the year to May, with AI adoption and spending on AI infrastructure cited as factors in subsequent reporting.",
-      "source": "Brief.news / Invezz",
-      "date": "2026-06-23"
-    },
-    {
-      "company": "Microsoft",
-      "country": "US",
-      "sector": "Tech",
-      "jobs_cut": 4800,
-      "jobs_cut_estimated": false,
-      "ai_role": "contributing",
-      "description": "Microsoft reduced approximately 4,800 jobs, with AI-related spending and workforce reshaping reported as part of the broader context.",
-      "source": "Brief.news",
-      "date": "2026-05-01"
+      "description": "Challenger, Gray & Christmas data cited by a technology layoffs tracker showed 178,450 announced technology-sector job cuts in the United States from January through November 2026, with AI identified as a factor in a substantial share of total announced cuts.",
+      "source": "Challenger, Gray & Christmas via Tech Layoffs Tracker",
+      "date": "2026-12-03"
     }
   ],
   "gulf_mena_automation": [],
   "saudi_policy_updates": [
     {
+      "type": "hrdf",
+      "title": "HRDF-SDAIA memorandum on data and AI workforce development",
+      "description": "The Human Resources Development Fund and Saudi Data and Artificial Intelligence Authority signed an agreement to train and empower Saudi nationals in data and artificial intelligence and support job localization.",
+      "effective_date": null,
+      "source": "HRDF",
+      "date_announced": "2026-12-07"
+    },
+    {
       "type": "tawteen",
-      "title": "50% Saudization of 17 specialized financial professions",
-      "description": "HRSD announced a 50% Saudization requirement for 17 specialized financial professions in private-sector establishments employing two or more workers in the targeted professions.",
-      "effective_date": "2027-05-23",
-      "source": "Argaam",
-      "date_announced": "2026-11-22"
+      "title": "Project-management roles to reach 70% Saudization",
+      "description": "Saudi Arabia is set to require 70% Saudization for project-management professions under Decision No. 41454.",
+      "effective_date": "2027-02-14",
+      "source": "LexDesk360",
+      "date_announced": "2026-12-02"
     }
   ],
   "ai_workforce_signals": [
     {
-      "headline": "Anthropic finds AI automating software, service and back-office work",
-      "description": "Anthropic reported that interviews with companies found substantial automation in software engineering, customer service and back-office roles. The study also found that companies more commonly reported hiring less because of AI than direct AI-driven layoffs.",
+      "headline": "WEF projects rapid AI-specialist growth in the Gulf",
+      "description": "The World Economic Forum forecast AI and machine-learning specialist employment growth of 42% in the UAE and 33% in Saudi Arabia by 2032. The same coverage projects disruption for roughly 24% of UAE roles and 26% of Saudi roles.",
       "relevance_to_ksa": "direct",
-      "source": "Anthropic",
-      "date": "2026-11-23"
+      "source": "Khaleej Times",
+      "date": "2026-12-06"
     },
     {
-      "headline": "AI-linked layoffs reached 10,830 in the week of November 23",
-      "description": "An AI-layoff tracker recorded 10,830 affected workers across four companies during the week beginning November 23. SAP's reported potential 10,000-position reduction accounted for most of the total.",
+      "headline": "Administrative roles face automation pressure",
+      "description": "Coverage of the WEF Future of Jobs 2027 report said traditional clerical and administrative roles in the UAE and Saudi Arabia could decline by approximately 15% to 18% as automation expands. The report also identifies intensive reskilling as a major requirement for workers.",
+      "relevance_to_ksa": "direct",
+      "source": "Asharq Bloomberg via Fiper Economy Hub",
+      "date": "2026-12-05"
+    },
+    {
+      "headline": "Saudi HRDF and SDAIA align on AI skills",
+      "description": "Saudi HRDF and SDAIA signed a memorandum focused on national workforce training, data and AI capability development, and localization of employment in AI-related fields. The initiative links workforce policy directly to Saudi Arabia's AI labor-demand transition.",
+      "relevance_to_ksa": "direct",
+      "source": "HRDF",
+      "date": "2026-12-07"
+    },
+    {
+      "headline": "UAE employers elevate AI literacy",
+      "description": "WEF-related reporting said 93% of UAE employers expect AI literacy to be the fastest-rising skill requirement by 2032. Employers nevertheless anticipate overall workforce growth, indicating skill substitution rather than only net employment contraction.",
       "relevance_to_ksa": "indirect",
-      "source": "AI Lately",
-      "date": "2026-11-29"
+      "source": "Khaleej Times",
+      "date": "2026-12-06"
     },
     {
-      "headline": "SAP considers major AI-centered restructuring",
-      "description": "SAP was reported to be weighing at least 10,000 job cuts, or roughly 9% of its workforce, while reorganizing around AI. The company had not announced a final decision at the time of reporting.",
+      "headline": "Agentic AI enters Gulf government workforce planning",
+      "description": "A Gulf AI industry report said the UAE government launched technology partnerships to build agentic-AI expertise among Emirati federal employees. The reported objective is to move half of government services and operations onto agentic AI within two years.",
       "relevance_to_ksa": "indirect",
-      "source": "Bloomberg via Yahoo Finance",
-      "date": "2026-11-26"
+      "source": "AI Majlis Daily",
+      "date": "2026-12-01"
     },
     {
-      "headline": "AI cited in 121,401 US job cuts through October",
-      "description": "Challenger, Gray & Christmas data reported that US employers cited AI in 121,401 announced job cuts during the first ten months of 2026. The figure represented about one-fifth of all announced US cuts during that period.",
+      "headline": "AI cited in 142,393 US announced job cuts",
+      "description": "A technology layoffs tracker citing Challenger, Gray & Christmas reported that US employers attributed 142,393 announced job cuts to artificial intelligence during 2026 through November. The figure represented about 21% of all announced US cuts in the cited period.",
       "relevance_to_ksa": "contextual",
-      "source": "Invezz",
-      "date": "2026-11-12"
-    },
-    {
-      "headline": "AI spending continues to reshape technology workforces",
-      "description": "Reporting linked workforce reductions at technology companies to increased AI investment, including spending on chips and data centers. The pattern combines automation, cost reduction and capital reallocation rather than uniformly attributing cuts directly to AI.",
-      "relevance_to_ksa": "contextual",
-      "source": "Brief.news",
-      "date": "2026-11-21"
-    },
-    {
-      "headline": "AI-linked company database reaches 318 employers",
-      "description": "A tracker identified 318 companies with workforce reductions linked by employers or credible reporting to AI since 2023, including 245 companies recorded in 2026. The database includes technology, banking, retail, pharmaceuticals and other sectors.",
-      "relevance_to_ksa": "contextual",
-      "source": "AI Layoffs",
-      "date": "2026-11-29"
+      "source": "Challenger, Gray & Christmas via Tech Layoffs Tracker",
+      "date": "2026-12-03"
     }
   ],
   "weekly_stats": {
-    "total_global_layoffs_this_week": 10610,
+    "total_global_layoffs_this_week": 179450,
     "total_ai_cited_this_week": 3,
     "total_gulf_events_this_week": 0,
-    "ytd_global_tech_layoffs": 0,
-    "ytd_ai_cited_us": 121401,
-    "trend_vs_last_week": "up",
-    "notable_trend": "AI-linked workforce reductions accelerated this week, dominated by SAP's potential 10,000-position restructuring, while company interviews indicate that reduced hiring and task automation are spreading across software, customer service and back-office work.",
+    "ytd_global_tech_layoffs": 178450,
+    "ytd_ai_cited_us": 142393,
+    "trend_vs_last_week": "stable",
+    "notable_trend": "Gulf labor-market policy is shifting toward AI capability building and localization while global technology restructurings continue to connect headcount reduction with efficiency, automation, and preparation for AI-led operating models.",
     "model_reported": {
-      "total_global_layoffs_this_week": 16880,
-      "total_ai_cited_this_week": 10610
+      "total_global_layoffs_this_week": 2000,
+      "total_ai_cited_this_week": 2000
     },
-    "events_this_week": 4,
-    "backfill_events_older_than_week": 4,
+    "events_this_week": 3,
+    "backfill_events_older_than_week": 1,
     "totals_computed_from_list": true
   }
 }

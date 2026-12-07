@@ -1,5 +1,24 @@
 [
   {
+    "date": "2026-11-30",
+    "stats": {
+      "total_global_layoffs_this_week": 10610,
+      "total_ai_cited_this_week": 3,
+      "total_gulf_events_this_week": 0,
+      "ytd_global_tech_layoffs": 0,
+      "ytd_ai_cited_us": 121401,
+      "trend_vs_last_week": "up",
+      "notable_trend": "AI-linked workforce reductions accelerated this week, dominated by SAP's potential 10,000-position restructuring, while company interviews indicate that reduced hiring and task automation are spreading across software, customer service and back-office work.",
+      "model_reported": {
+        "total_global_layoffs_this_week": 16880,
+        "total_ai_cited_this_week": 10610
+      },
+      "events_this_week": 4,
+      "backfill_events_older_than_week": 4,
+      "totals_computed_from_list": true
+    }
+  },
+  {
     "date": "2026-11-23",
     "stats": {
       "total_global_layoffs_this_week": 4000,
@@ -181,18 +200,6 @@
       "ytd_ai_cited_us": 120136,
       "trend_vs_last_week": "stable",
       "notable_trend": "AI remained the dominant explicitly cited driver of US job cuts through September, while overall layoffs declined and technology-sector reductions remained elevated, indicating selective AI-linked restructuring rather than a broad acceleration across the entire labor market."
-    }
-  },
-  {
-    "date": "2026-09-28",
-    "stats": {
-      "total_global_layoffs_this_week": 0,
-      "total_ai_cited_this_week": 0,
-      "total_gulf_events_this_week": 0,
-      "ytd_global_tech_layoffs": 128536,
-      "ytd_ai_cited_us": 0,
-      "trend_vs_last_week": "stable",
-      "notable_trend": "AI adoption is increasingly reshaping workforce composition through fewer junior opportunities, slower wage growth and role redesign, while major announced cuts remain primarily broader restructuring events with AI cited as a contributing strategic factor rather than the sole cause."
     }
   }
 ]
