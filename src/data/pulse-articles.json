@@ -1734,5 +1734,277 @@
         ]
       }
     }
+  },
+  {
+    "slug": "week-of-2026-12-14",
+    "kind": "pulse",
+    "date": "2026-12-14",
+    "published_at": "2026-12-14T09:08:13",
+    "keyword": "AI layoffs and Saudi workforce — week of 2026-12-14",
+    "author": "Samy Aloulou",
+    "author_title": "analyste de l'observatoire",
+    "author_url": "https://www.ksashiftobservatory.online/en",
+    "primary_lang": "en",
+    "hero_prompt": "Editorial hero image for an analytical article. SUBJECT: 2,449 layoffs, AI cited in 5: Saudi Pulse 14 Dec. STYLE: editorial data-journalism illustration for a Saudi labour-market observatory, restrained dark palette (deep navy #0A0E17, slate, a single teal/green accent), abstract data motifs (subtle charts, grids, workforce silhouettes), modern and sober, NO text, NO logos, NO flags. Composition: wide 16:9, uncluttered, suitable as a website hero banner. STRICT: no text, no letters, no numbers, no logos, no watermark, no human faces in close-up. Tasteful, factual, non-sensational.",
+    "hero_image": null,
+    "og": {
+      "en": "https://www.ksashiftobservatory.online/api/og?lang=en&title=2%2C449%20layoffs%2C%20AI%20cited%20in%205%3A%20Saudi%20Pulse%2014%20Dec&subtitle=2%2C449%20layoffs%20logged%20between%209%20and%2014%20December%202026%2C%20AI%20cited%20in%20five%20of%20seven%20e",
+      "fr": "https://www.ksashiftobservatory.online/api/og?lang=fr&title=2%2C449%20licenciements%2C%20IA%20cit%C3%A9e%205%20fois%20%3A%20Pulse%20saoudien%2014%20d%C3%A9c.&subtitle=2%2C449%20licenciements%20recens%C3%A9s%20entre%20le%209%20et%20le%2014%20d%C3%A9cembre%202026%2C%20IA%20cit%C3%A9e%20dans%20ci",
+      "ar": "https://www.ksashiftobservatory.online/api/og?lang=ar&title=2%2C449%20%D8%AA%D8%B3%D8%B1%D9%8A%D8%AD%D8%A7%D9%8B%D8%8C%20%D9%88%D8%A7%D9%84%D8%B0%D9%83%D8%A7%D8%A1%20%D8%A7%D9%84%D8%A7%D8%B5%D8%B7%D9%86%D8%A7%D8%B9%D9%8A%20%D9%81%D9%8A%205%3A%20%D9%86%D8%A8%D8%B6%20%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9%2014%20%D8%AF%D9%8A%D8%B3%D9%85%D8%A8%D8%B1&subtitle=%D8%B3%D9%8F%D8%AC%D9%91%D9%84%202%2C449%20%D8%AA%D8%B3%D8%B1%D9%8A%D8%AD%D8%A7%D9%8B%20%D8%A8%D9%8A%D9%86%209%20%D9%8814%20%D8%AF%D9%8A%D8%B3%D9%85%D8%A8%D8%B1%202026%D8%8C%20%D9%88%D9%88%D8%B1%D8%AF%20%D8%A7%D9%84%D8%B0%D9%83%D8%A7%D8%A1%20%D8%A7%D9%84%D8%A7%D8%B5%D8%B7%D9%86%D8%A7%D8%B9%D9%8A%20%D9%81%D9%8A%20%D8%AE%D9%85%D8%B3%20%D9%85%D9%86%20%D8%B3%D8%A8%D8%B9%20%D8%AD"
+    },
+    "langs": {
+      "en": {
+        "title": "2,449 layoffs, AI cited in 5: Saudi Pulse 14 Dec",
+        "description": "Weekly tracker: 2,449 layoffs logged, AI cited in 5 events, plus what it means for Saudi sectors and the 4,491,136 jobs with AI exposure.",
+        "lede": "2,449 layoffs logged this week (9–14 December 2026) across seven events, AI cited in five, and the weekly total is up on the previous week. In Saudi Arabia, 4,491,136 of 12,508,036 GOSI-registered jobs carry significant AI exposure, 1,154,168 of them held by Saudis: an exposure measure, not a forecast of job losses.\n\nThe cuts are no longer confined to software. Our trend line now lists advertising, insurance, consumer goods and gaming alongside software and digital media. Monday.com (about 20% of staff) and ClickUp (about 22%) announced reductions together with a shift toward an AI-centred operating model. No Gulf automation event was recorded this week, so the Saudi signal runs through sector exposure, not local layoffs. Earlier weeks are archived in [all editions of the Pulse](/pulse).",
+        "h2_sections": [
+          {
+            "q": "Which companies cut jobs this week?",
+            "body": "Seven events were logged between 9 and 14 December 2026, and five of them published a headcount, together 2,449 positions.\n\n| Company | Country | Jobs cut | AI role | Date | Source |\n|---|---|---|---|---|---|\n| Spotify | SE | 400 | suspected | 9 Dec | Spotify newsroom; Tech Layoffs Tracker |\n| Teads | US | 289 | contributing | 12 Dec | AI Layoffs |\n| Cabify | ES | 130 | suspected | 12 Dec | AI Layoffs |\n| ASR Nederland | NL | 1,000 | contributing | 12 Dec | AI Layoffs |\n| Monday.com | IL | 630 | contributing | 14 Dec | The Economic Times |\n| ClickUp | US | not disclosed | contributing | 14 Dec | The Economic Times |\n| Magic | US | not disclosed | contributing | 13 Dec | Metaintro Layoffs Tracker |\n\nClickUp and Magic are counted as events but add nothing to the total, because no absolute headcount has been published. Spotify's 400 positions equal about 5% of its workforce. Playtika, which reported a cut of roughly 15% on 2 December and whose chief executive cited AI as one of two reasons, falls outside this week's window and outside the total."
+          },
+          {
+            "q": "How much of this is attributed to AI?",
+            "body": "AI is cited in five of the seven events, and none of them carries the strongest label, which would mean a company said outright that AI caused the cuts. The Pulse classifies each event on three levels:\n\n- **direct**: the company explicitly said AI caused the reductions;\n- **contributing**: AI is named among other factors such as revenue, refocusing or integration;\n- **suspected**: automation is the obvious driver but is not officially stated (back-office, IT support, core operations).\n\nThis week, nothing is labelled direct. Teads, ASR Nederland, Monday.com, ClickUp and Magic are contributing. Spotify and Cabify are suspected: Spotify did not name AI as the cause, and external coverage linked its restructuring to greater AI use. The 2,449 is therefore a total of layoffs logged, not a count of jobs lost to AI."
+          },
+          {
+            "q": "Is AI-linked job loss spreading beyond software?",
+            "body": "Yes. Challenger, Gray & Christmas data, reported by HCAMag, shows US employers attributed 20,992 announced job cuts to AI in November 2026, which is 28% of 75,321 total announced cuts, against 1,265 AI-linked cuts in October.\n\nThe same November reporting shows employers in consumer goods and insurance citing automation and AI. Playtika extends the pattern to mobile gaming. Our weekly trend line also lists advertising among the affected sectors, without tying it to a single company. Our sources do not give a sector for ASR Nederland or Teads, so we do not assign those cuts to one. What stands out this week is the pairing: Monday.com and ClickUp reduced headcount while redirecting the business toward AI, which is a different signal from cost-cutting alone. For context, our Pulse tally of global tech layoffs this year stands at 175,000."
+          },
+          {
+            "q": "Did anything AI-related happen in the Gulf or in Saudi policy this week?",
+            "body": "No Gulf automation event was recorded this week, and the only Saudi policy item was a labour-law amendment announced on 9 December. The Ministry of Human Resources and Social Development amended the Regulation for Domestic Workers and Those in Similar Positions, according to the Saudi Press Agency. The stated aims are contractual stability, protection of employer and worker rights, and clearer obligations for workers, employers and recruitment providers. The description does not mention AI.\n\nThe cuts logged this week were decided outside the Gulf. For Saudi readers, the relevant question is which domestic sectors resemble the ones now cutting abroad."
+          },
+          {
+            "q": "Which Saudi sectors are most exposed to AI, and where does Nitaqat apply?",
+            "body": "Out of 20 sectors tracked, our dataset (master.json, updated 21 March 2026) puts five at the top of AI exposure. Administrative & Support Services scores 72/100 with 1,454,646 employees, 17.6% of them Saudi, under moderate Nitaqat pressure. Financial & Insurance Activities scores 62 with 107,430 employees, 82.4% Saudi, under very high Nitaqat pressure. Wholesale & Retail Trade scores 55 with 1,823,181 employees, 22.3% Saudi, under high pressure. Professional, Scientific & Technical scores 52 with 294,579 employees, 47.1% Saudi, under moderate pressure. Information & Communication (ICT) scores 45 with 178,594 employees, 57.2% Saudi, under high pressure. Nothing can be concluded from these five about the other fifteen sectors.\n\nWholesale & Retail Trade has the largest workforce and the most Saudis (about 406,569). Financial & Insurance has the highest Saudi share. Saudization quotas run under the Nitaqat Mutawar programme (Ministerial Decision No. 182495, 23 May 2021), with bands from Red to Platinum. Our reading, not a reported Saudi event: a sector with a very high Saudi share and very high Nitaqat pressure, like Financial & Insurance, is where AI-linked restructuring abroad deserves the closest attention. Risk by occupation is on the [AI Job Risk Dashboard](/career)."
+          }
+        ],
+        "faq": [
+          {
+            "q": "Does the exposure figure mean Saudi jobs will disappear?",
+            "a": "No. It counts jobs with significant AI exposure, weighted by risk, among GOSI-registered employees, 24.1% of whom are Saudi. It measures how much work could change, not how many positions will be cut, and it is not a forecast."
+          },
+          {
+            "q": "What are Saudi unemployment rates?",
+            "a": "The Saudi unemployment rate is 6.5% (GASTAT Labour Force Survey, Q2 2026). The 14.8% rate for young Saudis comes from combined labour-market sources (GASTAT LFS Q4-2024, Jadwa Investment 2024 Update and NLO, May 2024), so the two figures are not from the same quarter."
+          },
+          {
+            "q": "Why is Spotify labelled 'suspected' and not 'direct'?",
+            "a": "Spotify announced about 400 cuts, around 5% of its workforce, but did not identify AI as the cause. External coverage associated the restructuring with increased AI use, which fits the suspected label: automation is the likely driver but is not officially stated."
+          },
+          {
+            "q": "Why do ClickUp and Magic appear with no job count?",
+            "a": "Both were logged with AI as a contributing factor, but no absolute headcount has been published for either. They are counted as events and excluded from the 2,449 total, which only sums published headcounts."
+          },
+          {
+            "q": "How can I check how exposed my own occupation is?",
+            "a": "Look up your role on the [AI Job Risk Dashboard](/career), which scores 237 occupations, or build a [Personal AI Risk Profile](/profile). Both show exposure, not predicted job loss."
+          }
+        ],
+        "key_takeaway": "2,449 layoffs logged between 9 and 14 December 2026, AI cited in five of seven events and none labelled direct. No Gulf event was recorded; the Saudi signal is exposure: 4,491,136 of 12,508,036 GOSI-registered jobs, with Financial & Insurance (risk 62, 82.4% Saudi, very high Nitaqat pressure) and ICT (risk 45, high pressure) among the sectors to watch.",
+        "sources": [
+          {
+            "label": "KSA Shift Observatory — Weekly AI Layoffs Pulse, 14 December 2026",
+            "url": "/pulse"
+          },
+          {
+            "label": "Challenger, Gray & Christmas, reported via HCAMag",
+            "url": "https://www.hcamag.com"
+          },
+          {
+            "label": "Spotify newsroom; Tech Layoffs Tracker",
+            "url": "https://newsroom.spotify.com"
+          },
+          {
+            "label": "The Economic Times (Monday.com, ClickUp)",
+            "url": "https://economictimes.indiatimes.com"
+          },
+          {
+            "label": "Playtika SEC Form 8-K; AIimpacted",
+            "url": "https://www.sec.gov"
+          },
+          {
+            "label": "Saudi Press Agency (domestic workers regulation amendment)",
+            "url": "https://www.spa.gov.sa"
+          },
+          {
+            "label": "SHIFT Observatory dataset master.json (GOSI exposure, sector risk, Nitaqat), updated 2026-03-21",
+            "url": "/career"
+          },
+          {
+            "label": "GASTAT Labour Force Survey Q2 2026; Q4-2024; Jadwa Investment 2024 Update; NLO May 2024",
+            "url": "https://www.stats.gov.sa"
+          }
+        ]
+      },
+      "fr": {
+        "title": "2,449 licenciements, IA citée 5 fois : Pulse saoudien 14 déc.",
+        "description": "Suivi hebdo : 2,449 licenciements recensés, IA citée dans 5 cas, et l'impact pour les secteurs saoudiens et les 4,491,136 emplois exposés à l'IA.",
+        "lede": "2,449 licenciements recensés cette semaine (du 9 au 14 décembre 2026) sur sept événements, dont cinq citent l'IA, et le total hebdomadaire est en hausse par rapport à la semaine précédente. En Arabie saoudite, 4,491,136 des 12,508,036 emplois enregistrés à la GOSI présentent une exposition significative à l'IA, dont 1,154,168 occupés par des Saoudiens : une mesure d'exposition, pas une prévision de suppressions d'emplois.\n\nLes suppressions ne se limitent plus au logiciel. Notre courbe de tendance range désormais la publicité, l'assurance, les biens de consommation et le jeu vidéo aux côtés du logiciel et des médias numériques. Monday.com (environ 20% des effectifs) et ClickUp (environ 22%) ont annoncé des réductions assorties d'un virage vers un modèle opérationnel centré sur l'IA. Aucun événement d'automatisation n'a été enregistré dans le Golfe cette semaine : le signal saoudien passe donc par l'exposition sectorielle, non par des licenciements locaux. Les semaines précédentes sont archivées dans [toutes les éditions du Pulse](/pulse).",
+        "h2_sections": [
+          {
+            "q": "Quelles entreprises ont supprimé des emplois cette semaine ?",
+            "body": "Sept événements ont été recensés entre le 9 et le 14 décembre 2026, et cinq d'entre eux ont publié un nombre de postes, soit 2,449 postes au total.\n\n| Entreprise | Pays | Postes supprimés | Rôle de l'IA | Date | Source |\n|---|---|---|---|---|---|\n| Spotify | SE | 400 | suspecté | 9 déc. | Spotify newsroom; Tech Layoffs Tracker |\n| Teads | US | 289 | contributif | 12 déc. | AI Layoffs |\n| Cabify | ES | 130 | suspecté | 12 déc. | AI Layoffs |\n| ASR Nederland | NL | 1,000 | contributif | 12 déc. | AI Layoffs |\n| Monday.com | IL | 630 | contributif | 14 déc. | The Economic Times |\n| ClickUp | US | non communiqué | contributif | 14 déc. | The Economic Times |\n| Magic | US | non communiqué | contributif | 13 déc. | Metaintro Layoffs Tracker |\n\nClickUp et Magic sont comptés comme des événements mais n'ajoutent rien au total, car aucun nombre absolu de postes n'a été publié. Les 400 postes de Spotify représentent environ 5% de ses effectifs. Playtika, qui a fait état d'une réduction d'environ 15% le 2 décembre et dont le directeur général a cité l'IA comme l'une de deux raisons, sort de la fenêtre de cette semaine et du total."
+          },
+          {
+            "q": "Quelle part de ces suppressions est attribuée à l'IA ?",
+            "body": "L'IA est citée dans cinq des sept événements, et aucun ne porte le label le plus fort, qui signifierait qu'une entreprise a déclaré sans détour que l'IA a causé les suppressions. Le Pulse classe chaque événement selon trois niveaux :\n\n- **direct** : l'entreprise a explicitement indiqué que l'IA a causé les réductions ;\n- **contributif** : l'IA est citée parmi d'autres facteurs, comme le chiffre d'affaires, le recentrage ou l'intégration ;\n- **suspecté** : l'automatisation est le moteur évident mais n'est pas officiellement déclarée (back-office, support informatique, activités centrales).\n\nCette semaine, rien n'est classé direct. Teads, ASR Nederland, Monday.com, ClickUp et Magic sont contributifs. Spotify et Cabify sont suspectés : Spotify n'a pas nommé l'IA comme cause, et la presse extérieure a relié sa restructuration à un recours accru à l'IA. Le chiffre de 2,449 est donc un total de licenciements recensés, non un décompte d'emplois perdus à cause de l'IA."
+          },
+          {
+            "q": "Les pertes d'emplois liées à l'IA dépassent-elles le secteur du logiciel ?",
+            "body": "Oui. Les données de Challenger, Gray & Christmas, relayées par HCAMag, montrent que les employeurs américains ont attribué à l'IA 20,992 suppressions de postes annoncées en novembre 2026, soit 28% des 75,321 suppressions annoncées au total, contre 1,265 suppressions liées à l'IA en octobre.\n\nLe même rapport de novembre montre que des employeurs des biens de consommation et de l'assurance citent l'automatisation et l'IA. Playtika étend la tendance au jeu mobile. Notre courbe de tendance hebdomadaire range aussi la publicité parmi les secteurs touchés, sans la rattacher à une seule entreprise. Nos sources n'indiquent pas de secteur pour ASR Nederland ni pour Teads, nous n'y rattachons donc pas ces suppressions. Ce qui frappe cette semaine, c'est l'association : Monday.com et ClickUp ont réduit leurs effectifs tout en réorientant leur activité vers l'IA, un signal différent d'une simple réduction des coûts. À titre de repère, notre décompte Pulse des licenciements technologiques mondiaux cette année s'établit à 175,000."
+          },
+          {
+            "q": "Y a-t-il eu du nouveau sur l'IA dans le Golfe ou dans la politique saoudienne cette semaine ?",
+            "body": "Aucun événement d'automatisation n'a été enregistré dans le Golfe cette semaine, et le seul élément de politique saoudienne est une modification du droit du travail annoncée le 9 décembre. Le ministère des Ressources humaines et du Développement social a modifié le règlement relatif aux travailleurs domestiques et assimilés, selon l'Agence de presse saoudienne. Les objectifs affichés sont la stabilité contractuelle, la protection des droits des employeurs et des travailleurs, et des obligations plus claires pour les travailleurs, les employeurs et les prestataires de recrutement. La description ne mentionne pas l'IA.\n\nLes suppressions recensées cette semaine ont été décidées hors du Golfe. Pour les lecteurs saoudiens, la question utile est de savoir quels secteurs nationaux ressemblent à ceux qui réduisent aujourd'hui leurs effectifs à l'étranger."
+          },
+          {
+            "q": "Quels secteurs saoudiens sont les plus exposés à l'IA, et où s'applique Nitaqat ?",
+            "body": "Sur 20 secteurs suivis, notre jeu de données (master.json, mis à jour le 21 mars 2026) place cinq secteurs en tête de l'exposition à l'IA. Les services administratifs et de soutien obtiennent 72/100 avec 1,454,646 salariés, dont 17.6% de Saoudiens, sous pression Nitaqat modérée. Les activités financières et d'assurance obtiennent 62 avec 107,430 salariés, dont 82.4% de Saoudiens, sous pression Nitaqat très élevée. Le commerce de gros et de détail obtient 55 avec 1,823,181 salariés, dont 22.3% de Saoudiens, sous pression élevée. Les activités professionnelles, scientifiques et techniques obtiennent 52 avec 294,579 salariés, dont 47.1% de Saoudiens, sous pression modérée. L'information et la communication (TIC) obtiennent 45 avec 178,594 salariés, dont 57.2% de Saoudiens, sous pression élevée. Rien ne peut être conclu de ces cinq secteurs pour les quinze autres.\n\nLe commerce de gros et de détail compte le plus grand effectif et le plus de Saoudiens (environ 406,569). Les activités financières et d'assurance ont la plus forte proportion de Saoudiens. Les quotas de saoudisation relèvent du programme Nitaqat Mutawar (décision ministérielle n° 182495, 23 mai 2021), avec des paliers du rouge au platine. Notre lecture, et non un événement saoudien rapporté : un secteur à très forte proportion de Saoudiens et à très forte pression Nitaqat, comme les activités financières et d'assurance, est celui où les restructurations liées à l'IA observées à l'étranger méritent la plus grande attention. Le risque par métier figure sur le [tableau de bord du risque IA par métier](/career)."
+          }
+        ],
+        "faq": [
+          {
+            "q": "Le chiffre d'exposition signifie-t-il que des emplois saoudiens vont disparaître ?",
+            "a": "Non. Il compte les emplois à exposition significative à l'IA, pondérés par le risque, parmi les salariés enregistrés à la GOSI, dont 24.1% sont saoudiens. Il mesure la part du travail susceptible de changer, pas le nombre de postes qui seront supprimés, et ce n'est pas une prévision."
+          },
+          {
+            "q": "Quels sont les taux de chômage en Arabie saoudite ?",
+            "a": "Le taux de chômage des Saoudiens est de 6.5% (enquête sur la population active de la GASTAT, T2 2026). Le taux de 14.8% pour les jeunes Saoudiens provient de sources combinées du marché du travail (GASTAT LFS T4-2024, Jadwa Investment 2024 Update et NLO, mai 2024) : les deux chiffres ne portent donc pas sur le même trimestre."
+          },
+          {
+            "q": "Pourquoi Spotify est-il classé « suspecté » et non « direct » ?",
+            "a": "Spotify a annoncé environ 400 suppressions, soit près de 5% de ses effectifs, sans désigner l'IA comme cause. La presse extérieure a associé la restructuration à un recours accru à l'IA, ce qui correspond au label suspecté : l'automatisation est le moteur probable mais n'est pas officiellement déclarée."
+          },
+          {
+            "q": "Pourquoi ClickUp et Magic apparaissent-ils sans nombre de postes ?",
+            "a": "Les deux ont été recensés avec l'IA comme facteur contributif, mais aucun nombre absolu de postes n'a été publié pour l'un ni pour l'autre. Ils sont comptés comme des événements et exclus du total de 2,449, qui additionne uniquement les nombres de postes publiés."
+          },
+          {
+            "q": "Comment vérifier l'exposition de mon propre métier ?",
+            "a": "Cherchez votre poste sur le [tableau de bord du risque IA par métier](/career), qui note 237 métiers, ou créez un [profil personnel de risque IA](/profile). Les deux montrent l'exposition, pas une perte d'emploi prédite."
+          }
+        ],
+        "key_takeaway": "2,449 licenciements recensés entre le 9 et le 14 décembre 2026, IA citée dans cinq événements sur sept, aucun classé direct. Aucun événement dans le Golfe ; le signal saoudien est l'exposition : 4,491,136 des 12,508,036 emplois enregistrés à la GOSI, avec les activités financières et d'assurance (risque 62, 82.4% de Saoudiens, pression Nitaqat très élevée) et les TIC (risque 45, pression élevée) parmi les secteurs à surveiller.",
+        "sources": [
+          {
+            "label": "KSA Shift Observatory — Pulse hebdomadaire des licenciements liés à l'IA, 14 décembre 2026",
+            "url": "/pulse"
+          },
+          {
+            "label": "Challenger, Gray & Christmas, relayé par HCAMag",
+            "url": "https://www.hcamag.com"
+          },
+          {
+            "label": "Spotify newsroom; Tech Layoffs Tracker",
+            "url": "https://newsroom.spotify.com"
+          },
+          {
+            "label": "The Economic Times (Monday.com, ClickUp)",
+            "url": "https://economictimes.indiatimes.com"
+          },
+          {
+            "label": "Playtika SEC Form 8-K; AIimpacted",
+            "url": "https://www.sec.gov"
+          },
+          {
+            "label": "Agence de presse saoudienne (modification du règlement sur les travailleurs domestiques)",
+            "url": "https://www.spa.gov.sa"
+          },
+          {
+            "label": "Jeu de données SHIFT Observatory master.json (exposition GOSI, risque sectoriel, Nitaqat), mis à jour le 2026-03-21",
+            "url": "/career"
+          },
+          {
+            "label": "Enquête sur la population active de la GASTAT T2 2026; T4-2024; Jadwa Investment 2024 Update; NLO mai 2024",
+            "url": "https://www.stats.gov.sa"
+          }
+        ]
+      },
+      "ar": {
+        "title": "2,449 تسريحاً، والذكاء الاصطناعي في 5: نبض السعودية 14 ديسمبر",
+        "description": "متتبع أسبوعي: 2,449 تسريحاً مسجلاً، والذكاء الاصطناعي مذكور في 5 حالات، وما يعنيه ذلك للقطاعات السعودية و4,491,136 وظيفة معرّضة له.",
+        "lede": "سُجّل هذا الأسبوع (9–14 ديسمبر 2026) تسريح 2,449 موظفاً عبر سبع حالات، ورد الذكاء الاصطناعي في خمس منها، وارتفع إجمالي الأسبوع مقارنةً بإجمالي الأسبوع السابق. وفي السعودية، تنطوي 4,491,136 وظيفة من أصل 12,508,036 وظيفة مسجلة في التأمينات الاجتماعية (GOSI) على تعرّض كبير للذكاء الاصطناعي، يشغل السعوديون منها 1,154,168 وظيفة: وهذا مقياس للتعرّض وليس توقعاً بفقدان الوظائف.\n\nلم تعد التخفيضات محصورة في قطاع البرمجيات. يضم خط الاتجاه الأسبوعي لدينا الآن قطاعات الإعلان والتأمين والسلع الاستهلاكية والألعاب إلى جانب البرمجيات والإعلام الرقمي. أعلنت كلٌّ من Monday.com (نحو 20% من موظفيها) وClickUp (نحو 22%) تقليص عدد الموظفين بالتزامن مع تحوّل نحو نموذج تشغيلي يتمحور حول الذكاء الاصطناعي. ولم تُسجَّل هذا الأسبوع أي حالة أتمتة في الخليج، لذا تمر الإشارة السعودية عبر التعرّض القطاعي لا عبر التسريحات المحلية. أما الأسابيع السابقة فهي مؤرشفة في [جميع إصدارات النبض](/pulse).",
+        "h2_sections": [
+          {
+            "q": "أي الشركات خفّضت وظائفها هذا الأسبوع؟",
+            "body": "سُجّلت سبع حالات بين 9 و14 ديسمبر 2026، نشرت خمس منها عدد الوظائف المقلّصة، وبلغ مجموعها 2,449 وظيفة.\n\n| الشركة | الدولة | الوظائف المقلّصة | دور الذكاء الاصطناعي | التاريخ | المصدر |\n|---|---|---|---|---|---|\n| Spotify | SE | 400 | مشتبه به | 9 ديسمبر | Spotify newsroom; Tech Layoffs Tracker |\n| Teads | US | 289 | مساهم | 12 ديسمبر | AI Layoffs |\n| Cabify | ES | 130 | مشتبه به | 12 ديسمبر | AI Layoffs |\n| ASR Nederland | NL | 1,000 | مساهم | 12 ديسمبر | AI Layoffs |\n| Monday.com | IL | 630 | مساهم | 14 ديسمبر | The Economic Times |\n| ClickUp | US | غير معلن | مساهم | 14 ديسمبر | The Economic Times |\n| Magic | US | غير معلن | مساهم | 13 ديسمبر | Metaintro Layoffs Tracker |\n\nتُحتسب ClickUp وMagic حالتين ضمن الأحداث لكنهما لا تضيفان شيئاً إلى المجموع، لأنه لم يُنشر أي عدد مطلق للموظفين. وتعادل الـ400 وظيفة في Spotify نحو 5% من قوتها العاملة. أما Playtika، التي أعلنت في 2 ديسمبر خفضاً بنحو 15% وذكر رئيسها التنفيذي الذكاء الاصطناعي كأحد سببين، فتقع خارج نافذة هذا الأسبوع وخارج المجموع."
+          },
+          {
+            "q": "ما حجم ما يُعزى إلى الذكاء الاصطناعي؟",
+            "body": "ورد الذكاء الاصطناعي في خمس من الحالات السبع، ولا تحمل أي منها التصنيف الأقوى، الذي يعني أن الشركة صرّحت علناً بأن الذكاء الاصطناعي سبب التخفيضات. يصنّف النبض كل حالة على ثلاثة مستويات:\n\n- **مباشر**: صرّحت الشركة صراحةً بأن الذكاء الاصطناعي تسبب في التخفيضات؛\n- **مساهم**: ذُكر الذكاء الاصطناعي ضمن عوامل أخرى مثل الإيرادات أو إعادة التركيز أو الدمج؛\n- **مشتبه به**: الأتمتة هي المحرّك الواضح لكنها غير معلنة رسمياً (المهام المكتبية، دعم تقنية المعلومات، العمليات الأساسية).\n\nلا شيء هذا الأسبوع مصنّف «مباشر». فـTeads وASR Nederland وMonday.com وClickUp وMagic مصنّفة «مساهم». أما Spotify وCabify فمصنّفتان «مشتبه به»: لم تذكر Spotify الذكاء الاصطناعي سبباً، وربطت تغطيات خارجية إعادة هيكلتها بزيادة استخدامه. لذا فإن الرقم 2,449 مجموع تسريحات مسجّلة، وليس عدد الوظائف التي فُقدت بسبب الذكاء الاصطناعي."
+          },
+          {
+            "q": "هل يتجاوز فقدان الوظائف المرتبط بالذكاء الاصطناعي قطاع البرمجيات؟",
+            "body": "نعم. تُظهر بيانات Challenger, Gray & Christmas، التي نقلتها HCAMag، أن أرباب العمل الأمريكيين عزوا 20,992 تخفيضاً معلناً للوظائف إلى الذكاء الاصطناعي في نوفمبر 2026، أي 28% من إجمالي 75,321 تخفيضاً معلناً، مقابل 1,265 تخفيضاً مرتبطاً بالذكاء الاصطناعي في أكتوبر.\n\nوتُظهر تقارير نوفمبر نفسها أن أرباب العمل في قطاعي السلع الاستهلاكية والتأمين يستشهدون بالأتمتة والذكاء الاصطناعي. وتمدّ Playtika هذا النمط إلى ألعاب الهاتف المحمول. ويدرج خط الاتجاه الأسبوعي لدينا قطاع الإعلان أيضاً بين القطاعات المتأثرة دون ربطه بشركة بعينها. ولا تحدد مصادرنا قطاعاً لـASR Nederland أو Teads، لذا لا ننسب هذه التخفيضات إلى قطاع محدد. والملفت هذا الأسبوع هو الاقتران: خفّضت Monday.com وClickUp عدد الموظفين مع إعادة توجيه نشاطهما نحو الذكاء الاصطناعي، وهي إشارة مختلفة عن خفض التكاليف وحده. وللسياق، تبلغ حصيلة النبض لتسريحات قطاع التقنية عالمياً هذا العام 175,000."
+          },
+          {
+            "q": "هل حدث شيء متعلق بالذكاء الاصطناعي في الخليج أو في السياسات السعودية هذا الأسبوع؟",
+            "body": "لم تُسجَّل هذا الأسبوع أي حالة أتمتة في الخليج، وكان البند الوحيد في السياسات السعودية تعديلاً على نظام العمل أُعلن في 9 ديسمبر. فقد عدّلت وزارة الموارد البشرية والتنمية الاجتماعية لائحة العاملين في الخدمة المنزلية ومن في حكمهم، بحسب وكالة الأنباء السعودية. وتتمثل الأهداف المعلنة في استقرار العقود وحماية حقوق صاحب العمل والعامل وتوضيح التزامات العاملين وأصحاب العمل ومزوّدي الاستقدام. ولا يشير الوصف إلى الذكاء الاصطناعي.\n\nقُرّرت التخفيضات المسجلة هذا الأسبوع خارج الخليج. وبالنسبة للقارئ السعودي، السؤال الأهم هو: أي القطاعات المحلية تشبه القطاعات التي تخفّض الوظائف الآن في الخارج؟"
+          },
+          {
+            "q": "ما القطاعات السعودية الأكثر تعرّضاً للذكاء الاصطناعي، وأين ينطبق نطاقات؟",
+            "body": "من بين 20 قطاعاً نتتبعها، تضع بياناتنا (master.json، المحدّثة في 21 مارس 2026) خمسة قطاعات في صدارة التعرّض للذكاء الاصطناعي. يسجل قطاع الأنشطة الإدارية وخدمات الدعم (Administrative & Support Services) 72/100 مع 1,454,646 موظفاً، 17.6% منهم سعوديون، تحت ضغط نطاقات (Nitaqat) متوسط. ويسجل قطاع الأنشطة المالية والتأمين (Financial & Insurance Activities) 62 مع 107,430 موظفاً، 82.4% منهم سعوديون، تحت ضغط نطاقات مرتفع جداً. ويسجل قطاع تجارة الجملة والتجزئة (Wholesale & Retail Trade) 55 مع 1,823,181 موظفاً، 22.3% منهم سعوديون، تحت ضغط مرتفع. ويسجل قطاع الأنشطة المهنية والعلمية والتقنية (Professional, Scientific & Technical) 52 مع 294,579 موظفاً، 47.1% منهم سعوديون، تحت ضغط متوسط. ويسجل قطاع المعلومات والاتصالات (ICT) 45 مع 178,594 موظفاً، 57.2% منهم سعوديون، تحت ضغط مرتفع. ولا يمكن استنتاج شيء عن القطاعات الخمسة عشر الأخرى من هذه الخمسة.\n\nيضم قطاع تجارة الجملة والتجزئة أكبر قوة عاملة وأكبر عدد من السعوديين (نحو 406,569). ويسجل قطاع المال والتأمين أعلى نسبة سعودة. وتعمل حصص السعودة ضمن برنامج نطاقات المطوَّر (القرار الوزاري رقم 182495، 23 مايو 2021)، بنطاقات تمتد من الأحمر إلى البلاتيني. وهذه قراءتنا وليست حدثاً سعودياً مُبلَّغاً عنه: القطاع ذو النسبة السعودية المرتفعة جداً وضغط نطاقات المرتفع جداً، مثل المال والتأمين، هو الأجدر بأشد درجات الانتباه إزاء إعادة الهيكلة المرتبطة بالذكاء الاصطناعي في الخارج. وتتوفر المخاطر بحسب المهنة في [لوحة مخاطر الوظائف أمام الذكاء الاصطناعي](/career)."
+          }
+        ],
+        "faq": [
+          {
+            "q": "هل يعني رقم التعرّض أن الوظائف السعودية ستختفي؟",
+            "a": "لا. فهو يحصي الوظائف ذات التعرّض الكبير للذكاء الاصطناعي، موزونةً بالمخاطر، بين العاملين المسجلين في التأمينات الاجتماعية (GOSI)، ونسبة السعوديين منهم 24.1%. وهو يقيس مقدار العمل الذي قد يتغيّر، لا عدد الوظائف التي ستُلغى، وليس توقعاً."
+          },
+          {
+            "q": "ما معدلات البطالة في السعودية؟",
+            "a": "معدل البطالة بين السعوديين 6.5% (مسح القوى العاملة للهيئة العامة للإحصاء، الربع الثاني 2026). أما معدل 14.8% للشباب السعودي فيأتي من مصادر سوق العمل مجتمعة (GASTAT LFS Q4-2024، وJadwa Investment 2024 Update، وNLO، مايو 2024)، لذا فالرقمان ليسا من الربع نفسه."
+          },
+          {
+            "q": "لماذا صُنّفت Spotify «مشتبه به» وليس «مباشر»؟",
+            "a": "أعلنت Spotify نحو 400 تخفيض، أي قرابة 5% من قوتها العاملة، لكنها لم تحدد الذكاء الاصطناعي سبباً. وربطت تغطيات خارجية إعادة الهيكلة بزيادة استخدامه، وهذا يوافق تصنيف «مشتبه به»: الأتمتة هي المحرّك المرجّح لكنها غير معلنة رسمياً."
+          },
+          {
+            "q": "لماذا تظهر ClickUp وMagic دون عدد وظائف؟",
+            "a": "سُجّلت الشركتان والذكاء الاصطناعي عامل مساهم، لكن لم يُنشر أي عدد مطلق للموظفين لأي منهما. تُحتسبان حالتين ضمن الأحداث وتُستبعدان من مجموع 2,449، الذي لا يجمع سوى الأعداد المنشورة."
+          },
+          {
+            "q": "كيف أتحقق من مدى تعرّض مهنتي للذكاء الاصطناعي؟",
+            "a": "ابحث عن مهنتك في [لوحة مخاطر الوظائف أمام الذكاء الاصطناعي](/career) التي تقيّم 237 مهنة، أو أنشئ [ملفك الشخصي لمخاطر الذكاء الاصطناعي](/profile). كلاهما يعرض التعرّض، لا فقدان الوظائف المتوقع."
+          }
+        ],
+        "key_takeaway": "سُجّل 2,449 تسريحاً بين 9 و14 ديسمبر 2026، وورد الذكاء الاصطناعي في خمس من سبع حالات دون أن تُصنّف أي منها «مباشر». لم تُسجَّل أي حالة في الخليج؛ والإشارة السعودية هي التعرّض: 4,491,136 وظيفة من أصل 12,508,036 وظيفة مسجلة في التأمينات الاجتماعية (GOSI)، ومن القطاعات الجديرة بالمتابعة قطاع المال والتأمين (المخاطر 62، 82.4% سعوديون، ضغط نطاقات مرتفع جداً) وقطاع المعلومات والاتصالات (المخاطر 45، ضغط مرتفع).",
+        "sources": [
+          {
+            "label": "مرصد KSA Shift — نبض التسريحات الأسبوعي المرتبطة بالذكاء الاصطناعي، 14 ديسمبر 2026",
+            "url": "/pulse"
+          },
+          {
+            "label": "Challenger, Gray & Christmas، نقلاً عن HCAMag",
+            "url": "https://www.hcamag.com"
+          },
+          {
+            "label": "Spotify newsroom؛ Tech Layoffs Tracker",
+            "url": "https://newsroom.spotify.com"
+          },
+          {
+            "label": "The Economic Times (Monday.com وClickUp)",
+            "url": "https://economictimes.indiatimes.com"
+          },
+          {
+            "label": "نموذج Playtika SEC Form 8-K؛ AIimpacted",
+            "url": "https://www.sec.gov"
+          },
+          {
+            "label": "وكالة الأنباء السعودية (تعديل لائحة العاملين في الخدمة المنزلية)",
+            "url": "https://www.spa.gov.sa"
+          },
+          {
+            "label": "مجموعة بيانات SHIFT Observatory ‏master.json (التعرّض في GOSI، مخاطر القطاعات، نطاقات)، محدّثة في 2026-03-21",
+            "url": "/career"
+          },
+          {
+            "label": "مسح القوى العاملة GASTAT للربع الثاني 2026؛ Q4-2024؛ Jadwa Investment 2024 Update؛ NLO مايو 2024",
+            "url": "https://www.stats.gov.sa"
+          }
+        ]
+      }
+    }
   }
 ]
