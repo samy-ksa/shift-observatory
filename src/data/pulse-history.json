@@ -1,5 +1,24 @@
 [
   {
+    "date": "2026-12-07",
+    "stats": {
+      "total_global_layoffs_this_week": 179450,
+      "total_ai_cited_this_week": 3,
+      "total_gulf_events_this_week": 0,
+      "ytd_global_tech_layoffs": 178450,
+      "ytd_ai_cited_us": 142393,
+      "trend_vs_last_week": "stable",
+      "notable_trend": "Gulf labor-market policy is shifting toward AI capability building and localization while global technology restructurings continue to connect headcount reduction with efficiency, automation, and preparation for AI-led operating models.",
+      "model_reported": {
+        "total_global_layoffs_this_week": 2000,
+        "total_ai_cited_this_week": 2000
+      },
+      "events_this_week": 3,
+      "backfill_events_older_than_week": 1,
+      "totals_computed_from_list": true
+    }
+  },
+  {
     "date": "2026-11-30",
     "stats": {
       "total_global_layoffs_this_week": 10610,
@@ -188,18 +207,6 @@
       "events_this_week": 7,
       "backfill_events_older_than_week": 1,
       "totals_computed_from_list": true
-    }
-  },
-  {
-    "date": "2026-10-05",
-    "stats": {
-      "total_global_layoffs_this_week": 10799,
-      "total_ai_cited_this_week": 3961,
-      "total_gulf_events_this_week": 0,
-      "ytd_global_tech_layoffs": 165925,
-      "ytd_ai_cited_us": 120136,
-      "trend_vs_last_week": "stable",
-      "notable_trend": "AI remained the dominant explicitly cited driver of US job cuts through September, while overall layoffs declined and technology-sector reductions remained elevated, indicating selective AI-linked restructuring rather than a broad acceleration across the entire labor market."
     }
   }
 ]
