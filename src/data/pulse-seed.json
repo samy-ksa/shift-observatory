@@ -1,165 +1,76 @@
 {
-  "report_date": "2026-12-14",
+  "report_date": "2026-12-21",
   "period": "last 7 days",
   "global_layoffs": [
     {
-      "company": "Spotify",
-      "country": "SE",
+      "company": "Vanta",
+      "country": "US",
       "sector": "Tech",
-      "jobs_cut": 400,
+      "jobs_cut": 315,
       "jobs_cut_estimated": false,
       "ai_role": "suspected",
-      "description": "Spotify announced a reduction of approximately 5% of its workforce, while external reporting linked the restructuring to increased AI use without the company explicitly citing AI as the cause.",
-      "source": "Spotify newsroom; Tech Layoffs Tracker",
-      "date": "2026-12-09"
-    },
-    {
-      "company": "Teads",
-      "country": "US",
-      "sector": "Tech",
-      "jobs_cut": 289,
-      "jobs_cut_estimated": false,
-      "ai_role": "contributing",
-      "description": "Teads reportedly eliminated 289 roles while citing AI among several factors in its restructuring.",
-      "source": "AI Layoffs",
-      "date": "2026-12-12"
-    },
-    {
-      "company": "Cabify",
-      "country": "ES",
-      "sector": "Tech",
-      "jobs_cut": 130,
-      "jobs_cut_estimated": false,
-      "ai_role": "suspected",
-      "description": "Cabify reportedly cut 130 roles in a restructuring externally associated with AI-driven operating changes.",
-      "source": "AI Layoffs",
-      "date": "2026-12-12"
-    },
-    {
-      "company": "ASR Nederland",
-      "country": "NL",
-      "sector": "Banking",
-      "jobs_cut": 1000,
-      "jobs_cut_estimated": true,
-      "ai_role": "contributing",
-      "description": "ASR Nederland was identified as having approximately 1,000 AI-linked role reductions in December coverage, although the available reporting does not provide a detailed company statement attributing all cuts directly to AI.",
-      "source": "AI Layoffs",
-      "date": "2026-12-12"
-    },
-    {
-      "company": "Playtika",
-      "country": "IL",
-      "sector": "Tech",
-      "jobs_cut": 0,
-      "jobs_cut_estimated": true,
-      "ai_role": "contributing",
-      "description": "Playtika announced a workforce reduction of approximately 15% on December 2, with its chief executive citing AI and another factor; the available source does not state the absolute number of jobs.",
-      "source": "Playtika SEC Form 8-K; AIimpacted",
-      "date": "2026-12-02"
-    },
-    {
-      "company": "Monday.com",
-      "country": "IL",
-      "sector": "Tech",
-      "jobs_cut": 630,
-      "jobs_cut_estimated": true,
-      "ai_role": "contributing",
-      "description": "Monday.com reportedly planned to cut approximately 20% of its workforce, or about 630 roles, while making AI central to its business strategy.",
-      "source": "The Economic Times",
-      "date": "2026-12-14"
-    },
-    {
-      "company": "ClickUp",
-      "country": "US",
-      "sector": "Tech",
-      "jobs_cut": 0,
-      "jobs_cut_estimated": true,
-      "ai_role": "contributing",
-      "description": "ClickUp reportedly reduced approximately 22% of its workforce as it shifted its business toward AI, but the available source does not provide an absolute job count.",
-      "source": "The Economic Times",
-      "date": "2026-12-14"
-    },
-    {
-      "company": "Magic",
-      "country": "US",
-      "sector": "Tech",
-      "jobs_cut": 0,
-      "jobs_cut_estimated": true,
-      "ai_role": "contributing",
-      "description": "Magic reportedly laid off approximately one-third of its staff while shifting toward AI alignment research; no absolute job count was provided.",
-      "source": "Metaintro Layoffs Tracker",
-      "date": "2026-12-13"
+      "description": "Vanta reportedly cut more than 315 workers, about 16% of its workforce; the available reporting does not establish AI as a cause.",
+      "source": "InformationWeek",
+      "date": "2026-12-15"
     }
   ],
   "gulf_mena_automation": [],
   "saudi_policy_updates": [
     {
-      "type": "labor_law",
-      "title": "Amendments to the Regulation for Domestic Workers and Those in Similar Positions",
-      "description": "The Ministry of Human Resources and Social Development amended the regulation to strengthen contractual stability, protect employer and worker rights, and clarify obligations for workers, employers, and recruitment providers.",
+      "type": "hrdf",
+      "title": "HRDF raises minimum qualifying wage for Employment Support",
+      "description": "HRDF announced a phased increase in the minimum monthly wage qualifying for Employment Support, while continuing to cover up to 50% of eligible wages subject to program terms and a monthly cap of SAR 3,000.",
       "effective_date": null,
-      "source": "Saudi Press Agency",
-      "date_announced": "2026-12-09"
+      "source": "HRDF",
+      "date_announced": "2026-12-20"
+    },
+    {
+      "type": "tawteen",
+      "title": "Saudization of administrative support professions takes effect",
+      "description": "HRSD announced that Saudization requirements for administrative support professions took effect to increase Saudi participation in the labor market.",
+      "effective_date": "2026-12-14",
+      "source": "HRSD",
+      "date_announced": "2026-12-14"
+    },
+    {
+      "type": "hrdf",
+      "title": "HRDF updates Employment Support product controls",
+      "description": "HRDF announced updates to Employment Support application controls, including raising the supported minimum wage from SAR 3,200 to SAR 4,000.",
+      "effective_date": null,
+      "source": "HRDF",
+      "date_announced": "2026-12-21"
     }
   ],
   "ai_workforce_signals": [
     {
-      "headline": "AI-linked US job cuts reached nearly 21,000 in November",
-      "description": "Challenger, Gray & Christmas data reported that US employers attributed 20,992 announced job cuts to AI in November 2026. AI accounted for 28% of the 75,321 total announced cuts, up from 1,265 AI-linked cuts in October.",
-      "relevance_to_ksa": "indirect",
-      "source": "Challenger, Gray & Christmas reporting via HCAMag",
-      "date": "2026-12-07"
-    },
-    {
-      "headline": "Spotify announced a 5% workforce reduction",
-      "description": "Spotify announced approximately 400 job cuts, equal to about 5% of its workforce. External coverage associated the restructuring with increased AI use, although the company did not explicitly identify AI as the cause.",
+      "headline": "Vanta announces workforce reduction",
+      "description": "Security and compliance startup Vanta reportedly reduced its headcount by more than 315 people, or 16% of its workforce. The available report does not verify that AI drove the reduction.",
       "relevance_to_ksa": "contextual",
-      "source": "Spotify newsroom; Tech Layoffs Tracker",
-      "date": "2026-12-09"
+      "source": "InformationWeek",
+      "date": "2026-12-15"
     },
     {
-      "headline": "Monday.com made AI central to restructuring strategy",
-      "description": "Monday.com was reported to be cutting approximately 20% of its workforce, or about 630 positions. The reduction accompanied a strategic shift placing AI at the center of the company’s business model.",
+      "headline": "Westpac plans to replace some offshore technology contractors with AI agents",
+      "description": "Westpac reportedly said it would reduce dependence on technology service providers by replacing some offshore contractors with AI-powered agents. The report describes a workforce-substitution plan but provides no confirmed number of affected jobs.",
       "relevance_to_ksa": "indirect",
-      "source": "The Economic Times",
-      "date": "2026-12-14"
-    },
-    {
-      "headline": "ClickUp shifted toward an AI-focused operating model",
-      "description": "ClickUp reportedly cut approximately 22% of its workforce while redirecting the company toward AI. The available reporting does not disclose the absolute number of affected employees.",
-      "relevance_to_ksa": "indirect",
-      "source": "The Economic Times",
-      "date": "2026-12-14"
-    },
-    {
-      "headline": "AI-linked layoffs expanded beyond technology companies",
-      "description": "November workforce-reduction reporting indicated that employers in consumer goods and insurance also cited automation and AI, demonstrating that AI-related displacement was spreading beyond core software businesses.",
-      "relevance_to_ksa": "contextual",
-      "source": "HCAMag",
-      "date": "2026-12-07"
-    },
-    {
-      "headline": "Playtika cited AI in a workforce reduction",
-      "description": "Playtika announced a reduction of approximately 15% of its workforce and its chief executive cited AI as one of two reasons. The announcement illustrates AI-linked restructuring in the mobile-gaming sector.",
-      "relevance_to_ksa": "contextual",
-      "source": "Playtika SEC Form 8-K; AIimpacted",
-      "date": "2026-12-02"
+      "source": "Australian Financial Review, as cited by AI Layoffs Tracker",
+      "date": "2026-12-15"
     }
   ],
   "weekly_stats": {
-    "total_global_layoffs_this_week": 2449,
-    "total_ai_cited_this_week": 5,
+    "total_global_layoffs_this_week": 315,
+    "total_ai_cited_this_week": 0,
     "total_gulf_events_this_week": 0,
-    "ytd_global_tech_layoffs": 175000,
-    "ytd_ai_cited_us": 20992,
-    "trend_vs_last_week": "up",
-    "notable_trend": "AI-linked workforce reductions are broadening from software and digital media into advertising, insurance, consumer goods, gaming, and other sectors, while companies increasingly pair headcount reductions with explicit AI-centered operating-model shifts.",
+    "ytd_global_tech_layoffs": 164725,
+    "ytd_ai_cited_us": 142393,
+    "trend_vs_last_week": "stable",
+    "notable_trend": "Available reporting points to a significant Vanta workforce reduction and Westpac’s stated plan to substitute AI agents for some offshore technology contractors, but does not verify a new AI-cited layoff in the strict seven-day window.",
     "model_reported": {
-      "total_global_layoffs_this_week": 2879,
-      "total_ai_cited_this_week": 4
+      "total_global_layoffs_this_week": 315,
+      "total_ai_cited_this_week": 0
     },
-    "events_this_week": 7,
-    "backfill_events_older_than_week": 1,
+    "events_this_week": 1,
+    "backfill_events_older_than_week": 0,
     "totals_computed_from_list": true
   }
 }
