@@ -3,15 +3,37 @@
   "period": "last 7 days",
   "global_layoffs": [
     {
-      "company": "Vanta",
-      "country": "US",
-      "sector": "Tech",
-      "jobs_cut": 315,
-      "jobs_cut_estimated": false,
+      "company": "Spotify",
+      "country": "SE",
+      "sector": "Technology",
+      "jobs_cut": 400,
+      "jobs_cut_estimated": true,
       "ai_role": "suspected",
-      "description": "Vanta reportedly cut more than 315 workers, about 16% of its workforce; the available reporting does not establish AI as a cause.",
-      "source": "InformationWeek",
-      "date": "2026-12-15"
+      "description": "Spotify was reported among December's larger AI-linked workforce reductions, with approximately 400 roles cited, but the available source does not establish an announcement date or confirm that AI caused the cuts.",
+      "source": "AI Layoffs Tracker",
+      "date": "2026-12-01"
+    },
+    {
+      "company": "Playtika",
+      "country": "IL",
+      "sector": "Gaming",
+      "jobs_cut": 375,
+      "jobs_cut_estimated": false,
+      "ai_role": "contributing",
+      "description": "Playtika reported cutting about 15% of its workforce, approximately 375 jobs, and AI was cited among other reasons.",
+      "source": "Playtika Form 8-K; AI Layoffs Tracker",
+      "date": "2026-12-02"
+    },
+    {
+      "company": "ASR Nederland",
+      "country": "NL",
+      "sector": "Insurance",
+      "jobs_cut": 1000,
+      "jobs_cut_estimated": false,
+      "ai_role": "direct",
+      "description": "ASR Nederland announced approximately 1,000 job cuts described by the tracker as explicitly AI-related.",
+      "source": "AI Layoffs Tracker",
+      "date": "2026-12-01"
     }
   ],
   "gulf_mena_automation": [],
@@ -19,58 +41,63 @@
     {
       "type": "hrdf",
       "title": "HRDF raises minimum qualifying wage for Employment Support",
-      "description": "HRDF announced a phased increase in the minimum monthly wage qualifying for Employment Support, while continuing to cover up to 50% of eligible wages subject to program terms and a monthly cap of SAR 3,000.",
+      "description": "HRDF announced a two-stage increase in the minimum monthly wage qualifying for its Employment Support product, which can cover up to 50% of an eligible Saudi employee’s wage, capped at SAR 3,000 per month.",
       "effective_date": null,
       "source": "HRDF",
       "date_announced": "2026-12-20"
-    },
-    {
-      "type": "tawteen",
-      "title": "Saudization of administrative support professions takes effect",
-      "description": "HRSD announced that Saudization requirements for administrative support professions took effect to increase Saudi participation in the labor market.",
-      "effective_date": "2026-12-14",
-      "source": "HRSD",
-      "date_announced": "2026-12-14"
-    },
-    {
-      "type": "hrdf",
-      "title": "HRDF updates Employment Support product controls",
-      "description": "HRDF announced updates to Employment Support application controls, including raising the supported minimum wage from SAR 3,200 to SAR 4,000.",
-      "effective_date": null,
-      "source": "HRDF",
-      "date_announced": "2026-12-21"
     }
   ],
   "ai_workforce_signals": [
     {
-      "headline": "Vanta announces workforce reduction",
-      "description": "Security and compliance startup Vanta reportedly reduced its headcount by more than 315 people, or 16% of its workforce. The available report does not verify that AI drove the reduction.",
+      "headline": "US employers sharply increased AI-attributed job-cut announcements in November",
+      "description": "Challenger, Gray & Christmas reported that US employers attributed 20,992 announced November job cuts to AI, compared with 1,265 in October. The figure represented about 28% of the month's 75,321 announced cuts.",
+      "relevance_to_ksa": "indirect",
+      "source": "Challenger, Gray & Christmas; HCAMag",
+      "date": "2026-12-03"
+    },
+    {
+      "headline": "Westpac plans to replace some offshore contractors with AI agents",
+      "description": "Westpac said it plans to reduce dependence on technology contractors by replacing some of its 12,000 offshore contractor roles with AI-powered agents. The report framed the move as a way to gain an advantage over rivals.",
       "relevance_to_ksa": "contextual",
-      "source": "InformationWeek",
+      "source": "Australian Financial Review",
       "date": "2026-12-15"
     },
     {
-      "headline": "Westpac plans to replace some offshore technology contractors with AI agents",
-      "description": "Westpac reportedly said it would reduce dependence on technology service providers by replacing some offshore contractors with AI-powered agents. The report describes a workforce-substitution plan but provides no confirmed number of affected jobs.",
+      "headline": "AI-linked workforce reductions continue across December",
+      "description": "A December tracker listed 46 cuts at 45 employers, including eight cases linked to AI, as of its December 20 update. Its monthly figures include events announced before the past seven days and do not establish that all listed reductions occurred during this reporting week.",
+      "relevance_to_ksa": "contextual",
+      "source": "AI Layoffs Tracker",
+      "date": "2026-12-20"
+    },
+    {
+      "headline": "Annual AI-related job-cut figures remain substantial",
+      "description": "A tracker reported 289,625 job cuts associated with AI in its cumulative index, while noting that its entries span multiple years and differ in evidence strength. The figure is not a verified count limited to 2026 or to the current week.",
+      "relevance_to_ksa": "contextual",
+      "source": "AI Layoffs Tracker",
+      "date": "2026-12-20"
+    },
+    {
+      "headline": "Procter & Gamble outlines long-term supply-chain workforce reductions alongside automation",
+      "description": "A report said Procter & Gamble plans to reduce its product-supply workforce by 20% to 30% by 2030 as it automates its supply chain. The development illustrates how automation programs can accompany multi-year workforce plans, but the available result does not provide an announcement date within this briefing window.",
       "relevance_to_ksa": "indirect",
-      "source": "Australian Financial Review, as cited by AI Layoffs Tracker",
-      "date": "2026-12-15"
+      "source": "Challenger, Gray & Christmas reporting summarized by MSN",
+      "date": "2026-12-20"
     }
   ],
   "weekly_stats": {
-    "total_global_layoffs_this_week": 315,
+    "total_global_layoffs_this_week": 0,
     "total_ai_cited_this_week": 0,
     "total_gulf_events_this_week": 0,
-    "ytd_global_tech_layoffs": 164725,
+    "ytd_global_tech_layoffs": 178450,
     "ytd_ai_cited_us": 142393,
-    "trend_vs_last_week": "stable",
-    "notable_trend": "Available reporting points to a significant Vanta workforce reduction and Westpac’s stated plan to substitute AI agents for some offshore technology contractors, but does not verify a new AI-cited layoff in the strict seven-day window.",
+    "trend_vs_last_week": "up",
+    "notable_trend": "November's US employer data show a sharp rise in AI-attributed announced cuts, while the available December examples are dated before the seven-day window and do not verify a comparable surge in this reporting week.",
     "model_reported": {
-      "total_global_layoffs_this_week": 315,
+      "total_global_layoffs_this_week": 0,
       "total_ai_cited_this_week": 0
     },
-    "events_this_week": 1,
-    "backfill_events_older_than_week": 0,
+    "events_this_week": 0,
+    "backfill_events_older_than_week": 3,
     "totals_computed_from_list": true
   }
 }
