@@ -1970,5 +1970,241 @@
         ]
       }
     }
+  },
+  {
+    "slug": "week-of-2026-12-21",
+    "kind": "pulse",
+    "date": "2026-12-21",
+    "published_at": "2026-12-21T09:10:18",
+    "keyword": "AI layoffs and Saudi workforce — week of 2026-12-21",
+    "author": "Samy Aloulou",
+    "author_title": "analyste de l'observatoire",
+    "author_url": "https://www.ksashiftobservatory.online/en",
+    "primary_lang": "en",
+    "hero_prompt": "Editorial hero image for an analytical article. SUBJECT: Saudi AI Pulse Dec 21: 0 layoffs, AI cited in 0. STYLE: editorial data-journalism illustration for a Saudi labour-market observatory, restrained dark palette (deep navy #0A0E17, slate, a single teal/green accent), abstract data motifs (subtle charts, grids, workforce silhouettes), modern and sober, NO text, NO logos, NO flags. Composition: wide 16:9, uncluttered, suitable as a website hero banner. STRICT: no text, no letters, no numbers, no logos, no watermark, no human faces in close-up. Tasteful, factual, non-sensational.",
+    "hero_image": null,
+    "og": {
+      "en": "https://www.ksashiftobservatory.online/api/og?lang=en&title=Saudi%20AI%20Pulse%20Dec%2021%3A%200%20layoffs%2C%20AI%20cited%20in%200&subtitle=0%20layoffs%20logged%20in%20the%20week%20to%2021%20December%2C%20AI%20cited%20in%200%2C%20after%20US%20employers%20a",
+      "fr": "https://www.ksashiftobservatory.online/api/og?lang=fr&title=Pulse%20IA%20saoudien%20du%2021%20d%C3%A9c.%20%3A%200%20licenciement%2C%20IA%20cit%C3%A9e%200%20fois&subtitle=0%20licenciement%20enregistr%C3%A9%20dans%20la%20semaine%20pr%C3%A9c%C3%A9dant%20le%2021%20d%C3%A9cembre%2C%20IA%20cit%C3%A9e%200%20f",
+      "ar": "https://www.ksashiftobservatory.online/api/og?lang=ar&title=%D9%86%D8%A8%D8%B6%20%D8%A7%D9%84%D8%B0%D9%83%D8%A7%D8%A1%20%D8%A7%D9%84%D8%A7%D8%B5%D8%B7%D9%86%D8%A7%D8%B9%D9%8A%20%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%2021/12%3A%200%20%D8%AA%D8%B3%D8%B1%D9%8A%D8%AD%D8%A7%D8%AA%20%D9%880%20%D9%85%D9%86%D8%B3%D9%88%D8%A8%D8%A9%20%D8%A5%D9%84%D9%8A%D9%87&subtitle=0%20%D8%AA%D8%B3%D8%B1%D9%8A%D8%AD%D8%A7%D8%AA%20%D9%85%D8%B3%D8%AC%D9%91%D9%84%D8%A9%20%D9%81%D9%8A%20%D8%A7%D9%84%D8%A3%D8%B3%D8%A8%D9%88%D8%B9%20%D8%A7%D9%84%D9%85%D9%86%D8%AA%D9%87%D9%8A%20%D9%81%D9%8A%2021%20%D8%AF%D9%8A%D8%B3%D9%85%D8%A8%D8%B1%D8%8C%20%D9%880%20%D9%85%D9%86%D9%87%D8%A7%20%D9%85%D9%86%D8%B3%D9%88%D8%A8%D8%A9%20%D8%A5%D9%84%D9%89%20%D8%A7%D9%84%D8%B0%D9%83%D8%A7%D8%A1%20%D8%A7%D9%84%D8%A7%D8%B5"
+    },
+    "langs": {
+      "en": {
+        "title": "Saudi AI Pulse Dec 21: 0 layoffs, AI cited in 0",
+        "description": "No layoffs dated in the week to Dec 21, but US firms tied 20,992 announced November cuts to AI, up from 1,265. What it means for AI-exposed Saudi sectors.",
+        "lede": "0 layoffs logged this week, AI cited in 0: SHIFT Observatory found no job cuts dated in the seven days to 21 December 2026, worldwide or in Saudi Arabia. The month before tells a different story: US employers attributed 20,992 announced job cuts to AI in November, against 1,265 in October, according to Challenger, Gray & Christmas.\n\nA quiet week, in other words, is not a quiet trend. The December cuts on our watchlist are all dated before this window and do not confirm a comparable surge in the past seven days.\n\nIn Saudi Arabia, HRDF announced on 20 December a two-stage rise in the minimum monthly wage that qualifies for its Employment Support product. The structural backdrop: 4,491,136 of 12,508,036 GOSI-registered employees, including 1,154,168 Saudis, hold jobs with significant AI exposure, a measure of exposure rather than a forecast of losses.\n\nEarlier weeks are archived in [all editions of the Pulse](/pulse).",
+        "h2_sections": [
+          {
+            "q": "Why does this week show zero AI-cited layoffs when trackers keep rising?",
+            "body": "Because no cut on our watchlist is dated inside the seven days to 21 December, while the AI Layoffs Tracker's update of 20 December lists 46 cuts at 45 employers for the month, eight of them linked to AI. Those monthly figures include announcements made before this window. The same tracker's cumulative index stands at 289,625 AI-associated cuts, a multi-year figure whose entries differ in evidence strength. Our own year-to-date counts reach 178,450 global tech layoffs and 142,393 AI-cited cuts in the US. A zero week records when cuts are dated. On its own, it says nothing about where the trend is heading."
+          },
+          {
+            "q": "How much of November's US job-cut total did employers attribute to AI?",
+            "body": "About 28% of the 75,321 job cuts US employers announced in November, according to Challenger, Gray & Christmas, in figures reported on 3 December and relayed by HCAMag. These are announced cuts, and the attribution to AI comes from the employers themselves. For the Kingdom, the signal is indirect: it shows how readily large US employers now name AI as a reason for cuts, not what Saudi firms are doing."
+          },
+          {
+            "q": "What are large employers planning beyond layoffs?",
+            "body": "Westpac plans to replace some of its 12,000 offshore contractor roles with AI-powered agents, the Australian Financial Review reported on 15 December. The bank presented the move as a way to reduce its dependence on technology contractors and gain an advantage over rivals. Procter & Gamble plans to reduce its product-supply workforce by 20% to 30% by 2030 as it automates its supply chain, according to Challenger, Gray & Christmas reporting summarised by MSN. That report gives no announcement date inside this window. Neither case is a dated layoff, so neither enters the weekly count."
+          },
+          {
+            "q": "What does HRDF's wage-threshold change mean for Saudi employers?",
+            "body": "HRDF's Employment Support product can cover up to 50% of an eligible Saudi employee's wage, capped at SAR 3,000 a month, and the announcement raises the wage a role must pay to qualify. Roles paid below the new floor would no longer qualify. HRDF's announcement, as we have it, does not state the new amounts or the dates of the two stages. This is a wage-support measure, not a response to automation, and our tracker recorded no Gulf layoff or automation event this week."
+          },
+          {
+            "q": "Which Saudi sectors carry the most AI exposure, and how Saudi are their workforces?",
+            "body": "Five of the 20 sectors we track carry the most AI exposure, and Administrative & Support Services scores 72/100 for AI risk across 1,454,646 employees, 17.6% of them Saudi, under moderate Nitaqat pressure. Financial & Insurance Activities scores 62, with 107,430 employees and the largest Saudi share of the five, 82.4%, under very high Nitaqat pressure. Wholesale & Retail Trade scores 55 and has the largest workforce of the five, 1,823,181, as well as the largest number of Saudis, about 406,569, under high pressure. Professional, Scientific & Technical scores 52 (294,579 employees, 47.1% Saudi, moderate pressure), and Information & Communication scores 45 (178,594 employees, 57.2% Saudi, high pressure). Where the Saudi share and Nitaqat pressure are both high, as in finance, any automation programme meets a workforce that is largely Saudi. Scores by occupation are on our [AI Job Risk Dashboard](/career)."
+          }
+        ],
+        "faq": [
+          {
+            "q": "Why are Spotify, Playtika and ASR Nederland left out of this week's total?",
+            "a": "Their cuts (1,000 jobs at ASR Nederland, 375 at Playtika and 400 at Spotify) are dated 1 and 2 December, before this window, and carry our labels direct, contributing and suspected respectively. In our method, direct means the company said AI caused the cuts, contributing means AI is cited among other factors, and suspected means automation is the evident driver but has not been officially stated."
+          },
+          {
+            "q": "Is there an official Saudi count of jobs lost to AI?",
+            "a": "We do not track one. What we publish is exposure: our dashboard scores 237 occupations for AI risk. To look at your own role, see the [Personal AI Risk Profile](/profile)."
+          },
+          {
+            "q": "How does Nitaqat relate to these exposure scores?",
+            "a": "Nitaqat Mutawar, set by Ministerial Decision No. 182495 of 23 May 2021, sorts firms into Red, Low Green, Medium Green, High Green and Platinum bands. Our sector data pair each AI risk score with a Nitaqat pressure level, which runs from moderate to very high across the five sectors above."
+          },
+          {
+            "q": "What is the Saudi unemployment backdrop?",
+            "a": "Saudi unemployment stood at 6.5%, and at 14.8% among young Saudis, according to GASTAT's Labour Force Survey for Q2 2026."
+          }
+        ],
+        "key_takeaway": "0 layoffs logged in the week to 21 December, AI cited in 0, after US employers attributed 20,992 announced November cuts to AI. In Saudi Arabia, 4,491,136 employees, including 1,154,168 Saudis, hold jobs with significant AI exposure: a measure of exposure, not a forecast.",
+        "sources": [
+          {
+            "label": "Challenger, Gray & Christmas: US job-cut announcements, November 2026",
+            "url": "https://www.challengergray.com"
+          },
+          {
+            "label": "HCAMag: coverage of AI-attributed US job cuts",
+            "url": "https://www.hcamag.com"
+          },
+          {
+            "label": "Australian Financial Review: Westpac contractor plan (15 December 2026)",
+            "url": "https://www.afr.com"
+          },
+          {
+            "label": "HRDF: Employment Support minimum qualifying wage (20 December 2026)",
+            "url": "https://www.hrdf.org.sa"
+          },
+          {
+            "label": "GASTAT: Labour Force Survey Q2 2026",
+            "url": "https://www.stats.gov.sa"
+          },
+          {
+            "label": "SHIFT Observatory: Weekly AI Layoffs Pulse archive",
+            "url": "/pulse"
+          }
+        ]
+      },
+      "fr": {
+        "title": "Pulse IA saoudien du 21 déc. : 0 licenciement, IA citée 0 fois",
+        "description": "Aucun licenciement daté cette semaine, mais les firmes américaines ont imputé à l'IA 20,992 suppressions de novembre, contre 1,265. Enjeux saoudiens.",
+        "lede": "0 licenciement enregistré cette semaine, IA citée 0 fois : SHIFT Observatory n'a relevé aucune suppression d'emplois datée des sept jours précédant le 21 décembre 2026, ni dans le monde ni en Arabie saoudite. Le mois précédent raconte une autre histoire : en novembre, les employeurs américains ont attribué à l'IA 20,992 suppressions d'emplois annoncées, contre 1,265 en octobre, selon Challenger, Gray & Christmas.\n\nAutrement dit, une semaine calme ne fait pas une tendance calme. Les suppressions de décembre de notre liste sont toutes datées d'avant cette période et ne confirment pas de hausse comparable sur les sept derniers jours.\n\nEn Arabie saoudite, le HRDF a annoncé le 20 décembre une hausse en deux temps du salaire mensuel minimum ouvrant droit à son produit Employment Support. Toile de fond structurelle : 4,491,136 des 12,508,036 salariés inscrits à la GOSI, dont 1,154,168 Saoudiens, occupent des emplois fortement exposés à l'IA, une mesure d'exposition et non une prévision de pertes.\n\nLes semaines précédentes sont archivées dans [toutes les éditions du Pulse](/pulse).",
+        "h2_sections": [
+          {
+            "q": "Pourquoi cette semaine affiche-t-elle zéro licenciement lié à l'IA alors que les compteurs continuent de grimper ?",
+            "body": "Parce qu'aucune suppression de notre liste n'est datée des sept jours précédant le 21 décembre, alors que la mise à jour du 20 décembre de l'AI Layoffs Tracker recense 46 suppressions chez 45 employeurs sur le mois, dont huit liées à l'IA. Ces chiffres mensuels incluent des annonces faites avant cette période. L'indice cumulé du même tracker atteint 289,625 suppressions associées à l'IA, un total pluriannuel dont les entrées reposent sur des preuves de solidité inégale. Nos propres décomptes depuis le début de l'année atteignent 178,450 licenciements dans la tech au niveau mondial et 142,393 suppressions attribuées à l'IA aux États-Unis. Une semaine à zéro indique seulement quand les suppressions sont datées. À elle seule, elle ne dit rien de la direction de la tendance."
+          },
+          {
+            "q": "Quelle part des suppressions d'emplois annoncées en novembre aux États-Unis les employeurs ont-ils attribuée à l'IA ?",
+            "body": "Environ 28% des 75,321 suppressions d'emplois annoncées par les employeurs américains en novembre, selon Challenger, Gray & Christmas, dans des chiffres publiés le 3 décembre et relayés par HCAMag. Il s'agit de suppressions annoncées, et l'attribution à l'IA vient des employeurs eux-mêmes. Pour le Royaume, le signal est indirect : il montre avec quelle facilité les grands employeurs américains citent désormais l'IA pour justifier des suppressions, pas ce que font les entreprises saoudiennes."
+          },
+          {
+            "q": "Que prévoient les grands employeurs au-delà des licenciements ?",
+            "body": "Westpac prévoit de remplacer une partie de ses 12,000 postes de prestataires offshore par des agents fondés sur l'IA, a rapporté l'Australian Financial Review le 15 décembre. La banque présente cette décision comme un moyen de réduire sa dépendance aux prestataires informatiques et de prendre l'avantage sur ses concurrents. Procter & Gamble prévoit de réduire de 20% à 30% ses effectifs dédiés à l'approvisionnement produits d'ici 2030 en automatisant sa chaîne logistique, selon des données de Challenger, Gray & Christmas résumées par MSN. Ce rapport ne donne aucune date d'annonce comprise dans cette période. Aucun des deux cas n'est un licenciement daté : ni l'un ni l'autre n'entre dans le décompte hebdomadaire."
+          },
+          {
+            "q": "Que change la modification du seuil salarial du HRDF pour les employeurs saoudiens ?",
+            "body": "Le produit Employment Support du HRDF peut couvrir jusqu'à 50% du salaire d'un employé saoudien éligible, dans la limite de SAR 3,000 par mois, et l'annonce relève le salaire qu'un poste doit verser pour y ouvrir droit. Les postes rémunérés sous le nouveau plancher n'y seraient plus éligibles. L'annonce du HRDF, telle que nous la connaissons, ne précise ni les nouveaux montants ni les dates des deux étapes. Il s'agit d'une mesure de soutien salarial, pas d'une réponse à l'automatisation, et notre tracker n'a enregistré aucun licenciement ni événement d'automatisation dans le Golfe cette semaine."
+          },
+          {
+            "q": "Quels secteurs saoudiens sont les plus exposés à l'IA, et quelle est la part de Saoudiens dans leurs effectifs ?",
+            "body": "Cinq des 20 secteurs que nous suivons concentrent la plus forte exposition à l'IA. Les Activités administratives et de soutien obtiennent un score de risque IA de 72/100 pour 1,454,646 salariés, dont 17.6% de Saoudiens, sous une pression Nitaqat modérée. Les Activités financières et d'assurance obtiennent 62, avec 107,430 salariés et la plus forte part de Saoudiens des cinq, 82.4%, sous une pression Nitaqat très élevée. Le Commerce de gros et de détail obtient 55 et compte les effectifs les plus importants des cinq, 1,823,181, ainsi que le plus grand nombre de Saoudiens, environ 406,569, sous une pression élevée. Les Activités spécialisées, scientifiques et techniques obtiennent 52 (294,579 salariés, 47.1% de Saoudiens, pression modérée), et l'Information et communication 45 (178,594 salariés, 57.2% de Saoudiens, pression élevée). Là où la part de Saoudiens et la pression Nitaqat sont toutes deux élevées, comme dans la finance, tout programme d'automatisation touche une main-d'œuvre majoritairement saoudienne. Les scores par métier figurent sur notre [AI Job Risk Dashboard](/career)."
+          }
+        ],
+        "faq": [
+          {
+            "q": "Pourquoi Spotify, Playtika et ASR Nederland sont-ils exclus du total de cette semaine ?",
+            "a": "Leurs suppressions (1,000 postes chez ASR Nederland, 375 chez Playtika et 400 chez Spotify) sont datées des 1er et 2 décembre, avant cette période, et portent respectivement nos étiquettes direct, contributif et suspecté. Dans notre méthode, direct signifie que l'entreprise a déclaré que l'IA a causé les suppressions, contributif que l'IA est citée parmi d'autres facteurs, et suspecté que l'automatisation en est manifestement le moteur sans que cela ait été officiellement déclaré."
+          },
+          {
+            "q": "Existe-t-il un décompte officiel saoudien des emplois perdus à cause de l'IA ?",
+            "a": "Nous n'en suivons aucun. Ce que nous publions, c'est l'exposition : notre tableau de bord attribue un score de risque IA à 237 métiers. Pour examiner votre propre poste, consultez le [Personal AI Risk Profile](/profile)."
+          },
+          {
+            "q": "Quel lien entre Nitaqat et ces scores d'exposition ?",
+            "a": "Le Nitaqat Mutawar, instauré par la décision ministérielle n° 182495 du 23 mai 2021, classe les entreprises en bandes Rouge, Vert bas, Vert moyen, Vert haut et Platine. Nos données sectorielles associent chaque score de risque IA à un niveau de pression Nitaqat, qui va de modéré à très élevé dans les cinq secteurs ci-dessus."
+          },
+          {
+            "q": "Quel est le contexte du chômage en Arabie saoudite ?",
+            "a": "Le chômage des Saoudiens s'établissait à 6.5%, et à 14.8% chez les jeunes Saoudiens, selon l'enquête sur la population active de la GASTAT pour le T2 2026."
+          }
+        ],
+        "key_takeaway": "0 licenciement enregistré dans la semaine précédant le 21 décembre, IA citée 0 fois, après que les employeurs américains ont attribué à l'IA 20,992 suppressions annoncées en novembre. En Arabie saoudite, 4,491,136 salariés, dont 1,154,168 Saoudiens, occupent des emplois fortement exposés à l'IA : une mesure d'exposition, pas une prévision.",
+        "sources": [
+          {
+            "label": "Challenger, Gray & Christmas : annonces de suppressions d'emplois aux États-Unis, novembre 2026",
+            "url": "https://www.challengergray.com"
+          },
+          {
+            "label": "HCAMag : couverture des suppressions d'emplois attribuées à l'IA aux États-Unis",
+            "url": "https://www.hcamag.com"
+          },
+          {
+            "label": "Australian Financial Review : projet de Westpac sur ses prestataires (15 décembre 2026)",
+            "url": "https://www.afr.com"
+          },
+          {
+            "label": "HRDF : salaire minimum ouvrant droit à Employment Support (20 décembre 2026)",
+            "url": "https://www.hrdf.org.sa"
+          },
+          {
+            "label": "GASTAT : enquête sur la population active, T2 2026",
+            "url": "https://www.stats.gov.sa"
+          },
+          {
+            "label": "SHIFT Observatory : archives du Weekly AI Layoffs Pulse",
+            "url": "/pulse"
+          }
+        ]
+      },
+      "ar": {
+        "title": "نبض الذكاء الاصطناعي السعودي 21/12: 0 تسريحات و0 منسوبة إليه",
+        "description": "لا تسريحات مؤرخة في الأسبوع حتى 21 ديسمبر، لكن شركات أمريكية نسبت 20,992 وظيفة ملغاة في نوفمبر إلى الذكاء الاصطناعي مقابل 1,265. ماذا يعني ذلك للسعودية؟",
+        "lede": "0 تسريحات مسجّلة هذا الأسبوع، و0 منها منسوبة إلى الذكاء الاصطناعي: لم يرصد مرصد SHIFT أي خفض للوظائف مؤرَّخ في الأيام السبعة المنتهية في 21 ديسمبر 2026، لا في العالم ولا في المملكة العربية السعودية. لكن الشهر السابق يروي قصة مختلفة: فقد نسب أصحاب العمل في الولايات المتحدة 20,992 وظيفة أُعلن عن إلغائها في نوفمبر إلى الذكاء الاصطناعي، مقابل 1,265 في أكتوبر، وفقًا لشركة Challenger, Gray & Christmas.\n\nبعبارة أخرى، الأسبوع الهادئ لا يعني اتجاهًا هادئًا. فجميع تخفيضات ديسمبر المدرجة في قائمة متابعتنا مؤرَّخة قبل هذه الفترة، ولا تؤكد ارتفاعًا مماثلًا خلال الأيام السبعة الماضية.\n\nوفي المملكة العربية السعودية، أعلن صندوق تنمية الموارد البشرية (هدف) في 20 ديسمبر عن رفع الحد الأدنى للأجر الشهري المؤهِّل لمنتج دعم التوظيف على مرحلتين. أما الخلفية الهيكلية، فهي أن 4,491,136 من أصل 12,508,036 موظفًا مسجلين في المؤسسة العامة للتأمينات الاجتماعية، بينهم 1,154,168 سعوديًا، يشغلون وظائف ذات تعرّض كبير للذكاء الاصطناعي، وهو مقياس للتعرّض وليس توقعًا لخسائر في الوظائف.\n\nالأسابيع السابقة مؤرشفة في [جميع إصدارات النبض](/pulse).",
+        "h2_sections": [
+          {
+            "q": "لماذا لا يُظهر هذا الأسبوع أي تسريحات منسوبة إلى الذكاء الاصطناعي بينما تواصل أدوات الرصد ارتفاعها؟",
+            "body": "لأن أي خفض في قائمة متابعتنا لا يقع تاريخه ضمن الأيام السبعة المنتهية في 21 ديسمبر، في حين يسجّل تحديث AI Layoffs Tracker الصادر في 20 ديسمبر 46 عملية خفض لدى 45 جهة توظيف خلال الشهر، ثمانٍ منها مرتبطة بالذكاء الاصطناعي. وتشمل هذه الأرقام الشهرية إعلانات صدرت قبل هذه الفترة. ويبلغ المؤشر التراكمي للأداة نفسها 289,625 وظيفة ملغاة مرتبطة بالذكاء الاصطناعي، وهو رقم يمتد على عدة سنوات وتتفاوت مدخلاته في قوة الأدلة. أما أرقامنا منذ بداية العام فتبلغ 178,450 تسريحًا في قطاع التكنولوجيا عالميًا و142,393 وظيفة ملغاة منسوبة إلى الذكاء الاصطناعي في الولايات المتحدة. الأسبوع الصفري يسجّل توقيت تأريخ عمليات الخفض، ولا يقول وحده شيئًا عن اتجاه المسار."
+          },
+          {
+            "q": "ما نسبة إجمالي الوظائف الملغاة في الولايات المتحدة في نوفمبر التي نسبها أصحاب العمل إلى الذكاء الاصطناعي؟",
+            "body": "نحو 28% من 75,321 وظيفة أعلن أصحاب العمل الأمريكيون عن إلغائها في نوفمبر، وفقًا لشركة Challenger, Gray & Christmas، في أرقام نُشرت في 3 ديسمبر ونقلها موقع HCAMag. هذه تخفيضات معلنة، والنسبة إلى الذكاء الاصطناعي صادرة عن أصحاب العمل أنفسهم. أما بالنسبة إلى المملكة، فالإشارة غير مباشرة: فهي تُظهر مدى سهولة تسمية كبار أصحاب العمل الأمريكيين للذكاء الاصطناعي سببًا للتخفيضات، لا ما تفعله الشركات السعودية."
+          },
+          {
+            "q": "ما الذي يخطط له كبار أصحاب العمل بعيدًا عن التسريحات؟",
+            "body": "يعتزم بنك Westpac استبدال جزء من أدوار المتعاقدين الخارجيين البالغ عددها 12,000 بوكلاء يعملون بالذكاء الاصطناعي، بحسب ما أوردته صحيفة Australian Financial Review في 15 ديسمبر. وقدّم البنك هذه الخطوة على أنها وسيلة لتقليل اعتماده على متعاقدي التكنولوجيا وكسب أفضلية على منافسيه. كما تعتزم Procter & Gamble خفض القوى العاملة في سلسلة إمداد المنتجات بنسبة 20% إلى 30% بحلول 2030 مع أتمتة سلسلة الإمداد، وفقًا لتقارير Challenger, Gray & Christmas التي لخّصها موقع MSN. ولا يذكر ذلك التقرير تاريخ إعلان يقع ضمن هذه الفترة. ولا تمثّل أي من الحالتين تسريحًا مؤرَّخًا، لذا لا تدخل أي منهما في العدّ الأسبوعي."
+          },
+          {
+            "q": "ماذا يعني تغيير حد الأجر لدى صندوق هدف بالنسبة لأصحاب العمل في السعودية؟",
+            "body": "يمكن لمنتج دعم التوظيف لدى صندوق هدف أن يغطي حتى 50% من أجر الموظف السعودي المؤهَّل، بحد أقصى 3,000 ريال شهريًا، ويرفع الإعلان الأجر الذي يجب أن تدفعه الوظيفة كي تتأهل. ولن تعود الوظائف المدفوعة بأقل من الحد الأدنى الجديد مؤهَّلة. ولا يحدد إعلان الصندوق، بالصيغة المتوفرة لدينا، المبالغ الجديدة ولا تواريخ المرحلتين. هذا إجراء لدعم الأجور، وليس استجابة للأتمتة، ولم تسجّل أداة الرصد لدينا أي تسريح أو حدث أتمتة في الخليج هذا الأسبوع."
+          },
+          {
+            "q": "ما القطاعات السعودية الأكثر تعرضًا للذكاء الاصطناعي، وما نسبة السعوديين في قواها العاملة؟",
+            "body": "خمسة من القطاعات العشرين التي نتابعها هي الأكثر تعرضًا للذكاء الاصطناعي، ويسجّل قطاع الخدمات الإدارية وخدمات الدعم 72/100 في مخاطر الذكاء الاصطناعي عبر 1,454,646 موظفًا، 17.6% منهم سعوديون، تحت ضغط نطاقات معتدل. ويسجّل قطاع الأنشطة المالية وأنشطة التأمين 62، مع 107,430 موظفًا وأكبر نسبة سعوديين بين القطاعات الخمسة، 82.4%، تحت ضغط نطاقات مرتفع جدًا. ويسجّل قطاع تجارة الجملة والتجزئة 55، ويضم أكبر قوى عاملة بين الخمسة، 1,823,181، وأكبر عدد من السعوديين، نحو 406,569، تحت ضغط مرتفع. ويسجّل قطاع الأنشطة المهنية والعلمية والتقنية 52 (294,579 موظفًا، 47.1% سعوديون، ضغط معتدل)، وقطاع المعلومات والاتصالات 45 (178,594 موظفًا، 57.2% سعوديون، ضغط مرتفع). وحيث تكون نسبة السعوديين وضغط نطاقات مرتفعين معًا، كما في القطاع المالي، فإن أي برنامج أتمتة يواجه قوى عاملة سعودية في معظمها. الدرجات حسب المهنة متاحة في [لوحة مخاطر الذكاء الاصطناعي على الوظائف](/career)."
+          }
+        ],
+        "faq": [
+          {
+            "q": "لماذا استُبعدت Spotify وPlaytika وASR Nederland من إجمالي هذا الأسبوع؟",
+            "a": "لأن تخفيضاتها (1,000 وظيفة في ASR Nederland، و375 في Playtika، و400 في Spotify) مؤرَّخة في 1 و2 ديسمبر، أي قبل هذه الفترة، وتحمل على التوالي تصنيفاتنا: مباشر، ومساهم، ومشتبه به. ووفق منهجيتنا، يعني «مباشر» أن الشركة صرّحت بأن الذكاء الاصطناعي سبب التخفيضات، و«مساهم» أن الذكاء الاصطناعي ذُكر بين عوامل أخرى، و«مشتبه به» أن الأتمتة هي المحرك الواضح لكن ذلك لم يُعلَن رسميًا."
+          },
+          {
+            "q": "هل يوجد إحصاء سعودي رسمي للوظائف المفقودة بسبب الذكاء الاصطناعي؟",
+            "a": "لا نتابع إحصاءً من هذا النوع. ما ننشره هو التعرّض: تقيّم لوحتنا 237 مهنة من حيث مخاطر الذكاء الاصطناعي. للاطلاع على وظيفتك، راجع [ملف مخاطر الذكاء الاصطناعي الشخصي](/profile)."
+          },
+          {
+            "q": "ما علاقة نطاقات بدرجات التعرّض هذه؟",
+            "a": "يصنّف برنامج نطاقات المطوّر، الصادر بالقرار الوزاري رقم 182495 بتاريخ 23 مايو 2021، المنشآت ضمن نطاقات: الأحمر، والأخضر المنخفض، والأخضر المتوسط، والأخضر المرتفع، والبلاتيني. وتقرن بياناتنا القطاعية كل درجة لمخاطر الذكاء الاصطناعي بمستوى ضغط نطاقات، يتراوح بين معتدل ومرتفع جدًا في القطاعات الخمسة المذكورة أعلاه."
+          },
+          {
+            "q": "ما خلفية البطالة في السعودية؟",
+            "a": "بلغ معدل البطالة في السعودية 6.5%، و14.8% بين الشباب السعوديين، وفقًا لمسح القوى العاملة الصادر عن الهيئة العامة للإحصاء للربع الثاني من 2026."
+          }
+        ],
+        "key_takeaway": "0 تسريحات مسجّلة في الأسبوع المنتهي في 21 ديسمبر، و0 منها منسوبة إلى الذكاء الاصطناعي، بعد أن نسب أصحاب العمل الأمريكيون 20,992 وظيفة أُعلن عن إلغائها في نوفمبر إلى الذكاء الاصطناعي. وفي السعودية، يشغل 4,491,136 موظفًا، بينهم 1,154,168 سعوديًا، وظائف ذات تعرّض كبير للذكاء الاصطناعي: وهو مقياس للتعرّض، لا توقّع.",
+        "sources": [
+          {
+            "label": "Challenger, Gray & Christmas: إعلانات خفض الوظائف في الولايات المتحدة، نوفمبر 2026",
+            "url": "https://www.challengergray.com"
+          },
+          {
+            "label": "HCAMag: تغطية الوظائف الملغاة المنسوبة إلى الذكاء الاصطناعي في الولايات المتحدة",
+            "url": "https://www.hcamag.com"
+          },
+          {
+            "label": "Australian Financial Review: خطة Westpac بشأن المتعاقدين (15 ديسمبر 2026)",
+            "url": "https://www.afr.com"
+          },
+          {
+            "label": "صندوق تنمية الموارد البشرية (هدف): الحد الأدنى للأجر المؤهِّل لدعم التوظيف (20 ديسمبر 2026)",
+            "url": "https://www.hrdf.org.sa"
+          },
+          {
+            "label": "الهيئة العامة للإحصاء: مسح القوى العاملة للربع الثاني 2026",
+            "url": "https://www.stats.gov.sa"
+          },
+          {
+            "label": "مرصد SHIFT: أرشيف النبض الأسبوعي لتسريحات الذكاء الاصطناعي",
+            "url": "/pulse"
+          }
+        ]
+      }
+    }
   }
 ]
