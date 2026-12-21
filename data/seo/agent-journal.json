@@ -559,5 +559,41 @@
     "why": "Cycle jeudi. Donnees GSC identiques a celles du 14/12 (voir entree mesure-jugement ci-dessus) : mots-cles actifs hors observing/achieves et leurs impressions exactes sur 28j, inchangees -- cost of living in saudi arabia (238, requete bruit deja identifiee, 0 clic depuis des mois), imam salary in saudi arabia (30) + saudi imam salary (14) sur /en/job/imam-religious-leader, cost of moving to saudi arabia (14), medical coder salary in saudi arabia (14), aircraft mechanic salary in saudi arabia (5), hotel management salary in saudi arabia (3), hospital administration salary (3) -- investment banker / petroleum engineering / mlt / ai-ml-engineer / cloud engineer absentes ou a 0. Regle du 15/11/2026 : seuil de 100 impressions/28j hors rafale sur la requete exacte. 10e cycle consecutif (16/11 au 14/12 inclus) sans aucun candidat atteignant ce seuil.",
     "done": "Aucune action de mot-cle ce cycle (aucune donnee nouvelle pour en justifier une, et regle 'ne jamais forcer la creation d'une cible d'amelioration'). Verification elargie du catalogue site-manager : aucun nouveau commit de contenu (Hermes, article) depuis le 14/12 -- Hermes publie le mercredi mais la publication automatique attend toujours l'accord de Samy, rien a relier. llms.txt deja a jour (mis a jour par l'automatisation Pulse du 14/12). Watchwords.json inchange, rien a y ajouter (imam salary deja enregistre le 14/12). Aucune preuve chiffree nouvelle pour une action catalogue ce cycle : je m'arrete ici. Rapport hebdomadaire du jour redige dans data/seo/reports/2026-12-17.md, avec mention de l'anomalie de donnees.",
     "reviewAfter": "2026-12-21"
+  },
+  {
+    "date": "2026-12-21",
+    "lever": "mesure-jugement",
+    "pages": [
+      "/en/job/cloud-engineer",
+      "/en/job/hotel-manager",
+      "/en/job/medical-laboratory-technician",
+      "/en/job/machine-learning-engineer",
+      "/en/career",
+      "/fr/career",
+      "/ar/career",
+      "/fr/relocate"
+    ],
+    "why": "Cycle lundi. gsc-snapshot.json date du jour (21/12), fenetre 21/11-18/12 vs 24/10-20/11. current.rafales est vide ce cycle (pas de bruit robot a exclure). improvement-log.json : 4 entrees observing ont nextReviewDate=2026-12-21 (cloud-engineer, hotel-manager, mlt, ai-ml-engineer). Verification crawl (gsc-snapshot.json.crawl) : cloud-engineer lastCrawl 2026-10-21 (action du 22/10, pas recrawlee depuis) ; hotel-manager lastCrawl 2026-10-23 (action du 29/10, pas recrawlee) ; medical-laboratory-technician lastCrawl 2026-10-30 (action du 09/11, pas recrawlee) ; machine-learning-engineer lastCrawl 2026-10-25 (action du 05/11, pas recrawlee). Aucune des 4 n a ete recrawlee depuis sa derniere action : aucun verdict, conformement a la regle (juger apres recrawl seulement). nextReviewDate repoussee de 7 jours (2026-12-28) pour les 4, statut observing inchange. Egalement verifie /en/career (toujours \"URL is unknown to Google\", jamais crawlee depuis l action du 19/11), /fr/career (crawl 2026-07-10, avant l action du 19/11) et /ar/career (crawl 2026-07-19, avant l action du 19/11) : pas de verdict possible non plus. /fr/relocate (action francais du 16/11) : crawl 2026-11-01, avant l action, pas de verdict. /cost of living in saudi arabia (observing, nextReviewDate 2026-12-24) : pas encore du, laisse tel quel.",
+    "done": "Aucun changement, cycle de mesure et de jugement uniquement.",
+    "reviewAfter": "2026-12-28"
+  },
+  {
+    "date": "2026-12-21",
+    "lever": "seo-rank-watch",
+    "pages": [],
+    "why": "Apres les jugements ci-dessus (aucun verdict possible), recherche d un nouveau candidat rank-watch parmi watchwords.json hors observing/achieved (investment-banker, petroleum-engineer, hospital-administrator, aircraft-mechanic, relocate cost-of-living-riyadh-rent) : aucun n atteint le seuil de 100 impressions/28j hors rafale exige depuis le 15/11 (gsc-snapshot.json current.queries : aircraft mechanic salary in saudi arabia 8 impr., investment banker / petroleum engineering / hospital administration / cost of living riyadh rent introuvables dans current.queries ce cycle). La seule requete au-dessus du seuil, \"cost of living in saudi arabia\" (344 impr.), est deja en observing (nextReviewDate 2026-12-24), donc exclue. Aucune nouvelle cible valable : regle \"ne jamais forcer\" appliquee, aucune amelioration de mot-cle ce cycle.",
+    "done": "Aucune action de mot-cle ce cycle.",
+    "reviewAfter": null
+  },
+  {
+    "date": "2026-12-21",
+    "lever": "decouverte-indexation",
+    "pages": [
+      "/en/insights/will-ai-replace-registered-nurses-in-saudi-arabia",
+      "/en/insights/will-ai-replace-accountants-in-saudi-arabia"
+    ],
+    "why": "index-coverage.jsonl liste depuis plusieurs semaines (12/11 a 10/12) les memes pages fr/ar \"will-ai-replace-translators\", \"will-ai-replace-registered-nurses\", \"will-ai-replace-accountants\", \"will-ai-replace-graphic-designers\" comme notIndexed, jamais les versions en. Lecture de src/components/shared/SiteExplore.tsx (footer crawlable sur chaque page, cree le 26/09 pour eviter les pages orphelines) : la liste \"Analyses & reports\" fusionnait getAllInsights() et getAllPulse() (9 + 8 articles = 17), triait par date et gardait seulement les 12 plus recents. Le moteur Hermes publie une edition Pulse chaque semaine : chaque nouvelle edition pousse un article hors de la fenetre de 12. Verifie avec src/data/insights.json + pulse-articles.json : will-ai-replace-registered-nurses-in-saudi-arabia (01/07) et will-ai-replace-accountants-in-saudi-arabia (23/06) sont a l index 14 et 15 sur 17 (au-dela de la fenetre de 12) -- zero lien interne vers elles depuis des semaines, ce qui correspond exactement a leur statut \"Crawled - currently not indexed\" persistant en fr/ar (en les versions en avaient deja ete indexees avant de sortir de la fenetre). will-ai-replace-translators (idx 10) et will-ai-replace-graphic-designers (idx 11) sont juste a la limite et y entrent/sortent a chaque nouvelle edition Pulse -- cause plausible de leur statut notIndexed intermittent. Cause verifiee dans le code, pas supposee : /pulse a deja sa propre archive permanente (src/app/[lang]/pulse/page.tsx, getAllPulse() sans limite), donc les editions Pulse n ont pas besoin de ce footer partage pour rester decouvrables ; seuls les 9 articles insights en dependaient entierement.",
+    "done": "src/components/shared/SiteExplore.tsx : la liste \"Analyses & reports\" du footer (rendu sur chaque page du site, en/fr/ar) ne prend plus que getAllInsights() (9 articles), sans fusion avec getAllPulse() ni limite a 12 -- les editions Pulse restent decouvrables via le lien \"Pulse archive\" deja present dans la colonne Explore. Verifie dans .next/server/app/{en,fr}/career.html : les 9 liens /insights/* sont presents dans les deux langues (dont will-ai-replace-registered-nurses-in-saudi-arabia et will-ai-replace-accountants-in-saudi-arabia, absents du footer depuis des semaines), aucun lien /pulse/* dans cette liste. git status confirme qu un seul fichier a change. npx tsc --noEmit et npm run build passent sans erreur. Pages temoins non concernees par ce composant specifiquement (le footer est partage par toutes les pages, donc pas de temoin possible ici ; seul le contenu de la liste change, pas le reste des pages).",
+    "reviewAfter": "2027-01-18"
   }
 ]

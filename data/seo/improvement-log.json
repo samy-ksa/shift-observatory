@@ -27,7 +27,10 @@
         "reviewPostponed": "29/10 : pas encore recrawlée depuis l'action du 22/10 (dernier crawl GSC : 2026-10-21, gsc-snapshot.json, antérieur à l'action). Ne pas juger. nextReviewDate repoussée au 2026-11-05. 05/11 : toujours pas recrawlée (dernier crawl GSC : 2026-10-21, inchangé). Ne pas juger. nextReviewDate repoussée au 2026-11-12. 16/11 : toujours pas recrawlée (dernier crawl GSC : 2026-10-21, inchangé depuis 3 mesures). Ne pas juger. nextReviewDate repoussée au 2026-11-23. Note : le cycle du 12/11 avait indiqué un report à 2026-11-19 dans le journal mais ce champ n'avait pas été mis à jour ici -- corrigé ce cycle. 23/11 : toujours pas recrawlée depuis l'action du 22/10 (dernier crawl GSC : 2026-10-21, gsc-snapshot.json du 23/11, inchangé). Ne pas juger. nextReviewDate repoussée au 2026-11-30. 30/11 : toujours pas recrawlée depuis l'action du 22/10 (dernier crawl GSC : 2026-10-21, gsc-snapshot.json du 30/11, inchangé). Ne pas juger. nextReviewDate repoussée au 2026-12-07. 07/12 : toujours pas recrawlée depuis l'action du 22/10 (dernier crawl GSC : 2026-10-21, gsc-snapshot.json du 07/12, inchangé). Ne pas juger. nextReviewDate repoussée au 2026-12-14. 14/12 : toujours pas recrawlée depuis l'action du 22/10 (dernier crawl GSC : 2026-10-21, gsc-snapshot.json du 14/12, inchangé depuis 8 mesures -- 8 semaines sans recrawl, cohérent avec le constat budget de crawl déjà noté le 07/12). Ne pas juger. nextReviewDate repoussée au 2026-12-21."
       }
     ],
-    "nextReviewDate": "2026-12-21"
+    "nextReviewDate": "2026-12-28",
+    "notes": [
+      "2026-12-21: pas encore recrawlee depuis la derniere action (gsc-snapshot.json crawl), jugement reporte au 2026-12-28"
+    ]
   },
   {
     "keyword": "investment banker salary in saudi arabia",
@@ -106,7 +109,7 @@
     "keyword": "hotel management salary in saudi arabia",
     "targetPath": "/en/job/hotel-manager",
     "status": "observing",
-    "nextReviewDate": "2026-12-21",
+    "nextReviewDate": "2026-12-28",
     "actions": [
       {
         "date": "2026-09-28",
@@ -129,6 +132,9 @@
         "done": "src/app/[lang]/job/[slug]/page.tsx : ajout de 'hotel-manager' au Set SALARY_FIRST_LEDE_COHORT (même mécanisme que investment-banker et petroleum-engineer). Le lede EN passe de 'Will AI replace Hotel Manager in Saudi Arabia? ...' à 'Hotel Manager in Saudi Arabia earn between SAR 8,000 and SAR 25,000 per month, with a median of SAR 14,000 ...' suivi du risque IA. Mêmes données (aucune invention), FR/AR non touchés (SALARY_FIRST_LEDE_COHORT lu uniquement dans buildEnglish). Vérifié dans le HTML généré : .next/server/app/en/job/hotel-manager.html → nouveau lede salaire en tête ; témoins .next/server/app/en/job/investment-banker.html (déjà salaryFirst, inchangé) et .next/server/app/en/job/dentists.html (jamais touché) → lede inchangé ; .next/server/app/fr/job/hotel-manager.html → lede FR inchangé. tsc --noEmit et npm run build passent sans erreur.",
         "reviewPostponed": "05/11 : pas encore recrawlée depuis l'action du 29/10 (dernier crawl GSC : 2026-10-23, gsc-snapshot.json, antérieur à l'action). Ne pas juger. nextReviewDate repoussée au 2026-11-12. 16/11 : toujours pas recrawlée (dernier crawl GSC : 2026-10-23, inchangé). Ne pas juger. nextReviewDate repoussée au 2026-11-23. 23/11 : toujours pas recrawlée depuis l'action du 29/10 (dernier crawl GSC : 2026-10-23, gsc-snapshot.json du 23/11, inchangé). Ne pas juger. nextReviewDate repoussée au 2026-11-30. 30/11 : toujours pas recrawlée depuis l'action du 29/10 (dernier crawl GSC : 2026-10-23, gsc-snapshot.json du 30/11, inchangé). Ne pas juger. nextReviewDate repoussée au 2026-12-07. 07/12 : toujours pas recrawlée depuis l'action du 29/10 (dernier crawl GSC : 2026-10-23, gsc-snapshot.json du 07/12, inchangé). Ne pas juger. nextReviewDate repoussée au 2026-12-14. 14/12 : toujours pas recrawlée depuis l'action du 29/10 (dernier crawl GSC : 2026-10-23, gsc-snapshot.json du 14/12, inchangé depuis 8 mesures). Ne pas juger. nextReviewDate repoussée au 2026-12-21."
       }
+    ],
+    "notes": [
+      "2026-12-21: pas encore recrawlee depuis la derniere action (gsc-snapshot.json crawl), jugement reporte au 2026-12-28"
     ]
   },
   {
@@ -165,7 +171,10 @@
         "reviewPostponed": "16/11 : pas encore recrawlée depuis l'action du 09/11 (dernier crawl GSC : 2026-10-30, gsc-snapshot.json, antérieur à l'action). Ne pas juger. nextReviewDate repoussée au 2026-11-23. 23/11 : toujours pas recrawlée depuis l'action du 09/11 (dernier crawl GSC : 2026-10-30, gsc-snapshot.json du 23/11, inchangé). Ne pas juger. nextReviewDate repoussée au 2026-11-30. 30/11 : toujours pas recrawlée depuis l'action du 09/11 (dernier crawl GSC : 2026-10-30, gsc-snapshot.json du 30/11, inchangé). Ne pas juger. nextReviewDate repoussée au 2026-12-07. 07/12 : toujours pas recrawlée depuis l'action du 09/11 (dernier crawl GSC : 2026-10-30, gsc-snapshot.json du 07/12, inchangé). Ne pas juger. nextReviewDate repoussée au 2026-12-14. 14/12 : toujours pas recrawlée depuis l'action du 09/11 (dernier crawl GSC : 2026-10-30, gsc-snapshot.json du 14/12, inchangé depuis 6 mesures). Ne pas juger. nextReviewDate repoussée au 2026-12-21."
       }
     ],
-    "nextReviewDate": "2026-12-21"
+    "nextReviewDate": "2026-12-28",
+    "notes": [
+      "2026-12-21: pas encore recrawlee depuis la derniere action (gsc-snapshot.json crawl), jugement reporte au 2026-12-28"
+    ]
   },
   {
     "keyword": "saudi arabia cost of living riyadh rent 2026",
@@ -213,7 +222,7 @@
     "keyword": "ai ml engineer salary in saudi arabia",
     "targetPath": "/en/job/machine-learning-engineer",
     "status": "observing",
-    "nextReviewDate": "2026-12-21",
+    "nextReviewDate": "2026-12-28",
     "actions": [
       {
         "date": "2026-11-05",
@@ -223,6 +232,9 @@
         "review": null,
         "reviewPostponed": "16/11 : pas encore recrawlée depuis l'action du 05/11 (dernier crawl GSC : 2026-10-25, gsc-snapshot.json, antérieur à l'action). Ne pas juger. nextReviewDate repoussée au 2026-11-23. 23/11 : toujours pas recrawlée depuis l'action du 05/11 (dernier crawl GSC : 2026-10-25, gsc-snapshot.json du 23/11, inchangé). Ne pas juger. nextReviewDate repoussée au 2026-11-30. 30/11 : toujours pas recrawlée depuis l'action du 05/11 (dernier crawl GSC : 2026-10-25, gsc-snapshot.json du 30/11, inchangé). Ne pas juger. nextReviewDate repoussée au 2026-12-07. 07/12 : toujours pas recrawlée depuis l'action du 05/11 (dernier crawl GSC : 2026-10-25, gsc-snapshot.json du 07/12, inchangé). Ne pas juger. nextReviewDate repoussée au 2026-12-14. 14/12 : toujours pas recrawlée depuis l'action du 05/11 (dernier crawl GSC : 2026-10-25, gsc-snapshot.json du 14/12, inchangé depuis 5 mesures). Ne pas juger. nextReviewDate repoussée au 2026-12-21."
       }
+    ],
+    "notes": [
+      "2026-12-21: pas encore recrawlee depuis la derniere action (gsc-snapshot.json crawl), jugement reporte au 2026-12-28"
     ]
   },
   {

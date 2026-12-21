@@ -1,7 +1,7 @@
 import Link from "next/link";
 import type { Lang } from "@/lib/i18n/context";
 import { localizedHref } from "@/lib/i18n/links";
-import { getAllInsights, getAllPulse, getLangContent } from "@/lib/insights";
+import { getAllInsights, getLangContent } from "@/lib/insights";
 
 /**
  * Site-wide crawlable navigation, rendered by the [lang] layout under every page.
@@ -9,6 +9,14 @@ import { getAllInsights, getAllPulse, getLangContent } from "@/lib/insights";
  * Why (GSC 26/09): most pages had no footer at all, the /job hub was linked from
  * nowhere and every /insights + /pulse article was an orphan — Google reported
  * them "unknown" months after publication. Plain server-rendered <a> tags only.
+ *
+ * Why insights-only (GSC 21/12): this list used to merge insights with pulse
+ * editions and cap at 12, but pulse already has a permanent archive at /pulse
+ * (getAllPulse(), unbounded) — every week's new edition pushed an older insights
+ * article out of this shared cap. will-ai-replace-registered-nurses (01/07) and
+ * will-ai-replace-accountants (23/06) fell out of the top 12 and have had zero
+ * internal links since, matching their "not indexed" status in fr/ar for months.
+ * Listing insights alone keeps all 9 of them linked without touching /pulse.
  */
 const LABELS: Record<Lang, { explore: string; analyses: string; hubs: [string, string][] }> = {
   en: {
@@ -48,12 +56,9 @@ const LABELS: Record<Lang, { explore: string; analyses: string; hubs: [string, s
 
 export default function SiteExplore({ lang }: { lang: Lang }) {
   const l = LABELS[lang];
-  const articles = [
-    ...getAllInsights().map((a) => ({ href: `/insights/${a.slug}`, date: a.date, rec: a })),
-    ...getAllPulse().map((a) => ({ href: `/pulse/${a.date}`, date: a.date, rec: a })),
-  ]
-    .sort((a, b) => b.date.localeCompare(a.date))
-    .slice(0, 12);
+  const articles = getAllInsights()
+    .map((a) => ({ href: `/insights/${a.slug}`, date: a.date, rec: a }))
+    .sort((a, b) => b.date.localeCompare(a.date));
 
   return (
     <nav
